@@ -5,8 +5,10 @@ import CategoryNavbar from "./componenets/CategoryNavbar";
 import Footer from "./componenets/Footer";
 import Header from "./componenets/Header";
 import About from "./pages/About";
-import Home from "./pages/Home";
 import Ayurveda from "./pages/Ayurveda";
+import Home from "./pages/Home";
+import Partnership from "./pages/Partnership";
+import Contact from "./pages/Contact";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -28,6 +30,8 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/ayurveda" element={<Ayurveda />} />
+        <Route path="/partnership" element={<Partnership />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
       <Footer />
     </>
