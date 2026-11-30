@@ -1,5 +1,13 @@
 import { Link } from "react-router-dom";
 import KNSLogo from "../assets/kns-logo.webp";
+import { getAllProducts } from "../data/productCatalog";
+
+const productLinks = getAllProducts()
+  .filter((product) => product.categorySlug !== "ayurvedic")
+  .map((product) => ({
+    name: product.name,
+    path: `/product/${product.categorySlug}/${product.slug}`,
+  }));
 
 const footerLinks = [
   {
@@ -13,16 +21,7 @@ const footerLinks = [
   },
   {
     title: "Products",
-    links: [
-      { name: "TYPENTA 100 MG", path: "/products/typenta-100-mg" },
-      { name: "TYPENTA ER 200 MG", path: "/products/typenta-er-200-mg" },
-      { name: "TAPADAY 100 MG", path: "/products/tapaday-100-mg" },
-      { name: "TAPADAY ER 200 MG", path: "/products/tapaday-er-200-mg" },
-      { name: "ASPADOL 100 MG", path: "/products/aspadol-100-mg" },
-      { name: "ASPADOL 50 MG", path: "/products/aspadol-50-mg" },
-      { name: "ASPADOL ER 150 MG", path: "/products/aspadol-er-150-mg" },
-      { name: "ASPADOL ER 200 MG", path: "/products/aspadol-er-200-mg" },
-    ],
+    links: productLinks,
   },
   {
     title: "Resources",

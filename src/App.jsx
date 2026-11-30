@@ -10,6 +10,7 @@ import Contact from "./pages/Contact";
 import Home from "./pages/Home";
 import Partnership from "./pages/Partnership";
 import ProductDetails from "./pages/ProductDetails";
+import QualityCompliance from "./pages/QualityCompliance";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -37,6 +38,7 @@ function App() {
           path="/product/:categorySlug/:productSlug"
           element={<ProductDetails />}
         />
+        <Route path="/quality-compliance" element={<QualityCompliance />} />
       </Routes>
       <Footer />
     </>
