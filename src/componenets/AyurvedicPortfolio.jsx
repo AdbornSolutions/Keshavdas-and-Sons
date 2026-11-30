@@ -133,7 +133,7 @@ function ProductCard({ product }) {
     >
       {/* PRODUCT IMAGE */}
       <Link
-        to={`/ayurveda/products/${product.slug}`}
+        to={`/product/ayurvedic/${product.slug}`}
         aria-label={`View ${product.name}`}
         className="
           relative block w-full
@@ -196,7 +196,7 @@ function ProductCard({ product }) {
 
         {/* Product title */}
         <Link
-          to={`/ayurveda/products/${product.slug}`}
+          to={`/product/ayurvedic/${product.slug}`}
           className="
             mt-[3px]
             min-h-[42px]
@@ -304,7 +304,7 @@ function ProductCard({ product }) {
         >
           {/* View details */}
           <Link
-            to={`/ayurveda/products/${product.slug}`}
+            to={`/product/ayurvedic/${product.slug}`}
             className="
               inline-flex items-center
               gap-[4px]

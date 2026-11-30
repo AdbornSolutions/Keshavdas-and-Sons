@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router-dom";
 import AboutSection from "../componenets/AboutSection";
 import AyurvedicBrands from "../componenets/AyurvedicBrands";
 import ExportInquiryCTA from "../componenets/ExportInquiryCTA";
@@ -13,12 +14,18 @@ import ProductPortfolio from "../componenets/ProductPortfolio";
 import WhyPartnerWithUs from "../componenets/WhyPartnerWithUs";
 
 const Home = () => {
+  const navigate = useNavigate();
+
   return (
     <>
       <div className="flex flex-col gap-[60px]">
         <HeroBanner />
         <HealthCategories />
-        <ProductPortfolio />
+        <ProductPortfolio
+          onProductClick={(product) =>
+            navigate(`/product/${product.categorySlug}/${product.slug}`)
+          }
+        />
         <FeaturedBrands />
         <AboutSection />
         <AyurvedicBrands />
