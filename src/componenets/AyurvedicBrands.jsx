@@ -1,5 +1,3 @@
-import { ArrowRight } from "lucide-react";
-
 import Baidyanath from "../assets/baidyanath.webp";
 import Dabur from "../assets/daburtree.webp";
 import Dhootapapeshwar from "../assets/dhootapapeshwar.webp";
@@ -114,29 +112,6 @@ export default function AyurvedicBrands() {
               global markets.
             </p>
           </div>
-
-          {/* Explore All Brands button */}
-          <a
-            href="/brands"
-            className="
-              inline-flex h-[46px]
-              shrink-0 items-center
-              justify-center gap-[10px]
-              rounded-[9px]
-              border border-[#BFC6CD]
-              bg-transparent px-[12px]
-              text-[15px] font-semibold
-              text-[#111111]
-              transition-all duration-300
-              hover:border-[#FF8C2C]
-              hover:bg-[#FF9436]
-              hover:text-white
-              xl:mt-[109px]
-            "
-          >
-            Explore All Brands
-            <ArrowRight size={16} strokeWidth={1.8} />
-          </a>
         </div>
 
         {/* Brand logos - Responsive scroll */}

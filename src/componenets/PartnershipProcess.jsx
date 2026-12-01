@@ -169,7 +169,7 @@ export default function PartnershipProcess() {
           sm:py-[55px]
           lg:px-[65px]
           lg:py-[45px]
-          xl:min-h-[300px]
+          xl:min-h-[400px]
           xl:px-[78px]
           xl:pt-[30px]
           xl:pb-[32px]

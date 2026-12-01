@@ -155,19 +155,31 @@ function ProductCard({ product }) {
         />
 
         {/* Category label */}
-        <span
-          className="
-            absolute left-[18px] top-[17px]
-            text-[11px] font-medium
-            leading-none
-            text-[#244D45]
-            sm:text-[12px]
-            xl:left-[20px]
-            xl:top-[20px]
-          "
-        >
-          {product.category}
-        </span>
+        
+{/* CATEGORY LABEL */}
+<span
+  className="
+    absolute left-[12px] top-[12px]
+    z-10
+    inline-flex items-center justify-center
+    rounded-full
+    border border-[#BDD7F0]
+    bg-[#EAF4FF]/95
+    px-[13px] py-[7px]
+    text-[11px] font-semibold
+    leading-none
+    tracking-[0.2px]
+    text-[#153462]
+    shadow-[0_2px_8px_rgba(21,52,98,0.08)]
+    backdrop-blur-sm
+    sm:text-[12px]
+    xl:px-[15px]
+    xl:py-[8px]
+  "
+>
+  {product.category}
+</span>
+
       </Link>
 
       {/* PRODUCT INFORMATION */}
@@ -216,11 +228,9 @@ function ProductCard({ product }) {
         {/* DOSAGE AND PACK SIZE */}
         <div
           className="
-            mt-[21px]
             grid grid-cols-2
             gap-x-[12px]
             text-[#111111]
-            xl:mt-[23px]
           "
         >
           {/* Dosage */}
@@ -279,13 +289,13 @@ function ProductCard({ product }) {
         {/* Description */}
         <p
           className="
-            mt-[20px]
+            mt-[16px]
             min-h-[52px]
             text-[12px] font-normal
             leading-[1.5]
             text-[#75849A]
             sm:text-[13px]
-            xl:mt-[21px]
+            xl:mt-[18px]
             xl:text-[14px]
           "
         >
@@ -298,8 +308,7 @@ function ProductCard({ product }) {
             mt-auto flex flex-wrap
             items-center justify-between
             gap-x-[8px] gap-y-[10px]
-            pt-[16px]
-            xl:pt-[18px]
+            pt-2
           "
         >
           {/* View details */}

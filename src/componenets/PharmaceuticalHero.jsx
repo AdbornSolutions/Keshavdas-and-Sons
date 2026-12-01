@@ -23,7 +23,7 @@ export default function PharmaceuticalHero() {
           className="
             block h-auto w-full
             object-contain
-            h-full
+            max-h-[850px]
             object-fill
           "
         />

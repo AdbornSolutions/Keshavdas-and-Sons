@@ -80,7 +80,6 @@ export default function HealthCategories() {
             [scrollbar-width:none]
             [&::-webkit-scrollbar]:hidden
             lg:justify-center
-            xl:justify-between
           "
         >
           {categories.map((category) => {

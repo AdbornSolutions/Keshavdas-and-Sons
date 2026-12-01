@@ -82,7 +82,7 @@ function ServiceCard({ service }) {
         lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)_minmax(0,1fr)]
         lg:items-center
         lg:gap-[42px]
-        xl:h-[505px]
+        xl:h-[555px]
         xl:gap-[50px]
         xl:rounded-[28px]
         xl:px-[55px]

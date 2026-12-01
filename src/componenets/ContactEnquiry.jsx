@@ -152,14 +152,12 @@ function SocialIcon({ icon: Icon, label, href }) {
     border border-white/80
     text-white
     transition-all duration-300
-    sm:h-[65px] sm:w-[65px]
-    2xl:h-[75px] 2xl:w-[75px]
   `;
 
   if (!href) {
     return (
       <span aria-hidden="true" className={styles}>
-        <Icon size={28} strokeWidth={1.7} className="sm:h-[32px] sm:w-[32px]" />
+        <Icon size={25} strokeWidth={1.7} />
       </span>
     );
   }
@@ -176,7 +174,7 @@ function SocialIcon({ icon: Icon, label, href }) {
         hover:bg-[#FF9436]
       `}
     >
-      <Icon size={28} strokeWidth={1.7} className="sm:h-[32px] sm:w-[32px]" />
+      <Icon size={25} strokeWidth={1.7} />
     </a>
   );
 }
@@ -238,17 +236,15 @@ function ContactInformation({ emailAddress, linkedinUrl, whatsappUrl }) {
               {/* Icon background */}
               <div
                 className="
-                  flex h-[66px] w-[66px]
+                  flex h-[56px] w-[56px]
                   shrink-0 items-center
                   justify-center
                   rounded-[17px]
                   bg-white/15
-                  2xl:h-[80px]
-                  2xl:w-[80px]
                 "
               >
                 <Icon
-                  size={30}
+                  size={25}
                   strokeWidth={1.8}
                   className={
                     item.id === "phone" || item.id === "location"
@@ -469,8 +465,6 @@ function EnquiryForm({ onSubmitEnquiry }) {
             leading-[1.1]
             tracking-[-0.5px]
             text-[#0C2D63]
-            sm:text-[42px]
-            2xl:text-[51px]
           "
         >
           Send an Enquiry
@@ -767,12 +761,8 @@ function EnquiryForm({ onSubmitEnquiry }) {
               hover:shadow-[0_8px_20px_rgba(255,121,5,0.22)]
               disabled:cursor-not-allowed
               disabled:opacity-60
-              sm:h-[62px]
               sm:min-w-[270px]
-              sm:text-[19px]
-              2xl:h-[67px]
-              2xl:min-w-[336px]
-              2xl:text-[22px]
+              sm:text-[20px]
             "
           >
             {submitting ? "Submitting..." : "Send Enquiry"}

@@ -106,12 +106,6 @@ export default function ContactHighlights() {
                     text-[#0D4C92]
                     sm:h-[65px]
                     sm:w-[65px]
-                    lg:h-[70px]
-                    lg:w-[70px]
-                    xl:h-[80px]
-                    xl:w-[80px]
-                    2xl:h-[90px]
-                    2xl:w-[90px]
                   "
                 >
                   <Icon

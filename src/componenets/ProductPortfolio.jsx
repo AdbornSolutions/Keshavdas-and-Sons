@@ -1,5 +1,5 @@
-import { ArrowUpRight, Heart } from "lucide-react";
-import { useState } from "react";
+import { ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 // Updated product images
 import Aspadol100 from "../assets/aspadol-100.webp";
@@ -104,13 +104,6 @@ export default function ProductPortfolio({
   onViewAll = () => {},
   onProductClick = () => {},
 }) {
-  const [wishlist, setWishlist] = useState([]);
-
-  const toggleWishlist = (id) => {
-    setWishlist((prev) =>
-      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id],
-    );
-  };
 
   return (
     <section className="w-full bg-[#F7F9FC]">
@@ -207,7 +200,6 @@ export default function ProductPortfolio({
           "
         >
           {products.map((product) => {
-            const isWishlisted = wishlist.includes(product.id);
 
             return (
               <article
@@ -222,6 +214,7 @@ export default function ProductPortfolio({
                   transition-all duration-300
                   hover:border-[#FF8C2C]
                   hover:shadow-lg
+                  cursor-pointer
                 "
               >
                 {/* IMAGE AND BRAND BADGE */}
@@ -249,36 +242,11 @@ export default function ProductPortfolio({
                           object-contain
                           transition-transform duration-500
                           group-hover:scale-105
+                          cursor-pointer
                         "
                       />
                     </div>
                   </button>
-
-                  {/* Separate circular brand badge */}
-                  <div
-                    className="
-                      absolute bottom-[-16px] left-[2px]
-                      z-10
-                      flex h-[35px] w-[35px]
-                      items-center justify-center
-                      overflow-hidden
-                      rounded-full
-                      border-[2px] border-white
-                      bg-white
-                      shadow-[0_2px_8px_rgba(0,0,0,0.12)]
-                      sm:h-[39px] sm:w-[39px]
-                    "
-                  >
-                    <span
-                      className="
-                        text-[12px] font-bold
-                        text-[#173B68]
-                      "
-                      title={product.brand}
-                    >
-                      {product.brand.charAt(0)}
-                    </span>
-                  </div>
                 </div>
 
                 {/* PRODUCT INFORMATION */}
@@ -290,45 +258,12 @@ export default function ProductPortfolio({
                       onClick={() => onProductClick(product)}
                       className="
                         min-w-0 cursor-pointer
-                        text-left text-[14px]
+                        text-left text-[18px]
                         font-medium leading-[1.15]
                         text-[#173B68]
-                        hover:text-[#FF8C2C]
                       "
                     >
                       <span className="line-clamp-2">{product.name}</span>
-                    </button>
-
-                    {/* Wishlist */}
-                    <button
-                      type="button"
-                      aria-label={
-                        isWishlisted
-                          ? "Remove from wishlist"
-                          : "Add to wishlist"
-                      }
-                      aria-pressed={isWishlisted}
-                      onClick={() => toggleWishlist(product.id)}
-                      className="
-                        flex h-[29px] w-[29px]
-                        shrink-0 cursor-pointer
-                        items-center justify-center
-                        rounded-full
-                        border border-[#BCC6D0]
-                        bg-white
-                        transition-colors
-                        hover:border-[#FF8C2C]
-                      "
-                    >
-                      <Heart
-                        size={17}
-                        strokeWidth={1.5}
-                        className={
-                          isWishlisted
-                            ? "fill-red-500 text-red-500"
-                            : "text-[#173B68]"
-                        }
-                      />
                     </button>
                   </div>
 
@@ -336,26 +271,27 @@ export default function ProductPortfolio({
                   <p
                     className="
                       mt-[7px] line-clamp-2
-                      text-[10px]
+                      text-[14px]
                       leading-[1.3]
                       text-[#173B68]
-                      sm:text-[11px]
                     "
                   >
                     {product.description}
                   </p>
 
                   {/* Enquiry instead of unverified price */}
-                  <div
+                  <Link
+                    to={`/contact?product=${encodeURIComponent(product.name)}`}
                     className="
                       mt-auto pt-[7px]
-                      text-[13px] font-semibold
+                      text-[16px] font-semibold
                       leading-[1.2]
                       text-[#173B68]
+                      hover:text-[#FF8C2C]
                     "
                   >
                     Enquire for Price
-                  </div>
+                  </Link>
                 </div>
               </article>
             );

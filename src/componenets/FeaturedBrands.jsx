@@ -1,4 +1,3 @@
-import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 // Updated pharmaceutical brand logos
@@ -109,29 +108,6 @@ export default function FeaturedBrands() {
               <br className="hidden sm:block" /> in one place.
             </p>
           </div>
-
-          {/* Explore button */}
-          <Link
-            to="/brands"
-            className="
-              inline-flex h-[46px]
-              shrink-0 items-center
-              justify-center gap-[10px]
-              rounded-[9px]
-              border border-[#C5CBD1]
-              bg-transparent px-[13px]
-              text-[15px] font-semibold
-              text-[#151515]
-              transition-all duration-300
-              hover:border-[#FF9436]
-              hover:bg-[#FF9436]
-              hover:text-white
-              xl:mt-[109px]
-            "
-          >
-            Explore All Brands
-            <ArrowRight size={16} strokeWidth={1.8} />
-          </Link>
         </div>
 
         {/* Brand logos - responsive slider */}

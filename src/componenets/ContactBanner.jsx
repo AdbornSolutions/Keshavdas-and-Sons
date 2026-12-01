@@ -1,4 +1,3 @@
-
 import ContactWarehouse from "../assets/contact-warehouse.webp";
 
 export default function ContactBanner() {
@@ -16,14 +15,14 @@ export default function ContactBanner() {
       ===================================== */}
       <div
         className="
-          relative mx-auto
-          hidden w-full
-          overflow-hidden
-          lg:block
-          lg:min-h-[390px]
-          lg:aspect-[2/1]
-          xl:min-h-0
-        "
+    relative mx-auto
+    hidden w-full
+    overflow-hidden
+    lg:block
+    lg:h-[500px]
+    xl:h-[650px]
+    2xl:h-[950px]
+  "
       >
         {/* DESKTOP PHARMACEUTICAL IMAGE */}
         <div
@@ -68,13 +67,7 @@ export default function ContactBanner() {
               <stop offset="100%" stopColor="#D3E9FE" />
             </linearGradient>
 
-            <linearGradient
-              id="contactHeroCurve"
-              x1="0"
-              y1="0"
-              x2="1"
-              y2="0"
-            >
+            <linearGradient id="contactHeroCurve" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0%" stopColor="#D4EBFF" />
               <stop offset="100%" stopColor="#80C7FF" />
             </linearGradient>
@@ -223,9 +216,7 @@ export default function ContactBanner() {
               >
                 Let&apos;s Talk About Your
                 <span className="block">
-                  <span className="text-[#FF821D]">
-                    Pharmaceutical
-                  </span>{" "}
+                  <span className="text-[#FF821D]">Pharmaceutical</span>{" "}
                   Requirements.
                 </span>
               </h1>
@@ -242,8 +233,8 @@ export default function ContactBanner() {
                   xl:mt-[24px]
                 "
               >
-                Connect with our team for product sourcing,
-                export enquiries and partnerships.
+                Connect with our team for product sourcing, export enquiries and
+                partnerships.
               </p>
             </div>
           </div>
@@ -300,9 +291,7 @@ export default function ContactBanner() {
             >
               Let&apos;s Talk About Your
               <span className="block">
-                <span className="text-[#FF821D]">
-                  Pharmaceutical
-                </span>{" "}
+                <span className="text-[#FF821D]">Pharmaceutical</span>{" "}
                 Requirements.
               </span>
             </h1>
@@ -318,8 +307,8 @@ export default function ContactBanner() {
                 sm:text-[17px]
               "
             >
-              Connect with our team for product sourcing,
-              export enquiries and partnerships.
+              Connect with our team for product sourcing, export enquiries and
+              partnerships.
             </p>
           </div>
         </div>

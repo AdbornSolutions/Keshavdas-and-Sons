@@ -8,6 +8,7 @@ import About from "./pages/About";
 import Ayurveda from "./pages/Ayurveda";
 import Contact from "./pages/Contact";
 import Home from "./pages/Home";
+import Insights from "./pages/Insights";
 import Partnership from "./pages/Partnership";
 import ProductDetails from "./pages/ProductDetails";
 import QualityCompliance from "./pages/QualityCompliance";
@@ -39,6 +40,7 @@ function App() {
           element={<ProductDetails />}
         />
         <Route path="/quality-compliance" element={<QualityCompliance />} />
+        <Route path="/insights" element={<Insights />} />
       </Routes>
       <Footer />
     </>

@@ -1,18 +1,21 @@
 import { geoNaturalEarth1, geoPath } from "d3-geo";
-import { useId, useMemo } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { feature } from "topojson-client";
 import worldData from "world-atlas/countries-110m.json";
 
 const MAP_WIDTH = 1240;
 const MAP_HEIGHT = 646;
 
-// Origin: India
+// Duration of each route animation in seconds
+const ROUTE_DURATION = 3.5;
+
+// Starting location
 const INDIA = {
   name: "India",
   coordinates: [78.9629, 20.5937],
 };
 
-// All requested destination countries
+// Destination countries
 const destinations = [
   {
     id: "usa",
@@ -88,7 +91,9 @@ const destinations = [
   },
 ];
 
-// Create curved animated connection paths
+// =====================================
+// CREATE CURVED PATH
+// =====================================
 function createCurve(start, end) {
   const [x1, y1] = start;
   const [x2, y2] = end;
@@ -97,6 +102,7 @@ function createCurve(start, end) {
   const midY = (y1 + y2) / 2;
 
   const distance = Math.hypot(x2 - x1, y2 - y1);
+
   const curveHeight = Math.min(distance * 0.2, 95);
 
   return `
@@ -106,8 +112,10 @@ function createCurve(start, end) {
   `;
 }
 
-// Reusable destination marker and country label
-function DestinationMarker({ route, glowId }) {
+// =====================================
+// DESTINATION MARKER
+// =====================================
+function DestinationMarker({ route, glowId, isVisible, reducedMotion }) {
   const [x, y] = route.position;
   const [offsetX, offsetY] = route.labelOffset;
 
@@ -127,42 +135,47 @@ function DestinationMarker({ route, glowId }) {
   }
 
   return (
-    <g>
-      {/* Animated outer glow */}
-      <circle
-        cx={x}
-        cy={y}
-        r="10"
-        fill="#FFCA61"
-        className="global-destination-pulse"
-        style={{
-          animationDelay: `${route.delay}s`,
-        }}
-      />
+    <g
+      className={reducedMotion ? "" : "global-arrival-marker"}
+      style={
+        reducedMotion
+          ? { opacity: 1 }
+          : {
+              opacity: 0,
+              animationDelay: `${route.delay + ROUTE_DURATION}s`,
+              animationPlayState: isVisible ? "running" : "paused",
+            }
+      }
+    >
+      {/* Destination glow */}
+      <circle cx={x} cy={y} r="11" fill="#FFCA61" opacity="0.3" />
 
-      {/* Destination point */}
+      {/* Permanent destination dot */}
       <circle
         cx={x}
         cy={y}
-        r="4"
-        fill="#FFD57B"
+        r="6"
+        fill="#FF9436"
         stroke="#FFFFFF"
-        strokeWidth="1.2"
+        strokeWidth="1.5"
         filter={`url(#${glowId})`}
       />
 
-      {/* Connection to country label */}
+      {/* White dot center */}
+      <circle cx={x} cy={y} r="2.5" fill="#FFFFFF" />
+
+      {/* Label connector */}
       <line
         x1={x}
         y1={y}
         x2={labelX}
         y2={labelY}
         stroke="#FFD57B"
-        strokeWidth="0.7"
-        strokeOpacity="0.75"
+        strokeWidth="0.8"
+        strokeOpacity="0.85"
       />
 
-      {/* Country name background */}
+      {/* Country label background */}
       <rect
         x={rectX}
         y={labelY - 18}
@@ -170,10 +183,9 @@ function DestinationMarker({ route, glowId }) {
         height={labelHeight}
         rx="6"
         fill="#102C5C"
-        fillOpacity="0.93"
+        fillOpacity="0.96"
         stroke="#E4BC69"
-        strokeWidth="0.7"
-        strokeOpacity="0.6"
+        strokeWidth="0.8"
       />
 
       {/* Country name */}
@@ -191,74 +203,242 @@ function DestinationMarker({ route, glowId }) {
   );
 }
 
+// =====================================
+// SINGLE ANIMATED ROUTE
+// =====================================
+function AnimatedRoute({ route, gradientId, glowId, reducedMotion }) {
+  if (reducedMotion) {
+    return (
+      <path
+        d={route.path}
+        fill="none"
+        stroke={`url(#${gradientId})`}
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+    );
+  }
+
+  return (
+    <g>
+      {/* Line grows from India */}
+      <path
+        d={route.path}
+        fill="none"
+        stroke={`url(#${gradientId})`}
+        strokeWidth="2"
+        strokeLinecap="round"
+        pathLength="100"
+        strokeDasharray="100"
+        strokeDashoffset="100"
+      >
+        <animate
+          attributeName="stroke-dashoffset"
+          from="100"
+          to="0"
+          dur={`${ROUTE_DURATION}s`}
+          begin={`${route.delay}s`}
+          fill="freeze"
+          repeatCount="1"
+          calcMode="linear"
+        />
+      </path>
+
+      {/* Moving orange dot */}
+      <circle
+        r="5"
+        fill="#FF9436"
+        stroke="#FFFFFF"
+        strokeWidth="1.5"
+        filter={`url(#${glowId})`}
+        opacity="0"
+      >
+        {/* Reveal when route starts */}
+        <animate
+          attributeName="opacity"
+          from="0"
+          to="1"
+          dur="0.01s"
+          begin={`${route.delay}s`}
+          fill="freeze"
+        />
+
+        {/* Move with the end of the drawing line */}
+        <animateMotion
+          path={route.path}
+          dur={`${ROUTE_DURATION}s`}
+          begin={`${route.delay}s`}
+          fill="freeze"
+          repeatCount="1"
+          calcMode="linear"
+        />
+
+        {/* Permanent destination marker takes over */}
+        <animate
+          attributeName="opacity"
+          from="1"
+          to="0"
+          dur="0.01s"
+          begin={`${route.delay + ROUTE_DURATION}s`}
+          fill="freeze"
+        />
+      </circle>
+    </g>
+  );
+}
+
+// =====================================
+// ANIMATED GLOBAL MAP
+// =====================================
 function AnimatedGlobalMap() {
+  const mapRef = useRef(null);
+
+  const [startAnimation, setStartAnimation] = useState(
+    () => typeof IntersectionObserver === "undefined",
+  );
+
+  const [reducedMotion, setReducedMotion] = useState(false);
+
   const instanceId = useId().replace(/:/g, "");
 
   const glowId = `global-glow-${instanceId}`;
   const gradientId = `route-gradient-${instanceId}`;
   const indiaGlowId = `india-glow-${instanceId}`;
 
-  // Generate SVG country shapes
-  const { countries, projection, pathGenerator } = useMemo(() => {
+  // =====================================
+  // CHECK REDUCED MOTION PREFERENCE
+  // =====================================
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    const updatePreference = () => {
+      setReducedMotion(mediaQuery.matches);
+    };
+
+    updatePreference();
+
+    mediaQuery.addEventListener("change", updatePreference);
+
+    return () => {
+      mediaQuery.removeEventListener("change", updatePreference);
+    };
+  }, []);
+
+  // =====================================
+  // START WHEN COMPONENT IS VISIBLE
+  // =====================================
+  useEffect(() => {
+    const element = mapRef.current;
+
+    if (!element || startAnimation || typeof IntersectionObserver === "undefined")
+      return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setStartAnimation(true);
+          observer.disconnect();
+        }
+      },
+      {
+        root: null,
+        threshold: 0.2,
+        rootMargin: "0px 0px -30px 0px",
+      },
+    );
+
+    observer.observe(element);
+
+    return () => observer.disconnect();
+  }, [startAnimation]);
+
+  // =====================================
+  // GENERATE WORLD MAP
+  // REMOVE ANTARCTICA
+  // =====================================
+  const { countries, pathGenerator, indiaPosition, routes } = useMemo(() => {
     const countryFeatures = feature(
       worldData,
       worldData.objects.countries,
     ).features;
 
-    const mapProjection = geoNaturalEarth1().fitExtent(
+    // Antarctica numeric ISO ID: 010
+    const filteredCountries = countryFeatures.filter(
+      (country) => Number(country.id) !== 10,
+    );
+
+    const projection = geoNaturalEarth1().fitExtent(
       [
         [25, 25],
         [MAP_WIDTH - 25, MAP_HEIGHT - 25],
       ],
       {
         type: "FeatureCollection",
-        features: countryFeatures,
+        features: filteredCountries,
       },
     );
 
+    const pathGenerator = geoPath(projection);
+
+    const indiaPosition = projection(INDIA.coordinates);
+
+    const routes = destinations
+      .map((destination) => {
+        const targetPosition = projection(destination.coordinates);
+
+        if (!targetPosition || !indiaPosition) {
+          return null;
+        }
+
+        return {
+          ...destination,
+          position: targetPosition,
+          path: createCurve(indiaPosition, targetPosition),
+        };
+      })
+      .filter(Boolean);
+
     return {
-      countries: countryFeatures,
-      projection: mapProjection,
-      pathGenerator: geoPath(mapProjection),
+      countries: filteredCountries,
+      pathGenerator,
+      indiaPosition,
+      routes,
     };
   }, []);
-
-  const indiaPosition = projection(INDIA.coordinates);
 
   const indiaX = indiaPosition?.[0] ?? 0;
   const indiaY = indiaPosition?.[1] ?? 0;
 
-  // Calculate map coordinates and animation paths
-  const routes = destinations
-    .map((destination) => {
-      const targetPosition = projection(destination.coordinates);
-
-      if (!targetPosition || !indiaPosition) {
-        return null;
-      }
-
-      return {
-        ...destination,
-        position: targetPosition,
-        path: createCurve(indiaPosition, targetPosition),
-      };
-    })
-    .filter(Boolean);
-
   return (
     <div
+      ref={mapRef}
       className="
         relative w-full
         aspect-[1240/646]
         overflow-hidden
       "
     >
+      {/*
+        IMPORTANT:
+
+        Before entering viewport:
+        - Render static world map only.
+
+        On entering viewport:
+        - Remount SVG to start its animation
+          timeline from zero.
+
+        After animation:
+        - SVG remains mounted.
+        - Routes and dots stay visible.
+      */}
       <svg
+        key={startAnimation ? "global-map-animated" : "global-map-idle"}
         viewBox={`0 0 ${MAP_WIDTH} ${MAP_HEIGHT}`}
         preserveAspectRatio="xMidYMid meet"
         className="block h-full w-full"
         role="img"
-        aria-label="Animated connections from India to USA, UK, Australia, Japan, South Korea, Philippines, Thailand, Canada, and New Zealand"
+        aria-label="Connections from India to USA, UK, Australia, Japan, South Korea, Philippines, Thailand, Canada and New Zealand"
       >
         <defs>
           {/* Glow filter */}
@@ -271,22 +451,26 @@ function AnimatedGlobalMap() {
             </feMerge>
           </filter>
 
-          {/* Golden route gradient */}
+          {/* Orange-gold route gradient */}
           <linearGradient id={gradientId} x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" stopColor="#FF9436" />
+
             <stop offset="55%" stopColor="#FBCB61" />
+
             <stop offset="100%" stopColor="#FFE3A2" />
           </linearGradient>
 
           {/* India glow */}
           <radialGradient id={indiaGlowId}>
-            <stop offset="0%" stopColor="#FF9436" stopOpacity="0.6" />
+            <stop offset="0%" stopColor="#FF9436" stopOpacity="0.65" />
 
             <stop offset="100%" stopColor="#FF9436" stopOpacity="0" />
           </radialGradient>
         </defs>
 
-        {/* WORLD MAP */}
+        {/* =====================================
+            WORLD MAP WITHOUT ANTARCTICA
+        ===================================== */}
         <g>
           {countries.map((country, index) => {
             const isIndia = Number(country.id) === 356;
@@ -305,95 +489,83 @@ function AnimatedGlobalMap() {
           })}
         </g>
 
-        {/* ANIMATED CONNECTION ROUTES */}
-        <g>
-          {routes.map((route) => (
-            <g key={route.id}>
-              {/* Subtle background path */}
-              <path
-                d={route.path}
-                fill="none"
-                stroke="#FFD077"
-                strokeWidth="1"
-                strokeOpacity="0.16"
+        {/* =====================================
+            CONNECTION ROUTES
+        ===================================== */}
+        {startAnimation && (
+          <g>
+            {routes.map((route) => (
+              <AnimatedRoute
+                key={route.id}
+                route={route}
+                gradientId={gradientId}
+                glowId={glowId}
+                reducedMotion={reducedMotion}
               />
+            ))}
+          </g>
+        )}
 
-              {/* Animated gold line */}
-              <path
-                d={route.path}
-                fill="none"
-                stroke={`url(#${gradientId})`}
-                strokeWidth="2"
-                strokeLinecap="round"
-                pathLength="1"
-                strokeDasharray="1"
-                className="global-route-line"
-                style={{
-                  animationDelay: `${route.delay}s`,
-                }}
+        {/* =====================================
+            COUNTRY DESTINATION MARKERS
+        ===================================== */}
+        {startAnimation && (
+          <g>
+            {routes.map((route) => (
+              <DestinationMarker
+                key={route.id}
+                route={route}
+                glowId={glowId}
+                isVisible={startAnimation}
+                reducedMotion={reducedMotion}
               />
+            ))}
+          </g>
+        )}
 
-              {/* Moving light particle */}
-              <circle
-                r="3.5"
-                fill="#FFF1C2"
-                className="global-moving-particle"
-                filter={`url(#${glowId})`}
-              >
-                <animateMotion
-                  path={route.path}
-                  dur="6s"
-                  begin={`${route.delay}s`}
-                  repeatCount="indefinite"
-                />
-              </circle>
-            </g>
-          ))}
-        </g>
-
-        {/* DESTINATION MARKERS AND COUNTRY NAMES */}
+        {/* =====================================
+            INDIA ORIGIN
+        ===================================== */}
         <g>
-          {routes.map((route) => (
-            <DestinationMarker key={route.id} route={route} glowId={glowId} />
-          ))}
-        </g>
-
-        {/* INDIA ORIGIN */}
-        <g>
-          {/* Orange glowing area */}
+          {/* India center glow */}
           <circle
             cx={indiaX}
             cy={indiaY}
             r="32"
             fill={`url(#${indiaGlowId})`}
-            className="india-main-glow"
+            className={reducedMotion ? "" : "india-main-glow"}
           />
 
-          {/* Pulsing rings */}
-          <circle
-            cx={indiaX}
-            cy={indiaY}
-            r="12"
-            fill="none"
-            stroke="#FFD27A"
-            strokeWidth="2"
-            className="india-pulse-ring"
-          />
+          {/* India pulse ring 1 */}
+          {!reducedMotion && (
+            <circle
+              cx={indiaX}
+              cy={indiaY}
+              r="12"
+              fill="none"
+              stroke="#FFD27A"
+              strokeWidth="2"
+              className="india-pulse-ring"
+            />
+          )}
 
-          <circle
-            cx={indiaX}
-            cy={indiaY}
-            r="12"
-            fill="none"
-            stroke="#FFD27A"
-            strokeWidth="2"
-            className="india-pulse-ring"
-            style={{
-              animationDelay: "1.2s",
-            }}
-          />
+          {/* India pulse ring 2 */}
+          {!reducedMotion && (
+            <circle
+              cx={indiaX}
+              cy={indiaY}
+              r="12"
+              fill="none"
+              stroke="#FFD27A"
+              strokeWidth="2"
+              className="india-pulse-ring"
+              style={{
+                animationDelay: "1.2s",
+              }}
+            />
+          )}
 
-          {/* India point */}
+          {/* India orange dot */}
           <circle
             cx={indiaX}
             cy={indiaY}
@@ -429,57 +601,35 @@ function AnimatedGlobalMap() {
         </g>
       </svg>
 
-      {/* Animation CSS */}
+      {/* =====================================
+          ANIMATION CSS
+      ===================================== */}
       <style>{`
-        .global-route-line {
-          stroke-dashoffset: 1;
-          animation: drawGlobalRoute 6s ease-in-out infinite;
+        /*
+          Destination labels initially hidden.
+          Appear when moving dot arrives.
+          Remain visible permanently.
+        */
+        .global-arrival-marker {
+          opacity: 0;
+          animation-name: showGlobalDestination;
+          animation-duration: 0.01s;
+          animation-timing-function: linear;
+          animation-fill-mode: forwards;
+          animation-iteration-count: 1;
         }
 
-        @keyframes drawGlobalRoute {
-          0% {
-            stroke-dashoffset: 1;
+        @keyframes showGlobalDestination {
+          from {
             opacity: 0;
           }
 
-          10% {
+          to {
             opacity: 1;
           }
-
-          65% {
-            stroke-dashoffset: 0;
-            opacity: 1;
-          }
-
-          90% {
-            stroke-dashoffset: 0;
-            opacity: 0.9;
-          }
-
-          100% {
-            stroke-dashoffset: 0;
-            opacity: 0.25;
-          }
         }
 
-        .global-destination-pulse {
-          transform-box: fill-box;
-          transform-origin: center;
-          animation: destinationPulse 3s ease-in-out infinite;
-        }
-
-        @keyframes destinationPulse {
-          0%, 100% {
-            opacity: 0.15;
-            transform: scale(0.8);
-          }
-
-          50% {
-            opacity: 0.55;
-            transform: scale(1.7);
-          }
-        }
-
+        /* India pulse rings */
         .india-pulse-ring {
           transform-box: fill-box;
           transform-origin: center;
@@ -498,6 +648,7 @@ function AnimatedGlobalMap() {
           }
         }
 
+        /* India center glow */
         .india-main-glow {
           transform-box: fill-box;
           transform-origin: center;
@@ -516,25 +667,23 @@ function AnimatedGlobalMap() {
           }
         }
 
+        /*
+          Reduced motion:
+          Do not animate or delay markers.
+        */
         @media (prefers-reduced-motion: reduce) {
-          .global-route-line,
-          .global-destination-pulse,
+          .global-arrival-marker,
           .india-pulse-ring,
           .india-main-glow {
             animation: none !important;
           }
 
-          .global-route-line {
-            stroke-dashoffset: 0;
-            opacity: 0.9;
+          .global-arrival-marker {
+            opacity: 1 !important;
           }
 
-          .global-moving-particle {
+          .india-pulse-ring {
             display: none;
-          }
-
-          .global-destination-pulse {
-            opacity: 0.3;
           }
         }
       `}</style>
@@ -542,20 +691,26 @@ function AnimatedGlobalMap() {
   );
 }
 
+// =====================================
+// GLOBAL REACH SECTION
+// =====================================
 export default function GlobalReach() {
   return (
     <section
       id="global-reach"
       className="
         w-full overflow-hidden
-        bg-[#29436D] text-white
+        bg-[#29436D]
+        text-white
       "
     >
       <div
         className="
-          mx-auto w-full max-w-[1440px] lg:min-w-[90%]
+          mx-auto w-full
+          max-w-[1440px]
           px-5 py-12
           sm:px-10 sm:py-16
+          lg:max-w-[90%]
           lg:px-[80px]
           xl:min-h-[1284px]
           xl:px-[100px]
@@ -563,25 +718,35 @@ export default function GlobalReach() {
           xl:pb-[90px]
         "
       >
-        {/* HEADING */}
+        {/* SECTION HEADING */}
         <div
           className="
-            flex flex-col justify-between
-            gap-6
-            lg:flex-row lg:items-end
+            flex flex-col
+            justify-between gap-6
+            lg:flex-row
+            lg:items-end
           "
         >
           <div>
-            <div className="mb-6 flex items-center gap-3">
+            {/* Eyebrow */}
+            <div
+              className="
+                mb-6 flex
+                items-center gap-3
+              "
+            >
               <span className="h-px w-6 bg-white/70" />
 
               <span className="text-[12px] font-medium">Our Global Reach</span>
             </div>
 
+            {/* Main heading */}
             <h2
               className="
-                text-[32px] font-semibold
-                leading-[1.12] tracking-[-1px]
+                text-[32px]
+                font-semibold
+                leading-[1.12]
+                tracking-[-1px]
                 sm:text-[45px]
                 lg:text-[55px]
                 xl:text-[59px]
@@ -593,10 +758,12 @@ export default function GlobalReach() {
             </h2>
           </div>
 
+          {/* Description */}
           <p
             className="
               max-w-[390px]
-              text-[13px] leading-[1.6]
+              text-[13px]
+              leading-[1.6]
               text-[#CDD8E8]
               sm:text-[15px]
               lg:mb-2
@@ -608,7 +775,7 @@ export default function GlobalReach() {
           </p>
         </div>
 
-        {/* ANIMATED GLOBAL MAP */}
+        {/* ANIMATED WORLD MAP */}
         <div
           className="
             mt-10 w-full
@@ -623,7 +790,8 @@ export default function GlobalReach() {
         <div className="mt-10 sm:mt-14 xl:mt-[30px]">
           <div
             className="
-              mb-6 h-px w-[60%]
+              mb-6 h-px
+              w-[60%]
               max-w-[625px]
               bg-[#466084]
             "
@@ -632,7 +800,8 @@ export default function GlobalReach() {
           <p
             className="
               max-w-[1100px]
-              text-[11px] leading-[1.7]
+              text-[11px]
+              leading-[1.7]
               text-[#A9BDD6]
               sm:text-[12px]
               xl:text-[13px]

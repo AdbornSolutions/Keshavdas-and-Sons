@@ -109,7 +109,7 @@ export default function PartnershipOpportunities() {
           grid-cols-1
           lg:min-h-[370px]
           lg:grid-cols-[40%_minmax(0,1fr)]
-          xl:min-h-[400px]
+          2xl:min-h-[600px]
         "
       >
         {/* LEFT IMAGE SECTION */}
