@@ -1,183 +1,450 @@
-
-import { useState, useRef, useEffect } from "react";
 import { ChevronDown } from "lucide-react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 
-const categories = [
+// =====================================
+// IMPORT PRODUCT CATEGORY DATA
+// =====================================
+import adhdWakefulness from "../data/products/adhdWakefulness";
+import antiAnxiety from "../data/products/antiAnxiety";
+import antiParasite from "../data/products/antiParasite";
+import edMedicines from "../data/products/edMedicines";
+import painKiller from "../data/products/painKiller";
+
+// =====================================
+// ACTIVE PRODUCT CATEGORIES
+// =====================================
+const activeCategories = [
+  painKiller,
+  antiAnxiety,
+  antiParasite,
+  adhdWakefulness,
+  edMedicines,
+].filter(
+  (category) =>
+    category &&
+    Array.isArray(category.products) &&
+    category.products.length > 0,
+);
+
+// =====================================
+// INACTIVE / OTHER CATEGORIES
+// =====================================
+const otherCategories = [
   {
-    id: 1,
-    name: "Anti-Cancer Medicines",
-    items: [],
+    slug: "steroid-tablets-injectables",
+    title: "Steroid Tablets & Injectables",
   },
   {
-    id: 2,
-    name: "Steroid Tablets & Injectables",
-    items: [],
+    slug: "eye-drops-ear-care",
+    title: "Eye Drops & Ear Care",
   },
   {
-    id: 3,
-    name: "Eye Drops & Ear Care",
-    items: [],
+    slug: "skin-care-products",
+    title: "Skin Care Products",
   },
   {
-    id: 4,
-    name: "Skin Care Products",
-    items: [],
+    slug: "weight-loss-medicines",
+    title: "Weight Loss Medicines",
   },
   {
-    id: 5,
-    name: "Weight Loss Medicines",
-    items: [],
+    slug: "other-pharmaceutical-products",
+    title: "Other Pharmaceutical Products",
   },
   {
-    id: 6,
-    name: "Other Pharmaceutical Products",
-    items: [],
+    slug: "anti-cancer-medicines",
+    title: "Anti-Cancer Medicines",
   },
 ];
 
-export default function CategoryNavbar({
-  onCategorySelect = () => {},
-}) {
-  const [activeDropdown, setActiveDropdown] = useState(null);
+// =====================================
+// RESPONSIVE PRODUCT MEGA MENU
+// =====================================
+function ProductMegaMenu({ category, onSelect }) {
+  const products = category.products || [];
+
+  return (
+    <div
+      id="category-mega-menu"
+      className="
+        w-full
+        max-h-[min(65vh,500px)]
+        overflow-y-auto
+        overscroll-contain
+        bg-[#FFFCF7]
+        shadow-[0_12px_25px_rgba(0,0,0,0.12)]
+        [scrollbar-width:thin]
+      "
+    >
+      {/* MAIN CONTAINER */}
+      <div
+        className="
+          mx-auto w-full
+          max-w-[1440px]
+          px-[16px] py-[20px]
+          sm:px-[25px]
+          lg:px-[40px]
+          xl:px-[60px]
+        "
+      >
+        {/* HORIZONTAL + VERTICAL GRID */}
+        <div
+          className="
+            grid w-full
+            grid-cols-2
+            gap-x-[12px]
+            gap-y-[4px]
+
+            sm:grid-cols-3
+            sm:gap-x-[18px]
+
+            md:grid-cols-4
+            md:gap-x-[20px]
+
+            lg:grid-cols-5
+            lg:gap-x-[22px]
+
+            xl:grid-cols-6
+            xl:gap-x-[25px]
+
+            2xl:grid-cols-7
+          "
+        >
+          {products.map((product, index) => (
+            <button
+              key={`${product.slug}-${index}`}
+              type="button"
+              onClick={() => onSelect(category, product)}
+              className="
+                flex min-w-0
+                min-h-[46px]
+                items-center
+                rounded-[5px]
+                px-[9px] py-[10px]
+                text-left
+                font-serif
+                text-[12px]
+                font-normal
+                leading-[1.4]
+                text-[#29241F]
+                cursor-pointer
+                transition-all duration-200
+
+                hover:bg-[#FFF1E5]
+                hover:text-[#E87816]
+
+                focus-visible:outline-2
+                focus-visible:outline-[#E87816]
+
+                sm:text-[13px]
+                lg:text-[14px]
+                xl:text-[15px]
+              "
+            >
+              <span className="break-words">{product.name}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+// =====================================
+// OTHER CATEGORIES MENU
+// =====================================
+function OtherCategoriesMenu({ onSelect }) {
+  return (
+    <div
+      id="category-mega-menu"
+      className="
+        w-full
+        max-h-[min(65vh,500px)]
+        overflow-y-auto
+        overscroll-contain
+        bg-[#FFFCF7]
+        shadow-[0_12px_25px_rgba(0,0,0,0.12)]
+      "
+    >
+      <div
+        className="
+          mx-auto w-full
+          max-w-[1440px]
+          px-[16px] py-[20px]
+          sm:px-[25px]
+          lg:px-[40px]
+          xl:px-[60px]
+        "
+      >
+        <div
+          className="
+            grid w-full
+            grid-cols-2
+            gap-x-[12px]
+            gap-y-[4px]
+            sm:grid-cols-3
+            md:grid-cols-4
+            lg:grid-cols-5
+            xl:grid-cols-6
+          "
+        >
+          {otherCategories.map((category) => (
+            <button
+              key={category.slug}
+              type="button"
+              onClick={() => onSelect(category)}
+              className="
+                flex min-w-0
+                min-h-[46px]
+                items-center
+                rounded-[5px]
+                px-[9px] py-[10px]
+                text-left
+                font-serif
+                text-[12px]
+                leading-[1.4]
+                text-[#29241F]
+                cursor-pointer
+                transition-all duration-200
+
+                hover:bg-[#FFF1E5]
+                hover:text-[#E87816]
+
+                focus-visible:outline-2
+                focus-visible:outline-[#E87816]
+
+                sm:text-[13px]
+                lg:text-[14px]
+                xl:text-[15px]
+              "
+            >
+              <span className="break-words">{category.title}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+// =====================================
+// MAIN CATEGORY NAVBAR
+// =====================================
+export default function CategoryNavbar({ onCategorySelect = () => {} }) {
+  const navigate = useNavigate();
+  const location = useLocation();
+  const [dropdownState, setDropdownState] = useState(null);
+  const activeDropdown =
+    dropdownState?.locationKey === location.key ? dropdownState.slug : null;
+
+  const setActiveDropdown = useCallback(
+    (slug) => {
+      setDropdownState(
+        slug === null ? null : { locationKey: location.key, slug },
+      );
+    },
+    [location.key],
+  );
+
   const navRef = useRef(null);
 
+  // =====================================
+  // NAVBAR CATEGORIES
+  // =====================================
+  const categories = [
+    ...activeCategories,
+    {
+      slug: "other-categories",
+      title: "Other Categories",
+      products: [],
+    },
+  ];
+
+  // =====================================
+  // CLOSE ON OUTSIDE CLICK & ESCAPE
+  // =====================================
   useEffect(() => {
     const handleOutsideClick = (event) => {
-      if (!navRef.current?.contains(event.target)) {
+      if (navRef.current && !navRef.current.contains(event.target)) {
+        setActiveDropdown(null);
+      }
+    };
+
+    const handleEscape = (event) => {
+      if (event.key === "Escape") {
         setActiveDropdown(null);
       }
     };
 
     document.addEventListener("pointerdown", handleOutsideClick);
-    return () =>
-      document.removeEventListener(
-        "pointerdown",
-        handleOutsideClick
-      );
-  }, []);
+
+    document.addEventListener("keydown", handleEscape);
+
+    return () => {
+      document.removeEventListener("pointerdown", handleOutsideClick);
+
+      document.removeEventListener("keydown", handleEscape);
+    };
+  }, [setActiveDropdown]);
+
+  // =====================================
+  // TOGGLE DROPDOWN
+  // =====================================
+  const handleCategoryClick = (category) => {
+    setActiveDropdown(activeDropdown === category.slug ? null : category.slug);
+  };
+
+  // =====================================
+  // HANDLE PRODUCT SELECTION
+  // =====================================
+  const handleProductSelect = (category, product) => {
+    setActiveDropdown(null);
+
+    onCategorySelect(product, category);
+
+    navigate(
+      `/product/${encodeURIComponent(
+        category.slug,
+      )}/${encodeURIComponent(product.slug)}`,
+    );
+  };
+
+  // =====================================
+  // HANDLE OTHER CATEGORY SELECTION
+  // =====================================
+  const handleOtherCategorySelect = (category) => {
+    setActiveDropdown(null);
+
+    onCategorySelect(category);
+
+    navigate(`/products?category=${encodeURIComponent(category.slug)}`);
+  };
+
+  // =====================================
+  // ACTIVE CATEGORY DATA
+  // =====================================
+  const selectedCategory = activeCategories.find(
+    (category) => category.slug === activeDropdown,
+  );
 
   return (
     <nav
       ref={navRef}
       aria-label="Product categories"
       className="
-        relative z-40 w-full
+        relative z-40
         h-[39px]
+        w-full
         bg-[#FF9436]
       "
     >
+      {/* =====================================
+          NAVBAR SCROLL CONTAINER
+      ===================================== */}
       <div
         className="
           mx-auto h-full w-full
-          max-w-[1440px] lg:min-w-[90%]
+          max-w-[1440px]
           overflow-x-auto
+          overflow-y-hidden
           [scrollbar-width:none]
           [&::-webkit-scrollbar]:hidden
         "
       >
         <div
           className="
-            flex h-full w-max min-w-full
+            flex h-full
+            w-max min-w-full
             items-center
             justify-start
-            gap-[12px]
+            gap-[15px]
             px-[16px]
+
             md:justify-center
             md:px-[24px]
-            xl:gap-[15px]
+
+            xl:gap-[25px]
           "
         >
-          {categories.map((category) => (
-            <div
-              key={category.id}
-              className="relative flex h-full shrink-0 items-center"
-            >
-              <button
-                type="button"
-                aria-expanded={
-                  activeDropdown === category.id
-                }
-                onClick={() => {
-                  if (!category.items.length) {
-                    onCategorySelect(category);
-                    return;
-                  }
+          {categories.map((category) => {
+            const isOpen = activeDropdown === category.slug;
 
-                  setActiveDropdown(
-                    activeDropdown === category.id
-                      ? null
-                      : category.id
-                  );
-                }}
+            return (
+              <div
+                key={category.slug}
                 className="
-                  flex h-full items-center
-                  justify-center gap-[5px]
-                  whitespace-nowrap
-                  text-[12px]
-                  font-normal
-                  leading-none
-                  text-white
-                  transition-opacity
-                  duration-200
-                  hover:opacity-80
-                  focus-visible:outline
-                  focus-visible:outline-2
-                  focus-visible:outline-white
-                  cursor-pointer
-                  sm:text-[12.5px]
-                  lg:text-[16px]
+                  flex h-full
+                  shrink-0
+                  items-center
                 "
               >
-                <span>{category.name}</span>
+                <button
+                  type="button"
+                  aria-expanded={isOpen}
+                  aria-controls={isOpen ? "category-mega-menu" : undefined}
+                  aria-haspopup="true"
+                  onClick={() => handleCategoryClick(category)}
+                  className="
+                    flex h-full
+                    items-center
+                    justify-center
+                    gap-[5px]
+                    whitespace-nowrap
+                    text-[12px]
+                    font-normal
+                    leading-none
+                    text-white
+                    cursor-pointer
+                    transition-opacity
+                    duration-200
 
-                <ChevronDown
-                  size={11}
-                  strokeWidth={2}
-                  className={
-                    "shrink-0 transition-transform " +
-                    (activeDropdown === category.id
-                      ? "rotate-180"
-                      : "")
-                  }
-                />
-              </button>
-            </div>
-          ))}
+                    hover:opacity-80
+
+                    focus-visible:outline-2
+                    focus-visible:outline-white
+
+                    sm:text-[12.5px]
+                    lg:text-[15px]
+                    xl:text-[16px]
+                  "
+                >
+                  <span>{category.title}</span>
+
+                  <ChevronDown
+                    size={12}
+                    strokeWidth={2}
+                    className={`
+                      shrink-0
+                      transition-transform duration-200
+                      ${isOpen ? "rotate-180" : ""}
+                    `}
+                  />
+                </button>
+              </div>
+            );
+          })}
         </div>
       </div>
 
-      {categories.map((category) =>
-        category.items.length > 0 &&
-        activeDropdown === category.id ? (
-          <div
-            key={category.id}
-            className="
-              absolute left-1/2 top-full
-              w-[min(350px,calc(100vw-24px))]
-              -translate-x-1/2
-              rounded-b-lg bg-white
-              p-3 shadow-lg
-            "
-          >
-            {category.items.map((item) => (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => {
-                  onCategorySelect(item);
-                  setActiveDropdown(null);
-                }}
-                className="
-                  block w-full rounded px-3 py-2
-                  text-left text-sm text-gray-700
-                  hover:bg-gray-100
-                "
-              >
-                {item.name}
-              </button>
-            ))}
-          </div>
-        ) : null
+      {/* =====================================
+          RESPONSIVE MEGA DROPDOWN
+      ===================================== */}
+      {activeDropdown && (
+        <div
+          className="
+            absolute left-0 top-full
+            z-50 w-full
+          "
+        >
+          {activeDropdown === "other-categories" ? (
+            <OtherCategoriesMenu onSelect={handleOtherCategorySelect} />
+          ) : selectedCategory ? (
+            <ProductMegaMenu
+              category={selectedCategory}
+              onSelect={handleProductSelect}
+            />
+          ) : null}
+        </div>
       )}
     </nav>
   );

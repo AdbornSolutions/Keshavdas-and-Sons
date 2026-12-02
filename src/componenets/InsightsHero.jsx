@@ -1,4 +1,3 @@
-
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -69,13 +68,7 @@ export default function InsightsHero() {
               <stop offset="100%" stopColor="#D8ECFF" />
             </linearGradient>
 
-            <linearGradient
-              id="insightsHeroRibbon"
-              x1="0"
-              y1="0"
-              x2="1"
-              y2="0"
-            >
+            <linearGradient id="insightsHeroRibbon" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0%" stopColor="#D8EDFF" />
               <stop offset="100%" stopColor="#A4D1F5" />
             </linearGradient>
@@ -174,9 +167,7 @@ export default function InsightsHero() {
               "
             >
               Insights &amp; Industry
-              <span className="block">
-                Perspectives
-              </span>
+              <span className="block">Perspectives</span>
             </h1>
 
             {/* DESCRIPTION */}
@@ -189,9 +180,8 @@ export default function InsightsHero() {
                 xl:mt-[22px]
               "
             >
-              Stay updated with expert articles, market
-              trends, regulatory updates and knowledge
-              resources from the pharmaceutical and
+              Stay updated with expert articles, market trends, regulatory
+              updates and knowledge resources from the pharmaceutical and
               Ayurveda industry.
             </p>
 
@@ -264,9 +254,7 @@ export default function InsightsHero() {
               "
             >
               Insights &amp; Industry
-              <span className="block">
-                Perspectives
-              </span>
+              <span className="block">Perspectives</span>
             </h1>
 
             {/* DESCRIPTION */}
@@ -278,9 +266,8 @@ export default function InsightsHero() {
                 sm:text-[17px]
               "
             >
-              Stay updated with expert articles, market
-              trends, regulatory updates and knowledge
-              resources from the pharmaceutical and
+              Stay updated with expert articles, market trends, regulatory
+              updates and knowledge resources from the pharmaceutical and
               Ayurveda industry.
             </p>
 
