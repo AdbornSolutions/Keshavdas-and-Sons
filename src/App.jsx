@@ -12,6 +12,7 @@ import Insights from "./pages/Insights";
 import Partnership from "./pages/Partnership";
 import ProductDetails from "./pages/ProductDetails";
 import QualityCompliance from "./pages/QualityCompliance";
+import GlobalReach from "./pages/GlobalReach";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -41,6 +42,7 @@ function App() {
         />
         <Route path="/quality-compliance" element={<QualityCompliance />} />
         <Route path="/insights" element={<Insights />} />
+        <Route path="/global-reach" element={<GlobalReach />} />
       </Routes>
       <Footer />
     </>

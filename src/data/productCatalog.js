@@ -1,11 +1,17 @@
+import adhdWakefulness from "./products/adhdWakefulness";
+import antiAnxiety from "./products/antiAnxiety";
+import antiParasite from "./products/antiParasite";
+import edMedicines from "./products/edMedicines";
+import painKiller from "./products/painKiller";
+
 import ArogyavardhiniVati from "../assets/arogyavardhini-vati.webp";
 import AshwagandhaCapsules from "../assets/ashwagandha-capsules.webp";
 import Ashwagandha from "../assets/ashwagandha.webp";
 import Aspadol100 from "../assets/aspadol-100.webp";
 import Aspadol50 from "../assets/aspadol-50.webp";
 import AspadolER150 from "../assets/aspadol-er-150.webp";
-import AspadolER200 from "../assets/aspadol-er-200.webp";
 import AspadolER200Alt from "../assets/aspadol-er-200-alt.webp";
+import AspadolER200 from "../assets/aspadol-er-200.webp";
 import DhanwantharamThailam from "../assets/dhanwantharam-thailam.webp";
 import MahanarayanTail from "../assets/mahanarayan-tail.webp";
 import NeemFaceWash from "../assets/neem-face-wash.webp";
@@ -16,6 +22,11 @@ import TriphalaChurna from "../assets/triphala-churna.webp";
 import Typenta100 from "../assets/typenta-100.webp";
 
 const productCatalog = [
+  painKiller,
+  antiAnxiety,
+  antiParasite,
+  adhdWakefulness,
+  edMedicines,
   {
     slug: "tapentadol",
     title: "Tapentadol Formulations",
@@ -240,8 +251,7 @@ const productCatalog = [
         supplyType: "Subject to availability and applicable regulations",
         image: NeemFaceWash,
         images: [NeemFaceWash],
-        shortDescription:
-          "Herbal face wash formulated with neem and turmeric.",
+        shortDescription: "Herbal face wash formulated with neem and turmeric.",
       },
     ],
   },
@@ -270,6 +280,24 @@ export function getAllProducts() {
       categoryTitle: category.title,
     })),
   );
+}
+
+export function getCategoryBySlug(categorySlug) {
+  return (
+    productCatalog.find((category) => category.slug === categorySlug) ?? null
+  );
+}
+
+export function getCategoryProducts(categorySlug) {
+  return getCategoryBySlug(categorySlug)?.products ?? [];
+}
+
+export function getCategoryUrl(categorySlug) {
+  return `/products?category=${encodeURIComponent(categorySlug)}`;
+}
+
+export function getProductUrl(categorySlug, productSlug) {
+  return `/product/${encodeURIComponent(categorySlug)}/${encodeURIComponent(productSlug)}`;
 }
 
 export default productCatalog;

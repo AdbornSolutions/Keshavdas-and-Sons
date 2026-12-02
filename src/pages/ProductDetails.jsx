@@ -17,6 +17,7 @@ import {
   Send,
   ShieldCheck,
   Target,
+  BadgeDollarSign,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 
@@ -48,6 +49,16 @@ const getImages = (product) => {
 const getSpecifications = (product, category) =>
   [
     {
+      icon: Pill,
+      label: "Molecule",
+      value: product.molecule,
+    },
+    {
+      icon: Factory,
+      label: "Manufacturer",
+      value: product.manufacturer,
+    },
+    {
       icon: Layers3,
       label: "Strength",
       value: product.strength,
@@ -77,26 +88,12 @@ const getSpecifications = (product, category) =>
       label: "Supply Type",
       value: product.supplyType,
     },
+    {
+      icon: BadgeDollarSign,
+      label: "Price Note",
+      value: product.priceNote,
+    },
   ].filter((item) => item.value);
-
-const defaultPackaging = [
-  {
-    label: "Primary Packing",
-    value: "On request",
-  },
-  {
-    label: "Secondary Packing",
-    value: "On request",
-  },
-  {
-    label: "Bulk Packing",
-    value: "Subject to requirements",
-  },
-  {
-    label: "Supply Options",
-    value: "Subject to applicable regulations",
-  },
-];
 
 /* =====================================
    SECTION HEADING
@@ -288,7 +285,7 @@ function ProductInformation({ product, category }) {
           xl:text-[16px]
         "
       >
-        {product.shortDescription ||
+        {product.shortDescription || product.description ||
           `Enquire about ${product.name}, product specifications, availability and sourcing information.`}
       </p>
 
@@ -654,9 +651,13 @@ function ProductTabs({ product, category, activeTab, setActiveTab }) {
 ===================================== */
 
 function PackagingInformation({ product }) {
-  const packaging = product.packaging?.length
+  const packaging = Array.isArray(product.packaging) && product.packaging.length
     ? product.packaging
-    : defaultPackaging;
+    : [
+        { label: "Primary Packing", value: product.packing || "On request" },
+        { label: "Manufacturer", value: product.manufacturer },
+        { label: "Supply Options", value: product.supplyType || "Subject to applicable regulations" },
+      ].filter((item) => item.value);
 
   return (
     <section
@@ -686,15 +687,19 @@ function PackagingInformation({ product }) {
           lg:h-full
         "
       >
-        <img
-          src={product.packagingImage || product.image}
-          alt={`${product.name} packaging`}
-          loading="lazy"
-          className="
-            h-full w-full
-            object-contain
-          "
-        />
+        {product.packagingImage || product.image ? (
+          <img
+            src={product.packagingImage || product.image}
+            alt={`${product.name} packaging`}
+            loading="lazy"
+            className="h-full w-full object-contain"
+          />
+        ) : (
+          <div className="flex flex-col items-center gap-3 text-[#8CA0B8]">
+            <Package size={64} strokeWidth={1.2} aria-hidden="true" />
+            <span className="text-sm">Packaging image unavailable</span>
+          </div>
+        )}
       </div>
 
       {/* Packaging details */}
@@ -888,15 +893,16 @@ function ComplementaryProducts({
                   bg-[#EDF3FA]
                 "
               >
-                <img
-                  src={item.image}
-                  alt={item.name}
-                  loading="lazy"
-                  className="
-                    h-full w-full
-                    object-contain
-                  "
-                />
+                {item.image ? (
+                  <img
+                    src={item.image}
+                    alt={item.name}
+                    loading="lazy"
+                    className="h-full w-full object-contain"
+                  />
+                ) : (
+                  <Package size={40} strokeWidth={1.2} className="text-[#9CADC2]" aria-label="Image unavailable" />
+                )}
               </div>
 
               <div className="min-w-0 flex-1">
@@ -1152,7 +1158,7 @@ function ProductDetailsContent({ category, product }) {
 
           <ChevronRight size={13} />
 
-          <Link to="/product" className="hover:text-[#FF781F]">
+          <Link to="/products" className="hover:text-[#FF781F]">
             Products
           </Link>
 

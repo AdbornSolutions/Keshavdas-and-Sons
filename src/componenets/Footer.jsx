@@ -1,13 +1,31 @@
+
 import { Link } from "react-router-dom";
 import KNSLogo from "../assets/kns-logo.webp";
-import { getAllProducts } from "../data/productCatalog";
+import { getCategoryBySlug } from "../data/productCatalog";
 
-const productLinks = getAllProducts()
-  .filter((product) => product.categorySlug !== "ayurvedic")
-  .map((product) => ({
-    name: product.name,
-    path: `/product/${product.categorySlug}/${product.slug}`,
-  }));
+// =====================================
+// FOOTER PRODUCTS
+// ONLY PRODUCTS FROM "tapentadol"
+// REMOVE DUPLICATE PRODUCT NAMES
+// =====================================
+
+const tapentadolCategory = getCategoryBySlug("tapentadol");
+
+const productLinks = Array.from(
+  new Map(
+    (tapentadolCategory?.products || []).map((product) => [
+      product.name.trim().toLowerCase(),
+      {
+        name: product.name,
+        path: `/product/tapentadol/${product.slug}`,
+      },
+    ])
+  ).values()
+);
+
+// =====================================
+// FOOTER NAVIGATION LINKS
+// =====================================
 
 const footerLinks = [
   {
@@ -15,7 +33,10 @@ const footerLinks = [
     links: [
       { name: "About Us", path: "/about" },
       { name: "Global Reach", path: "/global-reach" },
-      { name: "Quality & Compliance", path: "/quality-compliance" },
+      {
+        name: "Quality & Compliance",
+        path: "/quality-compliance",
+      },
       { name: "Contact Us", path: "/contact" },
     ],
   },
@@ -29,10 +50,17 @@ const footerLinks = [
       { name: "Insights", path: "/insights" },
       { name: "Export Process", path: "/export-process" },
       { name: "FAQs", path: "/faqs" },
-      { name: "Regulatory Information", path: "/regulatory-information" },
+      {
+        name: "Regulatory Information",
+        path: "/regulatory-information",
+      },
     ],
   },
 ];
+
+// =====================================
+// CONTACT INFORMATION
+// =====================================
 
 const contactDetails = [
   {
@@ -49,6 +77,10 @@ const contactDetails = [
   },
 ];
 
+// =====================================
+// MAIN FOOTER COMPONENT
+// =====================================
+
 export default function Footer() {
   return (
     <footer
@@ -61,7 +93,9 @@ export default function Footer() {
       <div
         className="
           mx-auto flex w-full
-          max-w-[1440px] lg:min-w-[90%] flex-col
+          max-w-[1440px]
+          lg:min-w-[90%]
+          flex-col
           px-5 pt-12 pb-6
           sm:px-10
           lg:px-[72px]
@@ -70,7 +104,10 @@ export default function Footer() {
           xl:pb-[30px]
         "
       >
-        {/* TOP FOOTER */}
+        {/* =====================================
+            TOP FOOTER
+        ===================================== */}
+
         <div
           className="
             grid grid-cols-1
@@ -81,7 +118,10 @@ export default function Footer() {
             xl:gap-x-[30px]
           "
         >
-          {/* Logo and description */}
+          {/* =====================================
+              LOGO AND DESCRIPTION
+          ===================================== */}
+
           <div className="flex flex-col items-start">
             <Link
               to="/"
@@ -119,9 +159,15 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Navigation links */}
+          {/* =====================================
+              COMPANY, PRODUCTS, RESOURCES
+          ===================================== */}
+
           {footerLinks.map((section) => (
-            <div key={section.title} className="flex flex-col items-start">
+            <div
+              key={section.title}
+              className="flex flex-col items-start"
+            >
               <h3
                 className="
                   mb-[24px]
@@ -137,7 +183,7 @@ export default function Footer() {
 
               <ul className="flex flex-col gap-[17px]">
                 {section.links.map((link) => (
-                  <li key={link.name}>
+                  <li key={link.path}>
                     <Link
                       to={link.path}
                       className="
@@ -159,7 +205,10 @@ export default function Footer() {
             </div>
           ))}
 
-          {/* Contact */}
+          {/* =====================================
+              CONTACT
+          ===================================== */}
+
           <div className="flex flex-col items-start">
             <h3
               className="
@@ -211,7 +260,10 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* LARGE BRAND NAME */}
+        {/* =====================================
+            LARGE BRAND NAME
+        ===================================== */}
+
         <div
           className="
             mt-[55px]
@@ -235,7 +287,10 @@ export default function Footer() {
           </p>
         </div>
 
-        {/* DIVIDER */}
+        {/* =====================================
+            DIVIDER
+        ===================================== */}
+
         <div
           className="
             mt-[32px]
@@ -245,7 +300,10 @@ export default function Footer() {
           "
         />
 
-        {/* BOTTOM FOOTER */}
+        {/* =====================================
+            BOTTOM FOOTER
+        ===================================== */}
+
         <div
           className="
             mt-[26px]
@@ -259,7 +317,8 @@ export default function Footer() {
             xl:mt-[30px]
           "
         >
-          {/* Copyright */}
+          {/* COPYRIGHT */}
+
           <p
             className="
               text-[12px]
@@ -268,10 +327,12 @@ export default function Footer() {
               sm:text-[13px]
             "
           >
-            © 2026 Keshavdas &amp; Sons Pharma Exporter. All rights reserved.
+            © 2026 Keshavdas &amp; Sons Pharma Exporter.
+            All rights reserved.
           </p>
 
-          {/* Disclaimer */}
+          {/* DISCLAIMER */}
+
           <p
             className="
               text-center
@@ -285,7 +346,8 @@ export default function Footer() {
             destination country.
           </p>
 
-          {/* Legal links */}
+          {/* LEGAL LINKS */}
+
           <div
             className="
               flex items-center
