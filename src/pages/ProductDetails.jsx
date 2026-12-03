@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import {
   ArrowLeft,
   ArrowRight,
@@ -24,6 +25,24 @@ import { useEffect, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 
 import { getProduct } from "../data/productCatalog";
+
+/* =====================================
+   FADE UP SCROLL ANIMATION
+===================================== */
+const fadeUp = {
+  hidden: { opacity: 0, y: 50 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.7, ease: "easeOut" },
+  },
+};
+
+const viewport = {
+  once: true,
+  amount: 0.15,
+  margin: "0px 0px -60px 0px",
+};
 
 /* =====================================
    UTILITIES
@@ -1145,9 +1164,12 @@ function ProductDetailsContent({ category, product }) {
           xl:px-[60px]
         "
       >
-        {/* BREADCRUMB */}
-        <nav
+        {/* BREADCRUMB — LOAD ANIMATION */}
+        <motion.nav
           aria-label="Breadcrumb"
+          initial="hidden"
+          animate="visible"
+          variants={fadeUp}
           className="
             flex flex-wrap
             items-center gap-[9px]
@@ -1179,18 +1201,14 @@ function ProductDetailsContent({ category, product }) {
 
           <ChevronRight size={13} />
 
-          <span
-            className="
-              font-semibold
-              text-[#FF781F]
-            "
-          >
-            {product.name}
-          </span>
-        </nav>
+          <span className="font-semibold text-[#FF781F]">{product.name}</span>
+        </motion.nav>
 
-        {/* PRODUCT IMAGE + DETAILS */}
-        <section
+        {/* PRODUCT IMAGE + DETAILS — LOAD ANIMATION */}
+        <motion.section
+          initial="hidden"
+          animate="visible"
+          variants={fadeUp}
           className="
             grid grid-cols-1
             items-start gap-[25px]
@@ -1205,29 +1223,57 @@ function ProductDetailsContent({ category, product }) {
           />
 
           <ProductInformation product={product} category={category} />
-        </section>
+        </motion.section>
 
-        {/* DYNAMIC TABS */}
-        <ProductTabs
-          product={product}
-          category={category}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
-        />
+        {/* DYNAMIC TABS — SCROLL ANIMATION */}
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={viewport}
+          variants={fadeUp}
+        >
+          <ProductTabs
+            product={product}
+            category={category}
+            activeTab={activeTab}
+            setActiveTab={setActiveTab}
+          />
+        </motion.div>
 
-        {/* PACKAGING */}
-        <PackagingInformation product={product} />
+        {/* PACKAGING — SCROLL ANIMATION */}
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={viewport}
+          variants={fadeUp}
+        >
+          <PackagingInformation product={product} />
+        </motion.div>
 
-        {/* RELATED PRODUCTS */}
-        <ComplementaryProducts
-          category={category}
-          product={product}
-          slideIndex={slideIndex}
-          setSlideIndex={setSlideIndex}
-        />
+        {/* RELATED PRODUCTS — SCROLL ANIMATION */}
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={viewport}
+          variants={fadeUp}
+        >
+          <ComplementaryProducts
+            category={category}
+            product={product}
+            slideIndex={slideIndex}
+            setSlideIndex={setSlideIndex}
+          />
+        </motion.div>
 
-        {/* EXPORT CTA */}
-        <ExportEnquiryBanner product={product} category={category} />
+        {/* EXPORT CTA — SCROLL ANIMATION */}
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={viewport}
+          variants={fadeUp}
+        >
+          <ExportEnquiryBanner product={product} category={category} />
+        </motion.div>
       </div>
     </main>
   );
