@@ -1,6 +1,7 @@
 import {
   ArrowLeft,
   ArrowRight,
+  BadgeDollarSign,
   Box,
   CalendarDays,
   ChevronRight,
@@ -17,7 +18,6 @@ import {
   Send,
   ShieldCheck,
   Target,
-  BadgeDollarSign,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 
@@ -285,7 +285,8 @@ function ProductInformation({ product, category }) {
           xl:text-[16px]
         "
       >
-        {product.shortDescription || product.description ||
+        {product.shortDescription ||
+          product.description ||
           `Enquire about ${product.name}, product specifications, availability and sourcing information.`}
       </p>
 
@@ -651,13 +652,17 @@ function ProductTabs({ product, category, activeTab, setActiveTab }) {
 ===================================== */
 
 function PackagingInformation({ product }) {
-  const packaging = Array.isArray(product.packaging) && product.packaging.length
-    ? product.packaging
-    : [
-        { label: "Primary Packing", value: product.packing || "On request" },
-        { label: "Manufacturer", value: product.manufacturer },
-        { label: "Supply Options", value: product.supplyType || "Subject to applicable regulations" },
-      ].filter((item) => item.value);
+  const packaging =
+    Array.isArray(product.packaging) && product.packaging.length
+      ? product.packaging
+      : [
+          { label: "Primary Packing", value: product.packing || "On request" },
+          { label: "Manufacturer", value: product.manufacturer },
+          {
+            label: "Supply Options",
+            value: product.supplyType || "Subject to applicable regulations",
+          },
+        ].filter((item) => item.value);
 
   return (
     <section
@@ -901,7 +906,12 @@ function ComplementaryProducts({
                     className="h-full w-full object-contain"
                   />
                 ) : (
-                  <Package size={40} strokeWidth={1.2} className="text-[#9CADC2]" aria-label="Image unavailable" />
+                  <Package
+                    size={40}
+                    strokeWidth={1.2}
+                    className="text-[#9CADC2]"
+                    aria-label="Image unavailable"
+                  />
                 )}
               </div>
 
@@ -1128,6 +1138,7 @@ function ProductDetailsContent({ category, product }) {
         className="
           mx-auto w-full
           max-w-[1440px]
+          lg:min-w-[90%]
           px-4 pb-[35px]
           sm:px-8
           lg:px-[50px]

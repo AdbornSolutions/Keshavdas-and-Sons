@@ -148,7 +148,7 @@ export default function PartnershipHero() {
                   inline-flex min-h-[42px]
                   items-center justify-center
                   gap-[12px]
-                  rounded-full
+                  rounded-[12px]
                   bg-[#FF790B]
                   px-[23px]
                   text-[13px] font-semibold

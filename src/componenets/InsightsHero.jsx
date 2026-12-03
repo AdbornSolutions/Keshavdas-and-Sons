@@ -120,6 +120,7 @@ export default function InsightsHero() {
           className="
             relative z-10 mx-auto flex w-full
             max-w-[1440px] items-center
+            lg:min-w-[90%]
             lg:min-h-[440px]
             xl:min-h-[500px]
             2xl:min-h-[550px]
