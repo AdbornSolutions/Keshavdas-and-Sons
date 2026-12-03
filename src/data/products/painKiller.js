@@ -1,3 +1,30 @@
+import Aspadol100 from "../../assets/aspadol-100.webp";
+import Aspadol50 from "../../assets/aspadol-50.webp";
+import AspadolER150 from "../../assets/aspadol-er-150.webp";
+import AspadolER200Alt from "../../assets/aspadol-er-200-alt.webp";
+import AspadolER200 from "../../assets/aspadol-er-200.webp";
+import Lingesic300 from "../../assets/lingesic-300.webp";
+import Lingesic450 from "../../assets/lingesic-450.webp";
+import Nerviash300 from "../../assets/nerviash-300.webp";
+import Nerviash450 from "../../assets/nerviash-450.webp";
+import Nervigesic75 from "../../assets/nervigesic-75.webp";
+import Nervigesic150 from "../../assets/nervigesic-150.webp";
+import Nervigesic300 from "../../assets/nervigesic-300.webp";
+import Nervigesic450 from "../../assets/nervigesic-450.webp";
+import Nerviguard150 from "../../assets/nerviguard-150.webp";
+import Nerviguard300 from "../../assets/nerviguard-300.webp";
+import Nerviguard450 from "../../assets/nerviguard-450.webp";
+import Nervisign300 from "../../assets/nervisign-300.webp";
+import Nervismart300 from "../../assets/nervismart-300.webp";
+import Nervismart450 from "../../assets/nervismart-450.webp";
+import Prebasun75 from "../../assets/prebasun-75.webp";
+import Prebasun300 from "../../assets/prebasun-300.webp";
+import Prebasun450 from "../../assets/prebasun-450.webp";
+import Tapaday100 from "../../assets/tapaday-100.webp";
+import Tapaday200 from "../../assets/tapaday-200.webp";
+import Typenta100 from "../../assets/typenta-100.webp";
+import TypentaER200 from "../../assets/typenta-er-200.webp";
+
 const painKiller = {
   slug: "pain-killer",
   title: "Pain Killer",
@@ -15,8 +42,8 @@ const painKiller = {
       manufacturer: "JEERIMA",
       priceNote: "35 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Typenta100,
+      images: [Typenta100],
       shortDescription:
         "Tapentadol is a centrally acting opioid analgesic used for the management of moderate to severe pain. It works through its action on opioid receptors and inhibition of norepinephrine reuptake, helping provide pain relief. It is available in different strengths and formulations, depending on the manufacturer and approved product specifications. Tapentadol is a prescription-only medicine and should be used strictly under medical supervision.",
     },
@@ -32,8 +59,8 @@ const painKiller = {
       manufacturer: "JEERIMA",
       priceNote: "70 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: TypentaER200,
+      images: [TypentaER200],
       shortDescription:
         "Tapentadol is a centrally acting opioid analgesic used for the management of moderate to severe pain. It works through its action on opioid receptors and inhibition of norepinephrine reuptake, helping provide pain relief. It is available in different strengths and formulations, depending on the manufacturer and approved product specifications. Tapentadol is a prescription-only medicine and should be used strictly under medical supervision.",
     },
@@ -49,8 +76,8 @@ const painKiller = {
       manufacturer: "ORANGE",
       priceNote: "40 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Tapaday100,
+      images: [Tapaday100],
       shortDescription:
         "Tapentadol is a centrally acting opioid analgesic used for the management of moderate to severe pain. It works through its action on opioid receptors and inhibition of norepinephrine reuptake, helping provide pain relief. It is available in different strengths and formulations, depending on the manufacturer and approved product specifications. Tapentadol is a prescription-only medicine and should be used strictly under medical supervision.",
     },
@@ -66,8 +93,8 @@ const painKiller = {
       manufacturer: "ORANGE",
       priceNote: "70 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Tapaday200,
+      images: [Tapaday200],
       shortDescription:
         "Tapentadol is a centrally acting opioid analgesic used for the management of moderate to severe pain. It works through its action on opioid receptors and inhibition of norepinephrine reuptake, helping provide pain relief. It is available in different strengths and formulations, depending on the manufacturer and approved product specifications. Tapentadol is a prescription-only medicine and should be used strictly under medical supervision.",
     },
@@ -83,8 +110,8 @@ const painKiller = {
       manufacturer: "SIGNATURE",
       priceNote: "35 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Aspadol100,
+      images: [Aspadol100],
       shortDescription:
         "Tapentadol is a centrally acting opioid analgesic used for the management of moderate to severe pain. It works through its action on opioid receptors and inhibition of norepinephrine reuptake, helping provide pain relief. It is available in different strengths and formulations, depending on the manufacturer and approved product specifications. Tapentadol is a prescription-only medicine and should be used strictly under medical supervision.",
     },
@@ -100,8 +127,8 @@ const painKiller = {
       manufacturer: "SIGNATURE",
       priceNote: "35 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Aspadol50,
+      images: [Aspadol50],
       shortDescription:
         "Tapentadol is a centrally acting opioid analgesic used for the management of moderate to severe pain. It works through its action on opioid receptors and inhibition of norepinephrine reuptake, helping provide pain relief. It is available in different strengths and formulations, depending on the manufacturer and approved product specifications. Tapentadol is a prescription-only medicine and should be used strictly under medical supervision.",
     },
@@ -117,8 +144,8 @@ const painKiller = {
       manufacturer: "SIGNATURE",
       priceNote: "70 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: AspadolER150,
+      images: [AspadolER150],
       shortDescription:
         "Tapentadol is a centrally acting opioid analgesic used for the management of moderate to severe pain. It works through its action on opioid receptors and inhibition of norepinephrine reuptake, helping provide pain relief. It is available in different strengths and formulations, depending on the manufacturer and approved product specifications. Tapentadol is a prescription-only medicine and should be used strictly under medical supervision.",
     },
@@ -134,8 +161,8 @@ const painKiller = {
       manufacturer: "SIGNATURE",
       priceNote: "70 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: AspadolER200Alt,
+      images: [AspadolER200Alt, AspadolER200],
       shortDescription:
         "Tapentadol is a centrally acting opioid analgesic used for the management of moderate to severe pain. It works through its action on opioid receptors and inhibition of norepinephrine reuptake, helping provide pain relief. It is available in different strengths and formulations, depending on the manufacturer and approved product specifications. Tapentadol is a prescription-only medicine and should be used strictly under medical supervision.",
     },
@@ -151,8 +178,8 @@ const painKiller = {
       manufacturer: "JEERIMA",
       priceNote: "16 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Lingesic300,
+      images: [Lingesic300],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -168,8 +195,8 @@ const painKiller = {
       manufacturer: "JEERIMA",
       priceNote: "22 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Lingesic450,
+      images: [Lingesic450],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -185,8 +212,8 @@ const painKiller = {
       manufacturer: "SIGNATURE",
       priceNote: "16 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nervisign300,
+      images: [Nervisign300],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -202,8 +229,8 @@ const painKiller = {
       manufacturer: "FORTUNE",
       priceNote: "12 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nerviguard150,
+      images: [Nerviguard150],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -219,8 +246,8 @@ const painKiller = {
       manufacturer: "FORTUNE",
       priceNote: "16 USDEach box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nerviguard300,
+      images: [Nerviguard300],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -236,8 +263,8 @@ const painKiller = {
       manufacturer: "FORTUNE",
       priceNote: "22 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nerviguard450,
+      images: [Nerviguard450],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -253,8 +280,8 @@ const painKiller = {
       manufacturer: "HEALING PHARMA",
       priceNote: "16 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nervismart300,
+      images: [Nervismart300],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -270,8 +297,8 @@ const painKiller = {
       manufacturer: "HEALING PHARMA",
       priceNote: "22 USDEach box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nervismart450,
+      images: [Nervismart450],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -287,8 +314,8 @@ const painKiller = {
       manufacturer: "HEALING PHARMA",
       priceNote: "16 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nervismart300,
+      images: [Nervismart300],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -304,8 +331,8 @@ const painKiller = {
       manufacturer: "ASHER PHARMA",
       priceNote: "16 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nerviash300,
+      images: [Nerviash300],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -321,8 +348,8 @@ const painKiller = {
       manufacturer: "ASHER PHARMA",
       priceNote: "22 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nerviash450,
+      images: [Nerviash450],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -338,8 +365,8 @@ const painKiller = {
       manufacturer: "SUNRISE",
       priceNote: "16 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Prebasun300,
+      images: [Prebasun300],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -355,8 +382,8 @@ const painKiller = {
       manufacturer: "SUNRISE",
       priceNote: "10 USDEach box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Prebasun75,
+      images: [Prebasun75],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -372,8 +399,8 @@ const painKiller = {
       manufacturer: "SUNRISE",
       priceNote: "22 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Prebasun450,
+      images: [Prebasun450],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -389,8 +416,8 @@ const painKiller = {
       manufacturer: "SIGNATURE",
       priceNote: "16 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nervigesic300,
+      images: [Nervigesic300],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -406,8 +433,8 @@ const painKiller = {
       manufacturer: "SIGNATURE",
       priceNote: "10 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nervigesic75,
+      images: [Nervigesic75],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -423,8 +450,8 @@ const painKiller = {
       manufacturer: "SIGNATURE",
       priceNote: "16 USD Each box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nervigesic150,
+      images: [Nervigesic150],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },
@@ -440,8 +467,8 @@ const painKiller = {
       manufacturer: "SIGNATURE",
       priceNote: "22 USDEach box 150 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Nervigesic450,
+      images: [Nervigesic450],
       shortDescription:
         "Pregabalin is a prescription medicine belonging to the anticonvulsant class. It is commonly used for the management of neuropathic (nerve-related) pain, fibromyalgia, and certain seizure disorders. It works by regulating the release of specific neurotransmitters involved in nerve signalling, helping reduce abnormal nerve activity. Pregabalin is available in different strengths and formulations depending on the manufacturer.",
     },

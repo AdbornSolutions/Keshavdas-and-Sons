@@ -148,7 +148,6 @@ export default function FeaturedBrands() {
       hover:-translate-y-[4px]
       sm:h-[130px] sm:w-[130px]
       xl:h-[160px] xl:w-[160px]
-      ${brand.id === 5 ? "bg-[#666]" : "bg-transparent"}
     `}
               >
                 <img

@@ -1,3 +1,8 @@
+import { Autoplay } from "swiper/modules";
+import { Swiper, SwiperSlide } from "swiper/react";
+
+import "swiper/css";
+
 import Baidyanath from "../assets/baidyanath.webp";
 import Dabur from "../assets/daburtree.webp";
 import Dhootapapeshwar from "../assets/dhootapapeshwar.webp";
@@ -114,61 +119,76 @@ export default function AyurvedicBrands() {
           </div>
         </div>
 
-        {/* Brand logos - Responsive scroll */}
+        {/* Brand logos - Responsive infinite slider */}
         <div
           className="
-            mt-[30px] w-full
-            overflow-x-auto
-            scroll-smooth
-            pb-3
-            [scrollbar-width:none]
-            [&::-webkit-scrollbar]:hidden
+            mt-[30px] w-full overflow-hidden py-1
             xl:mt-[30px]
-            xl:overflow-visible
-            xl:pb-0
           "
         >
-          <div
-            className="
-              flex w-max items-center
-              gap-[18px]
-              sm:gap-[24px]
-              xl:w-full
-              xl:justify-between
-              xl:gap-0
-            "
+          <Swiper
+            modules={[Autoplay]}
+            slidesPerView={2}
+            spaceBetween={18}
+            loop
+            speed={4500}
+            autoplay={{
+              delay: 0,
+              disableOnInteraction: false,
+            }}
+            breakpoints={{
+              480: {
+                slidesPerView: 3,
+                spaceBetween: 20,
+              },
+              768: {
+                slidesPerView: 4,
+                spaceBetween: 24,
+              },
+              1024: {
+                slidesPerView: 5,
+                spaceBetween: 24,
+              },
+              1280: {
+                slidesPerView: 6,
+                spaceBetween: 24,
+              },
+            }}
+            className="w-full [&_.swiper-wrapper]:!ease-linear"
           >
             {brands.map((brand) => (
-              <a
+              <SwiperSlide
                 key={brand.id}
-                href={brand.link}
-                aria-label={`Explore ${brand.name}`}
-                className="
-                  group flex shrink-0
-                  h-[105px] w-[105px]
-                  items-center justify-center
-                  overflow-hidden
-                  rounded-full
-                  transition-all duration-300
-                  hover:-translate-y-[4px]
-                  sm:h-[120px] sm:w-[120px]
-                  xl:h-[133px] xl:w-[133px]
-                "
+                className="!flex items-center justify-center"
               >
-                <img
-                  src={brand.logo}
-                  alt={`${brand.name} logo`}
-                  loading="lazy"
+                <a
+                  href={brand.link}
+                  aria-label={`Explore ${brand.name}`}
                   className="
-                    block h-full w-full
-                    object-contain
-                    transition-transform duration-300
-                    group-hover:scale-105
+                    group flex h-[105px] w-[105px]
+                    items-center justify-center
+                    overflow-hidden rounded-full
+                    transition-all duration-300
+                    hover:-translate-y-[4px]
+                    sm:h-[120px] sm:w-[120px]
+                    xl:h-[133px] xl:w-[133px]
                   "
-                />
-              </a>
+                >
+                  <img
+                    src={brand.logo}
+                    alt={`${brand.name} logo`}
+                    loading="lazy"
+                    className="
+                      block h-full w-full
+                      object-contain
+                      transition-transform duration-300
+                      group-hover:scale-105
+                    "
+                  />
+                </a>
+              </SwiperSlide>
             ))}
-          </div>
+          </Swiper>
         </div>
       </div>
     </section>
