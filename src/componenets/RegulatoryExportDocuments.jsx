@@ -1,10 +1,10 @@
 import {
-  FlaskConical,
+  ClipboardList,
   FileText,
+  FlaskConical,
+  Globe2,
   Package,
   ShieldCheck,
-  ClipboardList,
-  Globe2,
 } from "lucide-react";
 import documentsImage from "../assets/regulatory-export-documents.webp";
 
@@ -54,7 +54,10 @@ export default function RegulatoryExportDocuments() {
           <p className="text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#10264F] sm:text-[12px]">
             Regulatory Documentation
           </p>
-          <span aria-hidden="true" className="mt-[9px] block h-[3px] w-[57px] bg-[#F47712]" />
+          <span
+            aria-hidden="true"
+            className="mt-[9px] block h-[3px] w-[57px] bg-[#ff6f61]"
+          />
           <h2
             id="regulatory-export-documents-title"
             className="mt-[13px] font-serif text-[clamp(32px,3.1vw,46px)] font-bold leading-[1.1] tracking-[-0.035em] text-[#081A40]"
@@ -74,7 +77,12 @@ export default function RegulatoryExportDocuments() {
                 key={title}
                 className="flex min-w-0 items-start gap-3 rounded-[11px] border border-[#E6EDF5] bg-white/95 px-[12px] py-[16px] shadow-[0_5px_13px_rgba(36,79,121,0.09)] sm:px-[14px] lg:min-h-[122px] xl:gap-[10px] xl:px-[12px]"
               >
-                <Icon aria-hidden="true" size={26} strokeWidth={1.85} className="mt-[2px] h-[26px] w-[26px] shrink-0 text-[#F47B14]" />
+                <Icon
+                  aria-hidden="true"
+                  size={26}
+                  strokeWidth={1.85}
+                  className="mt-[2px] h-[26px] w-[26px] shrink-0 text-[#ff6f61]"
+                />
                 <div className="min-w-0">
                   <h3 className="text-[12px] font-extrabold leading-[1.3] text-[#0A1D43] sm:text-[13px] xl:text-[12px] 2xl:text-[13px]">
                     {title}

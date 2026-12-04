@@ -88,7 +88,7 @@ export default function QualityHero() {
                 <span
                   className="
                     h-[3px] w-[28px]
-                    shrink-0 bg-[#FF790B]
+                    shrink-0 bg-[#ff6f61]
                     xl:w-[34px]
                   "
                 />
@@ -96,7 +96,7 @@ export default function QualityHero() {
                 <span
                   className="
                     text-[13px] font-semibold
-                    text-[#FF790B]
+                    text-[#ff6f61]
                     xl:text-[16px]
                   "
                 >
@@ -147,14 +147,14 @@ export default function QualityHero() {
                   inline-flex min-h-[44px]
                   cursor-pointer items-center
                   justify-center gap-[12px]
-                  rounded-full bg-[#FF790B]
+                  rounded-[12px] bg-[#ff6f61]
                   px-[25px]
                   text-[14px] font-semibold
                   text-white
                   shadow-[0_4px_12px_rgba(255,121,11,0.15)]
                   transition-all duration-300
                   hover:-translate-y-[2px]
-                  hover:bg-[#E86B00]
+                  hover:bg-[#ff5f61]
                   hover:shadow-[0_8px_20px_rgba(255,121,11,0.25)]
                   focus-visible:outline-2
                   focus-visible:outline-offset-4

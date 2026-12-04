@@ -107,7 +107,7 @@ export default function InternationalRequirements() {
             className="
               mt-4 block
               h-[3px] w-[60px]
-              bg-[#F58220]
+              bg-[#ff6f61]
             "
           />
 
@@ -166,7 +166,7 @@ export default function InternationalRequirements() {
                     items-center justify-center
                     rounded-[12px]
                     bg-white/75
-                    text-[#F58220]
+                    text-[#ff6f61]
                     shadow-[0_3px_12px_rgba(28,80,128,0.04)]
 
                     sm:h-[48px] sm:w-[48px]

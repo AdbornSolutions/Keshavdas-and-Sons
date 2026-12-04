@@ -60,7 +60,7 @@ export default function MarketsWeServe() {
 
           <span
             aria-hidden="true"
-            className="mt-[13px] block h-[3px] w-[60px] bg-[#F58220] sm:w-[66px]"
+            className="mt-[13px] block h-[3px] w-[60px] bg-[#ff6f61] sm:w-[66px]"
           />
 
           <p className="mt-[17px] max-w-[780px] text-[14px] leading-[1.65] text-[#35435A] sm:text-[15px] lg:text-[16px]">
@@ -91,7 +91,7 @@ export default function MarketsWeServe() {
                     size={23}
                     strokeWidth={1.9}
                     aria-hidden="true"
-                    className="h-[23px] w-[23px] shrink-0 text-[#F58917]"
+                    className="h-[23px] w-[23px] shrink-0 text-[#ff6f61]"
                   />
                   <h3 className="min-w-0 text-[16px] font-bold leading-[1.3] text-[#101B33] lg:text-[15px] xl:text-[17px]">
                     {name}

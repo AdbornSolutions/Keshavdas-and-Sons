@@ -133,7 +133,7 @@ export default function ReliableExportNetwork() {
               mt-[13px]
               block h-[3px]
               w-[58px]
-              bg-[#FF8317]
+              bg-[#ff6f61]
             "
           />
 
@@ -196,7 +196,7 @@ export default function ReliableExportNetwork() {
                       h-[30px]
                       w-[30px]
                       shrink-0
-                      text-[#F58A16]
+                      text-[#ff6f61]
 
                       sm:h-[33px]
                       sm:w-[33px]

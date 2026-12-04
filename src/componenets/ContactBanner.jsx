@@ -183,7 +183,7 @@ export default function ContactBanner() {
                   className="
                     h-[3px] w-[35px]
                     shrink-0
-                    bg-[#FF851C]
+                    bg-[#ff6f61]
                     xl:w-[45px]
                   "
                 />
@@ -216,7 +216,7 @@ export default function ContactBanner() {
               >
                 Let&apos;s Talk About Your
                 <span className="block">
-                  <span className="text-[#FF821D]">Pharmaceutical</span>{" "}
+                  <span className="text-[#ff6f61]">Pharmaceutical</span>{" "}
                   Requirements.
                 </span>
               </h1>

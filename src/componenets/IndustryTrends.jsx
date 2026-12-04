@@ -52,7 +52,7 @@ function TrendItem({ item, index }) {
         className="
           h-[34px] w-[34px]
           shrink-0
-          text-[#FF790B]
+          text-[#ff6f61]
           sm:h-[39px] sm:w-[39px]
           lg:h-[32px] lg:w-[32px]
           xl:h-[43px] xl:w-[43px]
@@ -181,7 +181,7 @@ export default function IndustryTrends() {
             className="
               mt-[12px]
               block h-[3px] w-[65px]
-              bg-[#FF790B]
+              bg-[#ff6f61]
               xl:w-[75px]
             "
           />

@@ -36,14 +36,19 @@ export default function RegulatoryInformationHero() {
           <p className="text-[11px] font-extrabold uppercase tracking-[0.095em] text-[#10234B] sm:text-[13px] lg:text-[14px]">
             Regulatory Information
           </p>
-          <span aria-hidden="true" className="mt-[12px] block h-[3px] w-[61px] bg-[#F47710]" />
+          <span
+            aria-hidden="true"
+            className="mt-[12px] block h-[3px] w-[61px] bg-[#ff6f61]"
+          />
 
           <h1
             id="regulatory-information-heading"
             className="mt-[20px] max-w-[550px] text-[clamp(38px,4.1vw,62px)] font-bold leading-[1.065] tracking-[-0.035em] text-[#081B42] sm:mt-[24px]"
             style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}
           >
-            Regulatory<br />Information
+            Regulatory
+            <br />
+            Information
           </h1>
 
           <p className="mt-[20px] max-w-[480px] text-[15px] leading-[1.6] text-[#25354C] sm:text-[17px] lg:mt-[22px] lg:text-[17px] xl:text-[18px]">
@@ -54,7 +59,7 @@ export default function RegulatoryInformationHero() {
 
           <Link
             to="/contact"
-            className="mt-[26px] inline-flex min-h-[49px] items-center justify-center gap-[16px] rounded-[10px] bg-[#F47710] px-[23px] py-[12px] text-[14px] font-bold text-white shadow-[0_5px_14px_rgba(220,101,6,0.15)] transition-colors hover:bg-[#D96105] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F47710] sm:text-[15px]"
+            className="mt-[26px] inline-flex min-h-[49px] items-center justify-center gap-[16px] rounded-[10px] bg-[#ff6f61] px-[23px] py-[12px] text-[14px] font-bold text-white shadow-[0_5px_14px_rgba(220,101,6,0.15)] transition-colors hover:bg-[#ff5f61] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F47710] sm:text-[15px]"
           >
             Get Regulatory Support
             <ArrowRight aria-hidden="true" size={18} strokeWidth={2} />
@@ -70,7 +75,10 @@ export default function RegulatoryInformationHero() {
             decoding="async"
             className="block h-full w-full object-cover object-center"
           />
-          <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[28px] bg-gradient-to-b from-[#EAF4FD] to-transparent" />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 top-0 h-[28px] bg-gradient-to-b from-[#EAF4FD] to-transparent"
+          />
         </div>
       </div>
     </section>

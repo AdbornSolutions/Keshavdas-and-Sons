@@ -96,7 +96,7 @@ export default function FAQBrowseTopics() {
             className="
               mt-[13px] block
               h-[3px] w-[58px]
-              bg-[#FA7B13]
+              bg-[#ff6f61]
             "
           />
 
@@ -179,7 +179,7 @@ export default function FAQBrowseTopics() {
                 className="
                   h-[39px] w-[39px]
                   shrink-0
-                  text-[#F47A14]
+                  text-[#ff6f61]
 
                   sm:h-[44px] sm:w-[44px]
 
@@ -213,7 +213,7 @@ export default function FAQBrowseTopics() {
                 className="
                   h-[20px] w-[20px]
                   shrink-0
-                  text-[#F47A14]
+                  text-[#ff6f61]
 
                   transition-transform duration-200
                   group-hover:translate-x-1

@@ -69,7 +69,7 @@ export default function FAQPopularQuestions() {
           </h2>
           <span
             aria-hidden="true"
-            className="mt-3 block h-[3px] w-[56px] bg-[#F47712]"
+            className="mt-3 block h-[3px] w-[56px] bg-[#ff6f61]"
           />
           <p className="mt-4 max-w-[560px] text-[14px] leading-[1.55] text-[#34445B] sm:text-[16px]">
             Here are some of the most common questions we receive from our
@@ -145,7 +145,7 @@ export default function FAQPopularQuestions() {
               >
                 <Icon
                   aria-hidden="true"
-                  className="mb-[5px] h-5 w-5 text-[#F58220] sm:h-6 sm:w-6"
+                  className="mb-[5px] h-5 w-5 text-[#ff6f61] sm:h-6 sm:w-6"
                   strokeWidth={1.9}
                 />
                 <strong className="text-[15px] font-extrabold leading-[1.15] text-[#0C2045] sm:text-[19px] xl:text-[22px]">

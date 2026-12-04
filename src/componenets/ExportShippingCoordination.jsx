@@ -2,10 +2,6 @@ import { CalendarDays, MapPinned, Plane, Ship } from "lucide-react";
 
 import shippingMap from "../assets/export-shipping-map.webp";
 
-// =====================================
-// SHIPPING SERVICES
-// =====================================
-
 const services = [
   {
     icon: Plane,
@@ -30,10 +26,6 @@ const services = [
       "Well-planned schedules to ensure on-time shipment and delivery.",
   },
 ];
-
-// =====================================
-// FIFTH SECTION
-// =====================================
 
 export default function ExportShippingCoordination() {
   return (
@@ -123,7 +115,7 @@ export default function ExportShippingCoordination() {
             className="
               mt-[10px] block
               h-[3px] w-[58px]
-              bg-[#F47B14]
+              bg-[#ff6f61]
             "
           />
 
@@ -151,7 +143,7 @@ export default function ExportShippingCoordination() {
             className="
               mt-[13px] block
               h-[3px] w-[52px]
-              bg-[#F47B14]
+              bg-[#ff6f61]
             "
           />
 
@@ -245,7 +237,7 @@ export default function ExportShippingCoordination() {
                 className="
                     mb-[12px]
                     shrink-0
-                    text-[#F47B14]
+                    text-[#ff6f61]
                   "
               />
 

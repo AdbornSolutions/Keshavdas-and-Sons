@@ -53,3 +53,75 @@ body{
     height: 6px;
   }
 }
+
+
+
+/* ========================================
+   INTERNATIONAL PHONE INPUT
+======================================== */
+
+.international-phone-input {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0 12px;
+  gap: 8px;
+}
+
+/* Country dropdown */
+.international-phone-input .PhoneInputCountry {
+  display: flex;
+  align-items: center;
+  margin-right: 5px;
+  flex-shrink: 0;
+}
+
+/* Country flag */
+.international-phone-input .PhoneInputCountryIcon {
+  width: 23px;
+  height: 16px;
+  box-shadow: none;
+}
+
+/* Dropdown arrow */
+.international-phone-input .PhoneInputCountrySelectArrow {
+  width: 7px;
+  height: 7px;
+  color: #64748b;
+  opacity: 1;
+}
+
+/* Phone number input */
+.international-phone-input .PhoneInputInput {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+  color: #222222;
+}
+
+.international-phone-input .PhoneInputInput::placeholder {
+  color: #80868c;
+}
+
+/* Disabled state */
+.international-phone-input .PhoneInputInput:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .international-phone-input {
+    padding: 0 10px;
+  }
+
+  .international-phone-input .PhoneInputInput {
+    font-size: 12px;
+  }
+}

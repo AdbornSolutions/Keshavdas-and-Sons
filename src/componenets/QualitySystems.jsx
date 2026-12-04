@@ -49,7 +49,7 @@ function QualityPoint({ title }) {
           mt-[1px]
           h-[19px] w-[19px]
           shrink-0
-          text-[#FF790B]
+          text-[#ff6f61]
           sm:h-[21px] sm:w-[21px]
           xl:h-[23px] xl:w-[23px]
         "
@@ -151,7 +151,7 @@ export default function QualitySystems() {
               className="
                 mt-[10px] block
                 h-[3px] w-[65px]
-                bg-[#FF790B]
+                bg-[#ff6f61]
               "
             />
 

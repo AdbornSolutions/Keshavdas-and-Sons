@@ -63,7 +63,7 @@ function ComplianceItem({ item }) {
           strokeWidth={1.6}
           className="
             h-[40px] w-[40px]
-            text-[#0756A2]
+            text-[#ff6f61]
             sm:h-[45px] sm:w-[45px]
             xl:h-[52px] xl:w-[52px]
           "
@@ -251,7 +251,7 @@ export default function RegulatoryCompliance() {
             className="
               mt-[12px]
               block h-[3px] w-[65px]
-              bg-[#FF790B]
+              bg-[#ff6f61]
             "
           />
 

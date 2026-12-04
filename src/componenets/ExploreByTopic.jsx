@@ -32,7 +32,7 @@ const topics = [
     title: "Ayurveda & Wellness",
     icon: Leaf,
     link: "/insights?topic=ayurveda-wellness",
-    color: "#176947",
+    color: "#0B326A",
   },
   {
     id: 4,
@@ -206,7 +206,7 @@ export default function ExploreByTopic() {
             className="
               mt-[10px]
               block h-[3px] w-[65px]
-              bg-[#FF790B]
+              bg-[#ff6f61]
               xl:w-[75px]
             "
           />

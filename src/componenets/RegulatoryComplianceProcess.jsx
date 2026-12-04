@@ -143,7 +143,7 @@ export default function RegulatoryComplianceProcess() {
               className="
                 mt-[10px] block
                 h-[3px] w-[58px]
-                bg-[#F58220]
+                bg-[#ff6f61]
               "
             />
 
@@ -236,7 +236,7 @@ export default function RegulatoryComplianceProcess() {
                       mb-[11px]
                       h-[35px] w-[35px]
                       shrink-0
-                      text-[#F47712]
+                      text-[#ff6f61]
 
                       sm:h-[39px] sm:w-[39px]
                     "
@@ -284,7 +284,7 @@ export default function RegulatoryComplianceProcess() {
                       top-1/2 z-20
                       hidden h-[27px] w-[27px]
                       -translate-y-1/2
-                      text-[#F47712]
+                      text-[#ff6f61]
 
                       lg:block
                     "

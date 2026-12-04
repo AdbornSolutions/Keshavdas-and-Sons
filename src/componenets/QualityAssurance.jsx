@@ -63,7 +63,7 @@ export default function QualityAssurance() {
             className="
               mt-[15px] block
               h-[3px] w-[65px]
-              bg-[#FF790B]
+              bg-[#ff6f61]
             "
           />
 

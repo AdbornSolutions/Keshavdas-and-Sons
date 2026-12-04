@@ -105,7 +105,7 @@ export default function GlobalReachHero() {
             className="
               text-[16px]
               font-bold leading-none
-              text-[#F56B11]
+              text-[#ff6f61]
               sm:text-[18px]
               xl:text-[20px]
             "
@@ -118,7 +118,7 @@ export default function GlobalReachHero() {
             className="
               mt-4 block
               h-[3px] w-[57px]
-              bg-[#FF720C]
+              bg-[#ff6f61]
               sm:w-[66px]
             "
           />
@@ -170,14 +170,14 @@ export default function GlobalReachHero() {
               items-center justify-center
               gap-4
               rounded-[11px]
-              bg-[#FF6B00]
+              bg-[#ff6f61]
               px-7 py-3
               text-[14px]
               font-semibold
               text-white
               shadow-[0_3px_6px_rgba(255,107,0,0.16)]
               transition-colors
-              hover:bg-[#E65F00]
+              hover:bg-[#ff5f61]
               focus-visible:outline-2
               focus-visible:outline-offset-4
               focus-visible:outline-[#FF6B00]

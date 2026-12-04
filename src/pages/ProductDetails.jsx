@@ -138,7 +138,7 @@ function SectionTitle({ children }) {
         className="
           mt-[9px] block
           h-[3px] w-[45px]
-          bg-[#FF781F]
+          bg-[#ff6f61]
         "
       />
     </div>
@@ -291,7 +291,7 @@ function ProductInformation({ product, category }) {
         {product.subtitle || category.subtitle}
       </h2>
 
-      <span className="mt-[15px] h-[3px] w-[57px] bg-[#FF781F]" />
+      <span className="mt-[15px] h-[3px] w-[57px] bg-[#ff6f61]" />
 
       {/* Product description */}
       <p
@@ -328,7 +328,7 @@ function ProductInformation({ product, category }) {
               <Icon
                 size={19}
                 strokeWidth={1.8}
-                className="shrink-0 text-[#FF781F]"
+                className="shrink-0 text-[#ff6f61]"
               />
 
               <span
@@ -375,7 +375,7 @@ function ProductInformation({ product, category }) {
                 <Icon
                   size={18}
                   strokeWidth={2}
-                  className="shrink-0 text-[#FF781F]"
+                  className="shrink-0 text-[#ff6f61]"
                 />
 
                 <span
@@ -413,12 +413,12 @@ function ProductInformation({ product, category }) {
             items-center justify-center
             gap-[12px]
             rounded-[10px]
-            bg-[#FF7518]
+            bg-[#ff6f61]
             px-[18px]
             text-[14px] font-bold
             text-white
             transition-colors
-            hover:bg-[#E9660D]
+            hover:bg-[#ff5f61]
           "
         >
           <Send size={18} />
@@ -598,7 +598,7 @@ function ProductTabs({ product, category, activeTab, setActiveTab }) {
                     <Icon
                       size={35}
                       strokeWidth={1.7}
-                      className="text-[#FF781F]"
+                      className="text-[#ff6f61]"
                     />
 
                     <h3
@@ -758,7 +758,7 @@ function PackagingInformation({ product }) {
                 `}
               >
                 <div className="flex items-center gap-[10px]">
-                  <Icon size={18} className="shrink-0 text-[#FF781F]" />
+                  <Icon size={18} className="shrink-0 text-[#ff6f61]" />
 
                   <span
                     className="
@@ -1070,7 +1070,7 @@ function ExportEnquiryBanner({ product, category }) {
         >
           Planning a Bulk Order
           <br />
-          or <span className="text-[#FF832B]">Export Enquiry?</span>
+          or <span className="text-[#ff6f61]">Export Enquiry?</span>
         </h2>
 
         <p
@@ -1095,11 +1095,11 @@ function ExportEnquiryBanner({ product, category }) {
             gap-[10px]
             whitespace-nowrap
             rounded-[8px]
-            bg-[#FF781F]
+            bg-[#ff6f61]
             px-[20px]
             text-[12px] font-bold
             text-white
-            hover:bg-[#E7650E]
+            hover:bg-[#ff5f61]
           "
         >
           Contact Our Export Team

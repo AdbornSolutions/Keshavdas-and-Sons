@@ -8,10 +8,6 @@ import {
 
 import documentationVisual from "../assets/faq-regulatory-documentation.webp";
 
-// =====================================
-// DOCUMENTATION FAQ DATA
-// =====================================
-
 const documentationFAQs = [
   {
     Icon: FlaskConical,
@@ -50,10 +46,6 @@ const documentationFAQs = [
       "Yes, we can support additional documentation and compliance requirements based on the regulations of your target market or country.",
   },
 ];
-
-// =====================================
-// FIFTH FAQ SECTION
-// =====================================
 
 export default function FAQDocumentation() {
   return (
@@ -187,7 +179,7 @@ export default function FAQDocumentation() {
                         mt-[1px]
                         h-[25px] w-[25px]
                         shrink-0
-                        text-[#F47A14]
+                        text-[#ff6f61]
 
                         xl:h-[28px]
                         xl:w-[28px]

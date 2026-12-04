@@ -77,7 +77,7 @@ export default function FAQHero() {
               className="
                 flex h-[19px] w-[19px]
                 items-center justify-center rounded-full
-                bg-[#ff7b16] text-[12px]
+                bg-[#ff6f61] text-[12px]
                 font-bold text-white
               "
             >
@@ -122,11 +122,11 @@ export default function FAQHero() {
             className="
               mt-7 inline-flex min-h-[48px]
               items-center justify-center gap-4
-              rounded-[12px] bg-[#f47712]
+              rounded-[12px] bg-[#ff6f61]
               px-6 py-3 text-[14px] font-bold text-white
               shadow-[0_5px_14px_rgba(244,119,18,0.16)]
-              transition-colors hover:bg-[#df6709]
-              sm:text-[15px]
+              transition-colors hover:bg-[#ff5f61]
+              sm:text-[18px]
             "
           >
             Ask a Question

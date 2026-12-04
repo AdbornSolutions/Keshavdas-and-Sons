@@ -87,7 +87,7 @@ export default function ExportProcessHero() {
             aria-hidden="true"
             className="
               mt-[13px] block h-[3px] w-[62px]
-              bg-[#FF750E]
+              bg-[#ff6f61]
             "
           />
 
@@ -132,12 +132,12 @@ export default function ExportProcessHero() {
             className="
               mt-[28px] inline-flex min-h-[49px]
               items-center justify-center gap-[18px]
-              rounded-[12px] bg-[#F57208]
+              rounded-[12px] bg-[#ff6f61]
               px-[24px] py-[12px]
               text-[14px] font-bold text-white
               shadow-[0_5px_12px_rgba(239,106,13,0.15)]
               transition-colors
-              hover:bg-[#DF6505]
+              hover:bg-[#ff5f61]
               focus-visible:outline-2
               focus-visible:outline-offset-4
               focus-visible:outline-[#F57208]

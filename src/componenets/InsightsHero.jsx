@@ -139,14 +139,14 @@ export default function InsightsHero() {
               <span
                 className="
                   h-[3px] w-[31px]
-                  shrink-0 bg-[#FF790B]
+                  shrink-0 bg-[#ff6f61]
                 "
               />
 
               <span
                 className="
                   text-[14px] font-semibold
-                  text-[#F07817]
+                  text-[#ff6f61]
                   xl:text-[16px]
                 "
               >
@@ -194,13 +194,13 @@ export default function InsightsHero() {
                 inline-flex min-h-[46px]
                 items-center justify-center
                 gap-[13px] rounded-full
-                bg-[#FF790B]
+                bg-[#ff6f61]
                 px-[27px]
                 text-[14px] font-semibold
                 text-white no-underline
                 shadow-[0_4px_12px_rgba(255,121,11,0.14)]
                 transition-all duration-300
-                hover:bg-[#E86B00]
+                hover:bg-[#ff5f61]
                 hover:shadow-[0_8px_20px_rgba(255,121,11,0.22)]
                 xl:min-h-[49px]
                 xl:px-[30px]

@@ -127,7 +127,7 @@ export default function ExportDocumentation() {
             aria-hidden="true"
             className="
               mt-[9px] block h-[3px]
-              w-[52px] bg-[#F47B14]
+              w-[52px] bg-[#ff6f61]
             "
           />
 
@@ -154,7 +154,7 @@ export default function ExportDocumentation() {
             className="
               mt-[13px] block
               h-[3px] w-[48px]
-              bg-[#F47B14]
+              bg-[#ff6f61]
             "
           />
 
@@ -217,7 +217,7 @@ export default function ExportDocumentation() {
                       mt-[2px]
                       h-[27px] w-[27px]
                       shrink-0
-                      text-[#F47B14]
+                      text-[#ff6f61]
 
                       xl:h-[30px]
                       xl:w-[30px]

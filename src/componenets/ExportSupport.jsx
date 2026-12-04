@@ -124,7 +124,7 @@ export default function ExportSupport() {
             className="
               mt-[9px] block
               h-[3px] w-[57px]
-              bg-[#F47B14]
+              bg-[#ff6f61]
             "
           />
 
@@ -153,7 +153,7 @@ export default function ExportSupport() {
             className="
               mt-[12px] block
               h-[3px] w-[48px]
-              bg-[#F47B14]
+              bg-[#ff6f61]
             "
           />
 
@@ -216,7 +216,7 @@ export default function ExportSupport() {
 
                       rounded-[9px]
                       bg-[#FFF3E9]
-                      text-[#F47B14]
+                      text-[#ff6f61]
 
                       sm:h-[42px] sm:w-[42px]
                     "

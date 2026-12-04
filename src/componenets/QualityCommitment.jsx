@@ -1,38 +1,28 @@
-
-import {
-  ShieldCheck,
-  Award,
-  ClipboardCheck,
-  Handshake,
-} from "lucide-react";
+import { Award, ClipboardCheck, Handshake, ShieldCheck } from "lucide-react";
 
 const commitments = [
   {
     id: 1,
     title: "Product Safety",
-    description:
-      "Ensure safe and effective pharmaceutical products.",
+    description: "Ensure safe and effective pharmaceutical products.",
     icon: ShieldCheck,
   },
   {
     id: 2,
     title: "Consistent Quality",
-    description:
-      "Maintain high and reliable quality standards.",
+    description: "Maintain high and reliable quality standards.",
     icon: Award,
   },
   {
     id: 3,
     title: "Regulatory Compliance",
-    description:
-      "Adhere to global regulatory and industry guidelines.",
+    description: "Adhere to global regulatory and industry guidelines.",
     icon: ClipboardCheck,
   },
   {
     id: 4,
     title: "Customer Trust",
-    description:
-      "Build long-term trust through quality and transparency.",
+    description: "Build long-term trust through quality and transparency.",
     icon: Handshake,
   },
 ];
@@ -51,17 +41,9 @@ function CommitmentItem({ item, index }) {
         lg:px-[20px]
         xl:px-[30px]
 
-        ${
-          index % 2 !== 0
-            ? "max-lg:border-l max-lg:border-[#BCD7F0]"
-            : ""
-        }
+        ${index % 2 !== 0 ? "max-lg:border-l max-lg:border-[#BCD7F0]" : ""}
 
-        ${
-          index > 0
-            ? "lg:border-l lg:border-[#BCD7F0]"
-            : ""
-        }
+        ${index > 0 ? "lg:border-l lg:border-[#BCD7F0]" : ""}
       `}
     >
       {/* ICON */}
@@ -77,7 +59,7 @@ function CommitmentItem({ item, index }) {
           strokeWidth={1.5}
           className="
             h-[53px] w-[53px]
-            text-[#0756A2]
+            text-[#ff6f61]
             transition-transform duration-300
             group-hover:scale-110
             sm:h-[58px] sm:w-[58px]
@@ -181,7 +163,7 @@ export default function QualityCommitment() {
             className="
               mt-[12px]
               block h-[3px] w-[65px]
-              bg-[#FF790B]
+              bg-[#ff6f61]
             "
           />
         </div>
@@ -200,11 +182,7 @@ export default function QualityCommitment() {
           "
         >
           {commitments.map((item, index) => (
-            <CommitmentItem
-              key={item.id}
-              item={item}
-              index={index}
-            />
+            <CommitmentItem key={item.id} item={item} index={index} />
           ))}
         </div>
       </div>

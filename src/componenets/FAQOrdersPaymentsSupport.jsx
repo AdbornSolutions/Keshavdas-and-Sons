@@ -95,7 +95,7 @@ export default function FAQOrdersPaymentsSupport() {
             className="
               mt-[12px] block
               h-[3px] w-[59px]
-              bg-[#F58220]
+              bg-[#ff6f61]
             "
           />
 
@@ -168,7 +168,7 @@ export default function FAQOrdersPaymentsSupport() {
                     mb-[13px]
                     h-[31px] w-[31px]
                     shrink-0
-                    text-[#F58220]
+                    text-[#ff6f61]
                   "
               />
 

@@ -50,7 +50,7 @@ export default function InternationalStandards() {
             aria-hidden="true"
             className="
               mt-[9px] block h-[3px]
-              w-[56px] bg-[#F58220]
+              w-[56px] bg-[#ff6f61]
             "
           />
 
@@ -118,7 +118,7 @@ export default function InternationalStandards() {
                   aria-hidden="true"
                   className="
                     h-[21px] w-[21px]
-                    shrink-0 text-[#F58220]
+                    shrink-0 text-[#ff6f61]
                     sm:h-[23px] sm:w-[23px]
                   "
                 />

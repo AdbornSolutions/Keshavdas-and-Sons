@@ -248,7 +248,7 @@ function ContactInformation({ emailAddress, linkedinUrl, whatsappUrl }) {
                   strokeWidth={1.8}
                   className={
                     item.id === "phone" || item.id === "location"
-                      ? "text-[#FF9436]"
+                      ? "text-[#ff6f61]"
                       : "text-white"
                   }
                 />
@@ -316,7 +316,7 @@ function ContactInformation({ emailAddress, linkedinUrl, whatsappUrl }) {
         "
       >
         <div className="flex items-center gap-[9px]">
-          <span className="h-[3px] w-[29px] bg-[#FF9436]" />
+          <span className="h-[3px] w-[29px] bg-[#ff6f61]" />
 
           <h3
             className="
@@ -751,13 +751,13 @@ function EnquiryForm({ onSubmitEnquiry }) {
               items-center justify-center
               gap-[30px]
               rounded-full
-              bg-[#FF7905]
+              bg-[#ff6f61]
               px-[27px]
               text-[16px]
               font-semibold
               text-white
               transition-all duration-300
-              hover:bg-[#EC6F00]
+              hover:bg-[#ff5f61]
               hover:shadow-[0_8px_20px_rgba(255,121,5,0.22)]
               disabled:cursor-not-allowed
               disabled:opacity-60

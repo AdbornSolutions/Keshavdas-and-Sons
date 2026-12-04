@@ -133,7 +133,7 @@ export default function RegulatoryFramework() {
             className="
               mt-[9px] block
               h-[3px] w-[58px]
-              bg-[#F77C12]
+              bg-[#ff6f61]
             "
           />
 
@@ -163,7 +163,7 @@ export default function RegulatoryFramework() {
             className="
               mt-[13px] block
               h-[3px] w-[52px]
-              bg-[#F77C12]
+              bg-[#ff6f61]
             "
           />
 
@@ -238,7 +238,7 @@ export default function RegulatoryFramework() {
                       mb-[13px]
                       h-[35px] w-[35px]
                       shrink-0
-                      text-[#F67A0E]
+                      text-[#ff6f61]
 
                       sm:h-[39px]
                       sm:w-[39px]

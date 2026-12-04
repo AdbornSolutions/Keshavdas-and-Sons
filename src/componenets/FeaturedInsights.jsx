@@ -110,7 +110,7 @@ function InsightCard({ insight }) {
             text-[10px]
             font-semibold uppercase
             tracking-[0.6px]
-            text-[#EF720C]
+            text-[#ff6f61]
             sm:text-[11px]
           "
         >
@@ -157,33 +157,6 @@ function InsightCard({ insight }) {
         >
           {insight.description}
         </p>
-
-        {/* READ MORE */}
-        <div className="mt-auto pt-[19px]">
-          <Link
-            to={articleUrl}
-            className="
-              inline-flex items-center
-              gap-[9px]
-              text-[13px] font-semibold
-              text-[#F07817]
-              transition-colors duration-300
-              hover:text-[#C95600]
-              sm:text-[14px]
-              xl:text-[15px]
-            "
-          >
-            Read More
-            <ArrowRight
-              size={18}
-              strokeWidth={1.8}
-              className="
-                transition-transform duration-300
-                group-hover:translate-x-[4px]
-              "
-            />
-          </Link>
-        </div>
       </div>
     </article>
   );
@@ -266,7 +239,7 @@ export default function FeaturedInsights() {
               className="
                 mt-[11px]
                 block h-[3px] w-[65px]
-                bg-[#FF790B]
+                bg-[#ff6f61]
                 xl:w-[75px]
               "
             />

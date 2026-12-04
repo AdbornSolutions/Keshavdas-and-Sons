@@ -152,7 +152,7 @@ export default function FAQExportProcess() {
             className="
               mt-[11px] block
               h-[3px] w-[57px]
-              bg-[#F58220]
+              bg-[#ff6f61]
             "
           />
 
@@ -221,6 +221,8 @@ export default function FAQExportProcess() {
 
                           sm:min-h-[52px]
                           sm:px-[16px]
+
+                          cursor-pointer
                         "
                     >
                       {/* QUESTION ICON */}
@@ -231,7 +233,7 @@ export default function FAQExportProcess() {
                         className="
                             h-[21px] w-[21px]
                             shrink-0
-                            text-[#F58220]
+                            text-[#ff6f61]
                           "
                       />
 

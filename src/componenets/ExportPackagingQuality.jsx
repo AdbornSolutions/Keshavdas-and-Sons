@@ -107,7 +107,7 @@ export default function ExportPackagingQuality() {
             className="
               mt-[9px] block
               h-[3px] w-[54px]
-              bg-[#F47B14]
+              bg-[#ff6f61]
             "
           />
 
@@ -177,7 +177,7 @@ export default function ExportPackagingQuality() {
 
                       rounded-[8px]
                       bg-[#FFF3EA]
-                      text-[#F47712]
+                      text-[#ff6f61]
                     "
                 >
                   <Icon size={23} strokeWidth={1.8} aria-hidden="true" />

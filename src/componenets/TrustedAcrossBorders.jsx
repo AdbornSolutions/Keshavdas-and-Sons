@@ -24,7 +24,7 @@ function TestimonialCard({ testimonial }) {
         size={31}
         fill="currentColor"
         strokeWidth={0}
-        className="mb-[8px] shrink-0 text-[#F79218]"
+        className="mb-[8px] shrink-0 text-[#ff6f61]"
       />
 
       <blockquote className="flex-1 text-[13px] leading-[1.65] text-[#273448] sm:text-[14px] lg:text-[13px] xl:text-[15px]">
@@ -80,7 +80,7 @@ export default function TrustedAcrossBorders({
           </h2>
           <span
             aria-hidden="true"
-            className="mt-[12px] block h-[3px] w-[58px] bg-[#F58B1B]"
+            className="mt-[12px] block h-[3px] w-[58px] bg-[#ff6f61]"
           />
           <p className="mt-[14px] max-w-[720px] text-[14px] leading-[1.65] text-[#34445B] sm:text-[15px] lg:text-[16px]">
             Valued by international partners for our product range, reliability,
@@ -96,7 +96,7 @@ export default function TrustedAcrossBorders({
               aria-hidden="true"
               size={34}
               strokeWidth={1.8}
-              className="text-[#F58B1B]"
+              className="text-[#ff6f61]"
             />
             <h3 className="mt-[14px] max-w-[310px] font-serif text-[clamp(25px,2.25vw,34px)] font-bold leading-[1.05] tracking-[-0.02em] text-[#0A1A42]">
               Building Long-Term Partnerships Worldwide

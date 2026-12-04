@@ -115,7 +115,7 @@ export default function ExportProcessSteps() {
             aria-hidden="true"
             className="
               mt-[13px] h-[3px] w-[61px]
-              bg-[#FA7916]
+              bg-[#ff6f61]
             "
           />
 
@@ -189,7 +189,7 @@ export default function ExportProcessSteps() {
                       items-center justify-center
 
                       rounded-full
-                      bg-[#FF7508]
+                      bg-[#ff6f61]
 
                       text-[14px] font-bold
                       text-white
@@ -256,7 +256,7 @@ export default function ExportProcessSteps() {
                       absolute -right-[17px] top-1/2
                       z-10 hidden
                       -translate-y-1/2
-                      text-[#FA7916]
+                      text-[#ff6f61]
                       xl:block
                     "
                 >
