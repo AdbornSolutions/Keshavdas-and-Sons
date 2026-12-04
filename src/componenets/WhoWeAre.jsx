@@ -97,7 +97,7 @@ function DiagonalImages() {
           className="
             h-[16px] w-[16px]
             shrink-0 rounded-full
-            bg-[#FF9436]
+            bg-[#ff6f61]
           "
         />
 
@@ -131,7 +131,7 @@ function DiagonalImages() {
           className="
             h-[16px] w-[16px]
             shrink-0 rounded-full
-            bg-[#FF9436]
+            bg-[#ff6f61]
           "
         />
 
@@ -244,9 +244,9 @@ export default function WhoWeAre() {
                 xl:tracking-[-1px]
               "
             >
-              Making <span className="text-[#FF9436]">Pharmaceutical</span>
+              Making <span className="text-[#ff6f61]">Pharmaceutical</span>
               <br className="hidden lg:block" />
-              <span className="text-[#FF9436]"> Sourcing</span> More Connected
+              <span className="text-[#ff6f61]"> Sourcing</span> More Connected
             </h2>
 
             {/* First paragraph */}

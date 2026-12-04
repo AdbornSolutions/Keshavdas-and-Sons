@@ -338,13 +338,13 @@ function ProductCard({ product }) {
               shrink-0 items-center
               justify-center gap-[6px]
               rounded-full
-              bg-[#194C3C]
+              bg-[#ff6f61]
               px-[12px]
               text-[10px] font-semibold
               whitespace-nowrap
               text-white
               transition-colors duration-300
-              hover:bg-[#153462]
+              hover:bg-[#ff6f61]
               sm:h-[36px]
               sm:text-[11px]
               xl:h-[37px]
@@ -480,7 +480,7 @@ export default function AyurvedicPortfolio() {
                     xl:px-[17px]
                     ${
                       isActive
-                        ? "bg-[#153462] text-white"
+                        ? "bg-[#ff6f61] text-white"
                         : "bg-transparent text-[#64748B] hover:bg-[#EDF2F7] hover:text-[#153462]"
                     }
                   `}

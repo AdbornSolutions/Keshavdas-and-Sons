@@ -418,20 +418,6 @@ function AnimatedGlobalMap() {
         overflow-hidden
       "
     >
-      {/*
-        IMPORTANT:
-
-        Before entering viewport:
-        - Render static world map only.
-
-        On entering viewport:
-        - Remount SVG to start its animation
-          timeline from zero.
-
-        After animation:
-        - SVG remains mounted.
-        - Routes and dots stay visible.
-      */}
       <svg
         key={startAnimation ? "global-map-animated" : "global-map-idle"}
         viewBox={`0 0 ${MAP_WIDTH} ${MAP_HEIGHT}`}
@@ -752,9 +738,9 @@ export default function GlobalReach() {
                 xl:text-[59px]
               "
             >
-              Connecting <span className="text-[#FF9436]">Healthcare</span>
+              Connecting <span className="text-[#ff6f61]">Healthcare</span>
               <br />
-              <span className="text-[#FF9436]">Markets</span> Worldwide.
+              <span className="text-[#ff6f61]">Markets</span> Worldwide.
             </h2>
           </div>
 

@@ -288,7 +288,7 @@ export default function Header() {
             <button
               type="submit"
               aria-label="Search product"
-              className="flex h-full w-[69px] shrink-0 items-center justify-center bg-[#ff912e] text-white transition-colors hover:bg-[#ed7e1f]"
+              className="flex h-full w-[69px] shrink-0 items-center justify-center bg-[#ff6f61] text-white transition-colors hover:bg-[#ed7e1f]"
             >
               <Search size={24} strokeWidth={2} />
             </button>
@@ -384,7 +384,7 @@ export default function Header() {
           <button
             type="submit"
             aria-label="Search product"
-            className="flex h-full w-[50px] shrink-0 items-center justify-center bg-[#ff912e] text-white"
+            className="flex h-full w-[50px] shrink-0 items-center justify-center bg-[#ff6f61] text-white"
           >
             <Search size={21} />
           </button>

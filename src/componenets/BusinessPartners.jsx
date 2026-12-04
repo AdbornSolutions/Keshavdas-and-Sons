@@ -1,6 +1,3 @@
-import { ArrowUpRight } from "lucide-react";
-import { Link } from "react-router-dom";
-
 // Import business partner images
 import Distributors from "../assets/distributors.webp";
 import Hospitals from "../assets/hospitals.webp";
@@ -84,32 +81,6 @@ function PartnerCard({ partner }) {
         "
       />
 
-      {/* Arrow icon */}
-      <Link
-        to={partner.link}
-        aria-label={`Explore ${partner.title}`}
-        className="
-          absolute right-[18px] top-[18px]
-          z-10 flex h-[40px] w-[40px]
-          items-center justify-center
-          rounded-full
-          border border-white/20
-          bg-white/25
-          text-white
-          backdrop-blur-[6px]
-          transition-all duration-300
-          hover:bg-[#FF9436]
-          hover:border-[#FF9436]
-          hover:rotate-45
-          sm:right-[20px]
-          sm:top-[20px]
-          xl:h-[44px]
-          xl:w-[44px]
-        "
-      >
-        <ArrowUpRight size={19} strokeWidth={1.8} />
-      </Link>
-
       {/* Bottom title */}
       <div
         className="
@@ -123,12 +94,12 @@ function PartnerCard({ partner }) {
           xl:left-[28px]
         "
       >
-        {/* Orange accent line */}
+        {/* Green accent line */}
         <span
           className="
             mb-[13px] block
             h-[2px] w-[38px]
-            bg-[#E8AE2A]
+            bg-[#ff6f61]
             xl:mb-[16px]
           "
         />

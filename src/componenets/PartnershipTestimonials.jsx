@@ -1,4 +1,3 @@
-
 import { Autoplay, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 
@@ -117,8 +116,7 @@ export default function PartnershipTestimonials() {
             "
           >
             What Our
-            <br className="hidden lg:block" />
-            {" "}Partners Say
+            <br className="hidden lg:block" /> Partners Say
           </h2>
 
           {/* ORANGE UNDERLINE */}
@@ -126,7 +124,7 @@ export default function PartnershipTestimonials() {
             className="
               mt-[12px] block
               h-[3px] w-[65px]
-              bg-[#FF790B]
+              bg-[#ff6f61]
             "
           />
         </div>
@@ -151,10 +149,7 @@ export default function PartnershipTestimonials() {
             className="partnership-testimonial-swiper"
           >
             {testimonials.map((testimonial) => (
-              <SwiperSlide
-                key={testimonial.id}
-                className="!h-auto"
-              >
+              <SwiperSlide key={testimonial.id} className="!h-auto">
                 {/* TESTIMONIAL CARD */}
                 <article
                   className="
@@ -182,7 +177,7 @@ export default function PartnershipTestimonials() {
                     className="
                       absolute left-[19px] top-[-20px]
                       font-serif text-[75px] font-bold
-                      leading-none text-[#FF790B]
+                      leading-none text-[#ff6f61]
                       sm:left-[25px] sm:top-[-23px]
                       sm:text-[85px]
                     "
@@ -251,7 +246,7 @@ export default function PartnershipTestimonials() {
                     className="
                       absolute bottom-[-36px] right-[17px]
                       font-serif text-[75px] font-bold
-                      leading-none text-[#FF790B]
+                      leading-none text-[#ff6f61]
                       sm:right-[25px] sm:text-[85px]
                     "
                   >

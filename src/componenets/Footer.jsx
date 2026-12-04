@@ -1,13 +1,6 @@
-
 import { Link } from "react-router-dom";
 import KNSLogo from "../assets/kns-logo.webp";
 import { getCategoryBySlug } from "../data/productCatalog";
-
-// =====================================
-// FOOTER PRODUCTS
-// ONLY PRODUCTS FROM "tapentadol"
-// REMOVE DUPLICATE PRODUCT NAMES
-// =====================================
 
 const tapentadolCategory = getCategoryBySlug("tapentadol");
 
@@ -19,8 +12,8 @@ const productLinks = Array.from(
         name: product.name,
         path: `/product/tapentadol/${product.slug}`,
       },
-    ])
-  ).values()
+    ]),
+  ).values(),
 );
 
 // =====================================
@@ -164,10 +157,7 @@ export default function Footer() {
           ===================================== */}
 
           {footerLinks.map((section) => (
-            <div
-              key={section.title}
-              className="flex flex-col items-start"
-            >
+            <div key={section.title} className="flex flex-col items-start">
               <h3
                 className="
                   mb-[24px]
@@ -260,14 +250,11 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* =====================================
-            LARGE BRAND NAME
-        ===================================== */}
-
         <div
           className="
             mt-[55px]
             flex w-full
+            min-w-0
             items-center justify-center
             sm:mt-[70px]
             lg:mt-auto
@@ -275,15 +262,20 @@ export default function Footer() {
         >
           <p
             className="
-              w-full whitespace-nowrap
+              w-full
+              max-w-full
               text-center
-              text-[clamp(28px,9.25vw,134px)]
+              text-[clamp(24px,5.5vw,78px)]
               font-bold
-              tracking-[-0.075em]
+              tracking-[-0.045em]
               text-[#999999]
+              break-words
+              [text-wrap:balance]
+              sm:text-[clamp(32px,5.5vw,178px)]
+              lg:whitespace-nowrap
             "
           >
-            Keshavdas &amp; Sons
+            Keshavdas &amp; Sons Med Exports
           </p>
         </div>
 
@@ -327,8 +319,7 @@ export default function Footer() {
               sm:text-[13px]
             "
           >
-            © 2026 Keshavdas &amp; Sons Pharma Exporter.
-            All rights reserved.
+            © 2026 Keshavdas &amp; Sons Pharma Exporter. All rights reserved.
           </p>
 
           {/* DISCLAIMER */}

@@ -149,13 +149,13 @@ export default function PartnershipHero() {
                   items-center justify-center
                   gap-[12px]
                   rounded-[12px]
-                  bg-[#FF790B]
+                  bg-[#ff6f61]
                   px-[23px]
                   text-[13px] font-semibold
                   text-white
                   no-underline
                   transition-all duration-300
-                  hover:bg-[#E86B00]
+                  hover:bg-[#ff5f69]
                   hover:shadow-lg
                   xl:min-h-[46px]
                   xl:px-[27px]
@@ -274,12 +274,12 @@ export default function PartnershipHero() {
                 items-center justify-center
                 gap-[12px]
                 rounded-full
-                bg-[#FF790B]
+                bg-[#ff6f61]
                 px-[24px]
                 text-[13px] font-semibold
                 text-white
                 transition-colors
-                hover:bg-[#E86B00]
+                hover:bg-[#ff6f61]
                 sm:min-h-[48px]
                 sm:text-[14px]
               "

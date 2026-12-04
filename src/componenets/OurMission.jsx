@@ -46,10 +46,10 @@ export default function OurMission() {
             xl:text-[44px]
           "
         >
-          More Than <span className="text-[#FF9436]">Products.</span> A Purpose
+          More Than <span className="text-[#ff6f61]">Products.</span> A Purpose
           That
           <br className="hidden sm:block" />
-          <span className="text-[#FF9436]"> Connects.</span>
+          <span className="text-[#ff6f61]"> Connects.</span>
         </h2>
 
         {/* Cards composition */}
@@ -91,7 +91,7 @@ export default function OurMission() {
                 font-bold
                 uppercase
                 tracking-[0.3px]
-                text-[#FF9436]
+                text-[#ff6f61]
                 xl:text-[15px]
               "
             >
@@ -113,7 +113,7 @@ export default function OurMission() {
             >
               Global Health.
               <br />
-              <span className="text-[#FF9436]">Our Mission.</span>
+              <span className="text-[#ff6f61]">Our Mission.</span>
             </h3>
 
             {/* Mission description */}
@@ -148,7 +148,7 @@ export default function OurMission() {
                 flex w-full flex-col
                 rounded-[22px]
                 border-r-[10px]
-                border-[#FF9436]
+                border-[#ff6f61]
                 bg-[#F4F4F4]
                 px-[25px] py-[25px]
                 shadow-[0_5px_10px_rgba(0,0,0,0.18)]
@@ -177,7 +177,7 @@ export default function OurMission() {
                   font-bold
                   uppercase
                   tracking-[0.2px]
-                  text-[#FF9436]
+                  text-[#ff6f61]
                   sm:text-[13px]
                 "
               >

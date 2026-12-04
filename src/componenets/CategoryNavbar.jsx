@@ -10,11 +10,13 @@ import antiAnxiety from "../data/products/antiAnxiety";
 import antiParasite from "../data/products/antiParasite";
 import edMedicines from "../data/products/edMedicines";
 import painKiller from "../data/products/painKiller";
+import steroids from "../data/products/steroids";
 
 // =====================================
 // ACTIVE PRODUCT CATEGORIES
 // =====================================
 const activeCategories = [
+  steroids,
   painKiller,
   antiAnxiety,
   antiParasite,
@@ -122,7 +124,7 @@ function ProductMegaMenu({ category, onSelect }) {
                 rounded-[5px]
                 px-[9px] py-[10px]
                 text-left
-                font-serif
+                
                 text-[12px]
                 font-normal
                 leading-[1.4]
@@ -200,7 +202,6 @@ function OtherCategoriesMenu({ onSelect }) {
                 rounded-[5px]
                 px-[9px] py-[10px]
                 text-left
-                font-serif
                 text-[12px]
                 leading-[1.4]
                 text-[#29241F]
@@ -335,7 +336,7 @@ export default function CategoryNavbar({ onCategorySelect = () => {} }) {
         relative z-40
         h-[39px]
         w-full
-        bg-[#FF9436]
+        bg-[#ff6f61]
       "
     >
       {/* =====================================

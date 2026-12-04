@@ -113,9 +113,9 @@ export default function PharmaceuticalExpertise() {
             "
           >
             Expertise Across{" "}
-            <span className="text-[#FF9436]">Pharmaceutical</span>
+            <span className="text-[#ff6f61]">Pharmaceutical</span>
             <br className="hidden sm:block" />
-            <span className="text-[#FF9436]">Categories</span>
+            <span className="text-[#ff6f61]">Categories</span>
           </h2>
 
           {/* Right description */}
@@ -192,7 +192,7 @@ export default function PharmaceuticalExpertise() {
                         transition-colors duration-300
                         sm:text-[28px]
                         xl:text-[30px]
-                        ${isActive ? "text-[#D89817]" : "text-[#C8D0D7]"}
+                        ${isActive ? "text-[#ff6f61]" : "text-[#C8D0D7]"}
                       `}
                     >
                       {category.number}

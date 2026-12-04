@@ -99,7 +99,7 @@ export default function AyurvedicBrands() {
             >
               Discover Trusted Ayurvedic
               <br />
-              <span className="text-[#FF9436]">Brands</span>
+              <span className="text-[#ff6f61]">Brands</span>
             </h2>
 
             <p

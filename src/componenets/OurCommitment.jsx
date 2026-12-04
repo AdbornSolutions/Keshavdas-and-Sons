@@ -77,7 +77,7 @@ export default function OurCommitment() {
             >
               Committed to Responsible
               <br className="hidden sm:block" />
-              <span className="text-[#FF9436]">Pharmaceutical Supply.</span>
+              <span className="text-[#ff6f61]">Pharmaceutical Supply.</span>
             </h2>
           </div>
 

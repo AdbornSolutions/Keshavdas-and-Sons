@@ -211,7 +211,7 @@ export default function InsightsSection() {
             >
               Knowledge, News &amp;
               <br className="hidden sm:block" />
-              <span className="text-[#FF9436]">Pharmaceutical Updates.</span>
+              <span className="text-[#ff6f61]">Pharmaceutical Updates.</span>
             </h2>
           </div>
 
@@ -242,7 +242,7 @@ export default function InsightsSection() {
                 flex h-[40px] w-[40px]
                 items-center justify-center
                 rounded-full
-                bg-[#FF9436]
+                bg-[#ff6f61]
                 text-white
                 transition-transform duration-300
                 hover:rotate-[-30deg]

@@ -102,7 +102,7 @@ export default function AyurvedaWisdom() {
                 C -2 63, 31 128, 17 190
                 C 6 250, 27 293, 18 365
               "
-              stroke="#E5A500"
+              stroke="#ff6f61"
               strokeWidth="1.2"
               strokeLinecap="round"
             />
@@ -189,7 +189,7 @@ export default function AyurvedaWisdom() {
             "
           >
             A Tradition of Wellness,
-            <span className="block text-[#FF832E]">
+            <span className="block text-[#ff6f61]">
               Reimagined for Today's World
             </span>
           </h2>

@@ -103,7 +103,7 @@ export default function PartnershipWhyPartnerWithUs() {
               mt-[12px]
               block h-[3px]
               w-[64px]
-              bg-[#FF821D]
+              bg-[#ff6f61]
             "
           />
         </div>

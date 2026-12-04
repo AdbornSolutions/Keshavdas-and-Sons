@@ -105,7 +105,7 @@ export default function AboutSection() {
           >
             Connecting Indian
             <br className="hidden sm:block" />
-            <span className="text-[#FF9436]">
+            <span className="text-[#ff6f61]">
               {" "}
               Pharmaceuticals with Global
               <br className="hidden sm:block" /> Healthcare
@@ -161,7 +161,7 @@ export default function AboutSection() {
               items-center justify-center
               gap-[5px]
               rounded-[15px]
-              bg-[#FF9436]
+              bg-[#ff6f61]
               px-[12px]
               text-[18px]
               font-bold
@@ -171,7 +171,7 @@ export default function AboutSection() {
               transition-all duration-300
 
               hover:-translate-y-[2px]
-              hover:bg-[#F47C17]
+              hover:bg-[#ff6f61]
               hover:shadow-lg
 
               sm:text-[18px]

@@ -96,7 +96,7 @@ export default function HowWeWork() {
             A Structured Approach to
             <span
               className="
-                block text-[#FF9436]
+                block text-[#ff6f61]
               "
             >
               Pharmaceutical Export

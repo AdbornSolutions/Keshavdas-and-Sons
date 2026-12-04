@@ -61,7 +61,7 @@ export default function ExportInquiryCTA() {
             Let's Build Stronger
             <br className="hidden lg:block" /> Global Healthcare
             <br className="hidden lg:block" />{" "}
-            <span className="text-[#FF9436]">Connections.</span>
+            <span className="text-[#ff6f61]">Connections.</span>
           </h2>
 
           {/* Description */}
@@ -118,7 +118,7 @@ export default function ExportInquiryCTA() {
                   flex h-[42px] w-[42px]
                   shrink-0 items-center
                   justify-center rounded-full
-                  bg-[#FF9436]
+                  bg-[#ff6f61]
                   text-white
                   transition-transform duration-300
                   group-hover:rotate-45
@@ -220,7 +220,7 @@ export default function ExportInquiryCTA() {
                   shrink-0 items-center
                   justify-center
                   rounded-[12px]
-                  bg-[#FF9436]
+                  bg-[#ff6f61]
                   text-white
                 "
               >

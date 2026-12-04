@@ -83,7 +83,7 @@ export default function PartnershipGlobalReach() {
             className="
               mt-[11px] block
               h-[3px] w-[65px]
-              bg-[#FF790B]
+              bg-[#ff6f61]
             "
           />
         </div>
@@ -182,7 +182,7 @@ export default function PartnershipGlobalReach() {
                       font-bold
                       leading-[1.1]
                       tracking-[-0.5px]
-                      text-[#FF790B]
+                      text-[#ff6f61]
                       sm:text-[31px]
                       lg:text-[30px]
                       xl:text-[36px]

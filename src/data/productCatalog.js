@@ -3,6 +3,7 @@ import antiAnxiety from "./products/antiAnxiety";
 import antiParasite from "./products/antiParasite";
 import edMedicines from "./products/edMedicines";
 import painKiller from "./products/painKiller";
+import steroids from "./products/steroids"; 
 
 import ArogyavardhiniVati from "../assets/arogyavardhini-vati.webp";
 import AshwagandhaCapsules from "../assets/ashwagandha-capsules.webp";
@@ -27,6 +28,7 @@ const productCatalog = [
   antiParasite,
   adhdWakefulness,
   edMedicines,
+  steroids,
   {
     slug: "tapentadol",
     title: "Tapentadol Formulations",

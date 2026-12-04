@@ -108,7 +108,7 @@ function FAQItem({ faq, isOpen, onToggle }) {
               xl:h-[40px] xl:w-[40px]
               ${
                 isOpen
-                  ? "border-[#FF8C2C] bg-[#FF8C2C] text-white"
+                  ? "border-[#FF8C2C] bg-[#ff6f61] text-white"
                   : "border-[#C4C9CD] bg-transparent text-[#111111]"
               }
             `}

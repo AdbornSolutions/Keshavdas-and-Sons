@@ -191,7 +191,7 @@ export default function SourcingProcess() {
             "
           >
             A Clear Approach to
-            <span className="block text-[#FF9436]">
+            <span className="block text-[#ff6f61]">
               Pharmaceutical Sourcing
             </span>
           </h2>
@@ -265,7 +265,7 @@ export default function SourcingProcess() {
                       absolute left-[4px]
                       top-[34px] z-10
                       h-[13px] w-[13px]
-                      rounded-full bg-[#DCA500]
+                      rounded-full bg-[#ff6f61]
                       sm:left-[7px]
                       lg:left-1/2
                       lg:top-1/2

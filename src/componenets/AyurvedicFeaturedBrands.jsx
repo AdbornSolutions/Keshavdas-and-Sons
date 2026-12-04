@@ -259,7 +259,8 @@ export default function AyurvedicFeaturedBrands() {
               "
             >
               Traditional Wellness,
-              <br className="hidden sm:block" /> Trusted Names
+              <br className="hidden sm:block" />{" "}
+              <span className="text-[#ff6f61]">Trusted Names</span>
             </h2>
 
             <p
@@ -295,13 +296,13 @@ export default function AyurvedicFeaturedBrands() {
                 flex h-[44px] w-[44px]
                 items-center justify-center
                 rounded-full
-                bg-[#153462] text-white
+                bg-[#ff6f61] text-white
                 transition-all duration-300
-                hover:bg-[#FF9436]
                 disabled:cursor-not-allowed
                 disabled:bg-[#AEB8C8]
-              "
-            >
+                cursor-pointer
+                "
+                >
               <ArrowLeft size={17} strokeWidth={1.8} />
             </button>
 
@@ -311,14 +312,14 @@ export default function AyurvedicFeaturedBrands() {
               disabled={currentSlide >= maxSlide}
               aria-label="Next brands"
               className="
-                flex h-[44px] w-[44px]
-                items-center justify-center
-                rounded-full
-                bg-[#153462] text-white
-                transition-all duration-300
-                hover:bg-[#FF9436]
-                disabled:cursor-not-allowed
-                disabled:bg-[#AEB8C8]
+              flex h-[44px] w-[44px]
+              items-center justify-center
+              rounded-full
+              bg-[#ff6f61] text-white
+              transition-all duration-300
+              disabled:cursor-not-allowed
+              disabled:bg-[#AEB8C8]
+              cursor-pointer
               "
             >
               <ArrowRight size={17} strokeWidth={1.8} />
@@ -409,26 +410,6 @@ export default function AyurvedicFeaturedBrands() {
             Brand names and logos are shown for identification. Product
             availability is subject to the approved catalogue.
           </p>
-
-          <Link
-            to="/ayurveda/brands"
-            className="
-              inline-flex h-[47px]
-              shrink-0 items-center
-              justify-center gap-[12px]
-              rounded-full
-              bg-[#153462]
-              px-[24px]
-              text-[12px] font-semibold
-              text-white
-              transition-all duration-300
-              hover:bg-[#FF9436]
-              sm:text-[13px]
-            "
-          >
-            View All Ayurvedic Brands
-            <ArrowRight size={16} strokeWidth={1.8} />
-          </Link>
         </div>
       </div>
     </section>

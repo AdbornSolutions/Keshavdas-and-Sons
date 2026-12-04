@@ -197,7 +197,7 @@ export default function PartnershipProcess() {
             className="
               mt-[11px]
               block h-[3px] w-[64px]
-              bg-[#FF841D]
+              bg-[#ff6f61]
             "
           />
         </div>

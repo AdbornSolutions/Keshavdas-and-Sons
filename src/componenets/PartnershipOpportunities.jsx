@@ -59,7 +59,7 @@ function OpportunityCard({ opportunity }) {
           strokeWidth={1.6}
           className="
             h-[35px] w-[35px]
-            text-[#FF790B]
+            text-[#ff6f61]
             transition-transform duration-300
             group-hover:scale-110
             sm:h-[39px] sm:w-[39px]
@@ -170,7 +170,7 @@ export default function PartnershipOpportunities() {
               className="
                 mt-[9px] block
                 h-[3px] w-[65px]
-                bg-[#FF790B]
+                bg-[#ff6f61]
               "
             />
 

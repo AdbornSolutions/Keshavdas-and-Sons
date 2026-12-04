@@ -199,7 +199,6 @@ export default function AyurvedaHero() {
             id="ayurveda-hero-title"
             className="
               mt-8 max-w-[920px]
-              font-serif
               text-[clamp(35px,3.2vw,64px)]
               font-medium
               leading-[1.15]
@@ -210,15 +209,12 @@ export default function AyurvedaHero() {
 
               lg:mt-[clamp(22px,2.35vw,47px)]
             "
-            style={{
-              fontFamily: 'Georgia, "Times New Roman", serif',
-            }}
           >
             <span className="block">Rooted in Tradition.</span>
 
             <span className="block">
               Connected to{" "}
-              <span className="text-[#A0780A]">Global Wellness.</span>
+              <span className="text-[#ff6f61]">Global Wellness.</span>
             </span>
           </h1>
 
@@ -268,7 +264,7 @@ export default function AyurvedaHero() {
                 justify-center
 
                 rounded-[9px]
-                bg-[#12295B]
+                bg-[#ff6f61]
                 px-5 py-3
 
                 text-center
@@ -279,7 +275,7 @@ export default function AyurvedaHero() {
                 shadow-sm
                 transition-colors
 
-                hover:bg-[#0B1B42]
+                hover:bg-[#ff6f61]
 
                 focus-visible:outline
                 focus-visible:outline-2

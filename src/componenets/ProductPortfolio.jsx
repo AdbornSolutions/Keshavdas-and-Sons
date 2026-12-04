@@ -142,7 +142,7 @@ export default function ProductPortfolio({
               "
             >
               Explore Our{" "}
-              <span className="text-[#FF9436]">
+              <span className="text-[#ff6f61]">
                 Pharmaceutical
                 <br className="hidden xl:block" /> Portfolio
               </span>

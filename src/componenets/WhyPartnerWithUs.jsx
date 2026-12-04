@@ -283,9 +283,9 @@ export default function WhyPartnerWithUs() {
               "
             >
               Reliable{" "}
-              <span className="text-[#FF9436]">Pharmaceutical Sourcing</span>
+              <span className="text-[#ff6f61]">Pharmaceutical Sourcing</span>
               <br className="hidden md:block" /> Starts With the{" "}
-              <span className="text-[#FF9436]">Right Partner.</span>
+              <span className="text-[#ff6f61]">Right Partner.</span>
             </h2>
           </div>
 
