@@ -1,3 +1,115 @@
+import TESSTOJEEE250MGINJ10ML from "../../assets/tesstojee-e-250-mg-inj-10ml.webp";
+import TesstojeeE250MgInj1ml from "../../assets/tesstojee-e-250-mg-inj-1ml.webp";
+import TestE250MgInj1ml from "../../assets/test-e-250-mg-inj-1ml.webp";
+import TestE250MgInj10ml from "../../assets/test-e-250-mg-inj-10ml.webp";
+import Testaveron250MgInj10mlBritish from "../../assets/testaveron-250-mg-inj-10ml-british.webp";
+import TestoE250MgInj1ml from "../../assets/testo-e-250-mg-inj-1ml.webp";
+import TestoE250MgInj10ml from "../../assets/testo-e-250-mg-inj-10ml.webp";
+import TestojeeC250MgInj10ml from "../../assets/testojee-c-250-mg-inj-10ml.webp";
+import TestojeeC250MgInj1ml from "../../assets/testojee-c-250-mg-inj-1ml.webp";
+import TestC250MgInj1ml from "../../assets/test-c-250-mg-inj-1ml.webp";
+import TestC250MgInj10ml from "../../assets/test-c-250-mg-inj-10ml.webp";
+import Cypiomax250MgInj10mlBritishRow18 from "../../assets/cypiomax-250-mg-inj-10ml-british-row-18.webp";
+import TestoC250MgInj10ml from "../../assets/testo-c-250-mg-inj-10ml.webp";
+import TestoC250MgInj1ml from "../../assets/testo-c-250-mg-inj-1ml.webp";
+import TestojeeP100MgInj1ml from "../../assets/testojee-p-100-mg-inj-1ml.webp";
+import TestojeeP100MgInj10ml from "../../assets/testojee-p-100-mg-inj-10ml.webp";
+import TestP100MgInj1ml from "../../assets/test-p-100-mg-inj-1ml.webp";
+import TestoP100MgInj10ml from "../../assets/testo-p-100-mg-inj-10ml.webp";
+import TestoP100MgInj1ml from "../../assets/testo-p-100-mg-inj-1ml.webp";
+import Cypiomax250MgInj10mlBritishRow30 from "../../assets/cypiomax-250-mg-inj-10ml-british-row-30.webp";
+import JeeDeca250MgInj10mlJeerima from "../../assets/jee-deca-250-mg-inj-10ml-jeerima.webp";
+import JeeDeca250MgInj1mlJeerima from "../../assets/jee-deca-250-mg-inj-1ml-jeerima.webp";
+import Decabol250MgInj1ml from "../../assets/decabol-250-mg-inj-1ml.webp";
+import Decabol250MgInj10ml from "../../assets/decabol-250-mg-inj-10ml.webp";
+import Sustamix250Inj10ml from "../../assets/sustamix-250-inj-10ml.webp";
+import Sustamix250Inj1ml from "../../assets/sustamix-250-inj-1ml.webp";
+import Cypiomax250MgInj10mlBritishRow46 from "../../assets/cypiomax-250-mg-inj-10ml-british-row-46.webp";
+import Sustawin250MgInj10ml from "../../assets/sustawin-250-mg-inj-10ml.webp";
+import TestjeeMix250MgInj10ml from "../../assets/testjee-mix-250-mg-inj-10ml.webp";
+import TestjeeMix250MgInj1ml from "../../assets/testjee-mix-250-mg-inj-1ml.webp";
+import Nandrolin100MgInj1ml from "../../assets/nandrolin-100-mg-inj-1ml.webp";
+import Nandrolin100MgInj10ml from "../../assets/nandrolin-100-mg-inj-10ml.webp";
+import Npp100MgInj10mlBritish from "../../assets/npp-100-mg-inj-10ml-british.webp";
+import Boldabol250MgInj1ml from "../../assets/boldabol-250-mg-inj-1ml.webp";
+import Boldabol250MgInj10ml from "../../assets/boldabol-250-mg-inj-10ml.webp";
+import Boldebol250MgInj1ml from "../../assets/boldebol-250-mg-inj-1ml.webp";
+import Boldebol250MgInj10ml from "../../assets/boldebol-250-mg-inj-10ml.webp";
+import Boldenan250MgInj10mlBritishRow66 from "../../assets/boldenan-250-mg-inj-10ml-british-row-66.webp";
+import Boldrix250MgInj1mlJeerima from "../../assets/boldrix-250-mg-inj-1ml-jeerima.webp";
+import Boldrix250MgInj10mlJeerima from "../../assets/boldrix-250-mg-inj-10ml-jeerima.webp";
+import TrennjeeA100MgInj10ml from "../../assets/trennjee-a-100-mg-inj-10ml.webp";
+import TrennjeeA100MgInj1ml from "../../assets/trennjee-a-100-mg-inj-1ml.webp";
+import Trenabol100MgInj1ml from "../../assets/trenabol-100-mg-inj-1ml.webp";
+import Trenabol100MgInj10ml from "../../assets/trenabol-100-mg-inj-10ml.webp";
+import TrenA100MgInj10ml from "../../assets/tren-a-100-mg-inj-10ml.webp";
+import TrenA100MgInj1ml from "../../assets/tren-a-100-mg-inj-1ml.webp";
+import Finaplix100MgInj10mlBritish from "../../assets/finaplix-100-mg-inj-10ml-british.webp";
+import Masteron100MgInj1ml from "../../assets/masteron-100-mg-inj-1ml.webp";
+import Masteron100MgInj10ml from "../../assets/masteron-100-mg-inj-10ml.webp";
+import Drostawin100MgInj10ml from "../../assets/drostawin-100-mg-inj-10ml.webp";
+import Drostawin100MgInj1ml from "../../assets/drostawin-100-mg-inj-1ml.webp";
+import MastaJeeInj1mlJeerima from "../../assets/masta-jee-inj-1ml-jeerima.webp";
+import MastaJeeInj10mlJeerima from "../../assets/masta-jee-inj-10ml-jeerima.webp";
+import Mastprop100MgInj10mlBritish from "../../assets/mastprop-100-mg-inj-10ml-british.webp";
+import Primobol100MgInj1mlEvolve from "../../assets/primobol-100-mg-inj-1ml-evolve.webp";
+import Primobol100MgInj10mlEvolve from "../../assets/primobol-100-mg-inj-10ml-evolve.webp";
+import Primobolon100MgInj10mlPowerbolic from "../../assets/primobolon-100-mg-inj-10ml-powerbolic.webp";
+import Primobolon100MgInj1mlPowerbolic from "../../assets/primobolon-100-mg-inj-1ml-powerbolic.webp";
+import PrimoDepot100Inj10mlBritish from "../../assets/primo-depot-100-inj-10ml-british.webp";
+import PrimololJee100MgInj1ml from "../../assets/primolol-jee-100-mg-inj-1ml.webp";
+import PrimololJee100MgInj10ml from "../../assets/primolol-jee-100-mg-inj-10ml.webp";
+import Winvol100MgInj1ml from "../../assets/winvol-100-mg-inj-1ml.webp";
+import Winvol100MgInj10ml from "../../assets/winvol-100-mg-inj-10ml.webp";
+import Stanobix100MgInj1ml from "../../assets/stanobix-100-mg-inj-1ml.webp";
+import Stanobix100MgInj10ml from "../../assets/stanobix-100-mg-inj-10ml.webp";
+import Trenbolon200MgInj1mlRow114 from "../../assets/trenbolon-200-mg-inj-1ml-row-114.webp";
+import Trenbolon200MgInj10mlRow115 from "../../assets/trenbolon-200-mg-inj-10ml-row-115.webp";
+import TrenjjeeE200MgInj1ml from "../../assets/trenjjee-e-200-mg-inj-1ml.webp";
+import TrenjjeeE200MgInj10ml from "../../assets/trenjjee-e-200-mg-inj-10ml.webp";
+import Trenabol200MgInj10mlBritishRow118 from "../../assets/trenabol-200-mg-inj-10ml-british-row-118.webp";
+import LCarnibol5mlInj from "../../assets/l-carnibol-5ml-inj.webp";
+import Boldamaxx400MgInj1ml from "../../assets/boldamaxx-400mg-inj-1ml.webp";
+import Boldamaxx400MgInj10ml from "../../assets/boldamaxx-400mg-inj-10ml.webp";
+import Boldenan250MgInj10mlBritishRow132 from "../../assets/boldenan-250-mg-inj-10ml-british-row-132.webp";
+import Boldebol400MgInj1ml from "../../assets/boldebol-400-mg-inj-1ml.webp";
+import Decamaxx400MgInj1ml from "../../assets/decamaxx-400-mg-inj-1ml.webp";
+import Decamaxx400MgInj10ml from "../../assets/decamaxx-400-mg-inj-10ml.webp";
+import Decadura250MgInj10mlBritish from "../../assets/decadura-250mg-inj-10ml-british.webp";
+import DecabixMaxxInj10ml from "../../assets/decabix-maxx-inj-10ml.webp";
+import DecabixMaxxInj1ml from "../../assets/decabix-maxx-inj-1ml.webp";
+import Testomaxx400MgInj1ml from "../../assets/testomaxx-400-mg-inj-1ml.webp";
+import Testomaxx400MgInj10ml from "../../assets/testomaxx-400-mg-inj-10ml.webp";
+import TestobixEMaxxInj10ml from "../../assets/testobix-e-maxx-inj-10ml.webp";
+import Decabol200MgInj1ml from "../../assets/decabol-200-mg-inj-1ml.webp";
+import Trenbolon200MgInj10mlRow164 from "../../assets/trenbolon-200-mg-inj-10ml-row-164.webp";
+import Trenbolon200MgInj1mlRow165 from "../../assets/trenbolon-200-mg-inj-1ml-row-165.webp";
+import TrenE200MgInj10ml from "../../assets/tren-e-200-mg-inj-10ml.webp";
+import TrenE200MgInj1ml from "../../assets/tren-e-200-mg-inj-1ml.webp";
+import Trenabol200MgInj10mlBritishRow168 from "../../assets/trenabol-200-mg-inj-10ml-british-row-168.webp";
+import Anabrook10Mg from "../../assets/anabrook-10-mg.webp";
+import Oxalone20MgJeerima from "../../assets/oxalone-20-mg-jeerima.webp";
+import Oxadrol10Mg from "../../assets/oxadrol-10-mg.webp";
+import Anavar10mgEvolve from "../../assets/anavar-10mg-evolve.webp";
+import AnavarMaxx10Mg from "../../assets/anavar-maxx-10-mg.webp";
+import Danabol10mgEvolve from "../../assets/danabol-10mg-evolve.webp";
+import Danabix10Mg from "../../assets/danabix-10-mg.webp";
+import Winstrol10MgEvolve from "../../assets/winstrol-10-mg-evolve.webp";
+import Jinzol10MgJeerima from "../../assets/jinzol-10-mg-jeerima.webp";
+import Stanobix10Mg from "../../assets/stanobix-10-mg.webp";
+import StanofitTab from "../../assets/stanofit-tab.webp";
+import Stanobrook10Mg from "../../assets/stanobrook-10-mg.webp";
+import Clenbrook40Mg from "../../assets/clenbrook-40-mg.webp";
+import Clenabol40Mg from "../../assets/clenabol-40-mg.webp";
+import Clenjee40Mg from "../../assets/clenjee-40-mg.webp";
+import Clenfit40Mg1x10 from "../../assets/clenfit-40-mg-1x10.webp";
+import Oxythol50Mg from "../../assets/oxythol-50-mg.webp";
+import Mesteronum25mg from "../../assets/mesteronum-25mg.webp";
+import AnabolTab from "../../assets/anabol-tab.webp";
+import Anaridex1Mg from "../../assets/anaridex-1-mg.webp";
+import Jeezole1MgJeerima from "../../assets/jeezole-1-mg-jeerima.webp";
+import Testobol50mgInj1ml from "../../assets/testobol-50mg-inj-1ml.webp";
+
 const steroids = {
   slug: "steroids",
   title: "Steroids",
@@ -15,9 +127,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "22 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
+      image: TESSTOJEEE250MGINJ10ML,
+      images: [TESSTOJEEE250MGINJ10ML],
+      shortDescription:
+        "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
     },
     {
       slug: "tesstojee-e-250-mg-inj-1ml",
@@ -31,9 +144,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "22 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
+      image: TesstojeeE250MgInj1ml,
+      images: [TesstojeeE250MgInj1ml],
+      shortDescription:
+        "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
     },
     {
       slug: "test-e-250-mg-inj-1ml",
@@ -47,9 +161,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "22 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
+      image: TestE250MgInj1ml,
+      images: [TestE250MgInj1ml],
+      shortDescription:
+        "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
     },
     {
       slug: "test-e-250-mg-inj-10ml",
@@ -63,9 +178,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "22 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
+      image: TestE250MgInj10ml,
+      images: [TestE250MgInj10ml],
+      shortDescription:
+        "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
     },
     {
       slug: "testaveron-250-mg-inj-10ml-british",
@@ -79,9 +195,10 @@ const steroids = {
       manufacturer: "BRITISH PHARMA",
       priceNote: "22 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
+      image: Testaveron250MgInj10mlBritish,
+      images: [Testaveron250MgInj10mlBritish],
+      shortDescription:
+        "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
     },
     {
       slug: "testo-e-250-mg-inj-1ml",
@@ -95,9 +212,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "22 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
+      image: TestoE250MgInj1ml,
+      images: [TestoE250MgInj1ml],
+      shortDescription:
+        "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
     },
     {
       slug: "testo-e-250-mg-inj-10ml",
@@ -111,9 +229,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "22 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
+      image: TestoE250MgInj10ml,
+      images: [TestoE250MgInj10ml],
+      shortDescription:
+        "Testosterone Enanthate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with low testosterone levels under medical supervision.",
     },
     {
       slug: "testojee-c-250-mg-inj-10ml",
@@ -127,9 +246,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "22 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
+      image: TestojeeC250MgInj10ml,
+      images: [TestojeeC250MgInj10ml],
+      shortDescription:
+        "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "testojee-c-250-mg-inj-1ml",
@@ -143,9 +263,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "22 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
+      image: TestojeeC250MgInj1ml,
+      images: [TestojeeC250MgInj1ml],
+      shortDescription:
+        "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "test-c-250-mg-inj-1ml",
@@ -159,9 +280,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "22 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
+      image: TestC250MgInj1ml,
+      images: [TestC250MgInj1ml],
+      shortDescription:
+        "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "test-c-250-mg-inj-10ml",
@@ -175,9 +297,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "22 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
+      image: TestC250MgInj10ml,
+      images: [TestC250MgInj10ml],
+      shortDescription:
+        "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "cypiomax-250-mg-inj-10ml-british-row-18",
@@ -191,9 +314,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "22 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
+      image: Cypiomax250MgInj10mlBritishRow18,
+      images: [Cypiomax250MgInj10mlBritishRow18],
+      shortDescription:
+        "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "testo-c-250-mg-inj-10ml",
@@ -207,9 +331,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "22 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
+      image: TestoC250MgInj10ml,
+      images: [TestoC250MgInj10ml],
+      shortDescription:
+        "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "testo-c-250-mg-inj-1ml",
@@ -223,9 +348,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "22 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
+      image: TestoC250MgInj1ml,
+      images: [TestoC250MgInj1ml],
+      shortDescription:
+        "Testosterone Cypionate 250 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "testojee-p-100-mg-inj-1ml",
@@ -239,9 +365,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "18 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Propionate 100 mg is a short-acting injectable testosterone formulation used in testosterone replacement therapy for men with clinically diagnosed low testosterone levels.",
+      image: TestojeeP100MgInj1ml,
+      images: [TestojeeP100MgInj1ml],
+      shortDescription:
+        "Testosterone Propionate 100 mg is a short-acting injectable testosterone formulation used in testosterone replacement therapy for men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "testojee-p-100-mg-inj-10ml",
@@ -255,9 +382,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "18 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Propionate 100 mg is a short-acting injectable testosterone formulation used in testosterone replacement therapy for men with clinically diagnosed low testosterone levels.",
+      image: TestojeeP100MgInj10ml,
+      images: [TestojeeP100MgInj10ml],
+      shortDescription:
+        "Testosterone Propionate 100 mg is a short-acting injectable testosterone formulation used in testosterone replacement therapy for men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "test-p-100-mg-inj-1ml",
@@ -271,9 +399,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "18 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Propionate 100 mg is a short-acting injectable testosterone formulation used in testosterone replacement therapy for men with clinically diagnosed low testosterone levels.",
+      image: TestP100MgInj1ml,
+      images: [TestP100MgInj1ml],
+      shortDescription:
+        "Testosterone Propionate 100 mg is a short-acting injectable testosterone formulation used in testosterone replacement therapy for men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "testo-p-100-mg-inj-10ml",
@@ -287,9 +416,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "18 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Propionate 100 mg is a short-acting injectable testosterone formulation used in testosterone replacement therapy for men with clinically diagnosed low testosterone levels.",
+      image: TestoP100MgInj10ml,
+      images: [TestoP100MgInj10ml],
+      shortDescription:
+        "Testosterone Propionate 100 mg is a short-acting injectable testosterone formulation used in testosterone replacement therapy for men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "testo-p-100-mg-inj-1ml",
@@ -303,9 +433,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "18 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Propionate 100 mg is a short-acting injectable testosterone formulation used in testosterone replacement therapy for men with clinically diagnosed low testosterone levels.",
+      image: TestoP100MgInj1ml,
+      images: [TestoP100MgInj1ml],
+      shortDescription:
+        "Testosterone Propionate 100 mg is a short-acting injectable testosterone formulation used in testosterone replacement therapy for men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "cypiomax-250-mg-inj-10ml-british-row-30",
@@ -319,9 +450,10 @@ const steroids = {
       manufacturer: "BRITISH PHARMA",
       priceNote: "18 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Propionate 100 mg is a short-acting injectable testosterone formulation used in testosterone replacement therapy for men with clinically diagnosed low testosterone levels.",
+      image: Cypiomax250MgInj10mlBritishRow30,
+      images: [Cypiomax250MgInj10mlBritishRow30],
+      shortDescription:
+        "Testosterone Propionate 100 mg is a short-acting injectable testosterone formulation used in testosterone replacement therapy for men with clinically diagnosed low testosterone levels.",
     },
     {
       slug: "jee-deca-250-mg-inj-10ml-jeerima",
@@ -335,9 +467,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "25 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Decanoate 250 mg is a long-acting injectable anabolic steroid used for specific medical conditions under strict medical supervision.",
+      image: JeeDeca250MgInj10mlJeerima,
+      images: [JeeDeca250MgInj10mlJeerima],
+      shortDescription:
+        "Nandrolone Decanoate 250 mg is a long-acting injectable anabolic steroid used for specific medical conditions under strict medical supervision.",
     },
     {
       slug: "jee-deca-250-mg-inj-1ml-jeerima",
@@ -351,9 +484,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "25 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Decanoate 250 mg is a long-acting injectable anabolic steroid used for specific medical conditions under strict medical supervision.",
+      image: JeeDeca250MgInj1mlJeerima,
+      images: [JeeDeca250MgInj1mlJeerima],
+      shortDescription:
+        "Nandrolone Decanoate 250 mg is a long-acting injectable anabolic steroid used for specific medical conditions under strict medical supervision.",
     },
     {
       slug: "decabol-250-mg-inj-1ml",
@@ -367,9 +501,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "25 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Decanoate 250 mg is a long-acting injectable anabolic steroid used for specific medical conditions under strict medical supervision.",
+      image: Decabol250MgInj1ml,
+      images: [Decabol250MgInj1ml],
+      shortDescription:
+        "Nandrolone Decanoate 250 mg is a long-acting injectable anabolic steroid used for specific medical conditions under strict medical supervision.",
     },
     {
       slug: "decabol-250-mg-inj-10ml",
@@ -383,9 +518,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "25 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Decanoate 250 mg is a long-acting injectable anabolic steroid used for specific medical conditions under strict medical supervision.",
+      image: Decabol250MgInj10ml,
+      images: [Decabol250MgInj10ml],
+      shortDescription:
+        "Nandrolone Decanoate 250 mg is a long-acting injectable anabolic steroid used for specific medical conditions under strict medical supervision.",
     },
     {
       slug: "sustamix-250-inj-10ml",
@@ -399,9 +535,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "22 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Mix Compound is an injectable testosterone formulation containing a combination of testosterone esters, used for medically supervised testosterone replacement therapy.",
+      image: Sustamix250Inj10ml,
+      images: [Sustamix250Inj10ml],
+      shortDescription:
+        "Testosterone Mix Compound is an injectable testosterone formulation containing a combination of testosterone esters, used for medically supervised testosterone replacement therapy.",
     },
     {
       slug: "sustamix-250-inj-1ml",
@@ -415,9 +552,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "22 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Mix Compound is an injectable testosterone formulation containing a combination of testosterone esters, used for medically supervised testosterone replacement therapy.",
+      image: Sustamix250Inj1ml,
+      images: [Sustamix250Inj1ml],
+      shortDescription:
+        "Testosterone Mix Compound is an injectable testosterone formulation containing a combination of testosterone esters, used for medically supervised testosterone replacement therapy.",
     },
     {
       slug: "cypiomax-250-mg-inj-10ml-british-row-46",
@@ -431,9 +569,10 @@ const steroids = {
       manufacturer: "BRITISH PHARMA",
       priceNote: "22 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Mix Compound is an injectable testosterone formulation containing a combination of testosterone esters, used for medically supervised testosterone replacement therapy.",
+      image: Cypiomax250MgInj10mlBritishRow46,
+      images: [Cypiomax250MgInj10mlBritishRow46],
+      shortDescription:
+        "Testosterone Mix Compound is an injectable testosterone formulation containing a combination of testosterone esters, used for medically supervised testosterone replacement therapy.",
     },
     {
       slug: "sustawin-250-mg-inj-10ml",
@@ -447,9 +586,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "22 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Mix Compound is an injectable testosterone formulation containing a combination of testosterone esters, used for medically supervised testosterone replacement therapy.",
+      image: Sustawin250MgInj10ml,
+      images: [Sustawin250MgInj10ml],
+      shortDescription:
+        "Testosterone Mix Compound is an injectable testosterone formulation containing a combination of testosterone esters, used for medically supervised testosterone replacement therapy.",
     },
     {
       slug: "testjee-mix-250-mg-inj-10ml",
@@ -463,9 +603,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "22 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Mix Compound is an injectable testosterone formulation containing a combination of testosterone esters, used for medically supervised testosterone replacement therapy.",
+      image: TestjeeMix250MgInj10ml,
+      images: [TestjeeMix250MgInj10ml],
+      shortDescription:
+        "Testosterone Mix Compound is an injectable testosterone formulation containing a combination of testosterone esters, used for medically supervised testosterone replacement therapy.",
     },
     {
       slug: "testjee-mix-250-mg-inj-1ml",
@@ -479,9 +620,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "22 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Mix Compound is an injectable testosterone formulation containing a combination of testosterone esters, used for medically supervised testosterone replacement therapy.",
+      image: TestjeeMix250MgInj1ml,
+      images: [TestjeeMix250MgInj1ml],
+      shortDescription:
+        "Testosterone Mix Compound is an injectable testosterone formulation containing a combination of testosterone esters, used for medically supervised testosterone replacement therapy.",
     },
     {
       slug: "nandrolin-100-mg-inj-1ml",
@@ -495,9 +637,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "18 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Phenylpropionate 100 mg is a short-acting injectable anabolic steroid prescribed for specific medical conditions under strict medical supervision.",
+      image: Nandrolin100MgInj1ml,
+      images: [Nandrolin100MgInj1ml],
+      shortDescription:
+        "Nandrolone Phenylpropionate 100 mg is a short-acting injectable anabolic steroid prescribed for specific medical conditions under strict medical supervision.",
     },
     {
       slug: "nandrolin-100-mg-inj-10ml",
@@ -511,9 +654,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "18 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Phenylpropionate 100 mg is a short-acting injectable anabolic steroid prescribed for specific medical conditions under strict medical supervision.",
+      image: Nandrolin100MgInj10ml,
+      images: [Nandrolin100MgInj10ml],
+      shortDescription:
+        "Nandrolone Phenylpropionate 100 mg is a short-acting injectable anabolic steroid prescribed for specific medical conditions under strict medical supervision.",
     },
     {
       slug: "npp-100-mg-inj-10ml-british",
@@ -527,9 +671,10 @@ const steroids = {
       manufacturer: "BRITISH PHARMA",
       priceNote: "18 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Phenylpropionate 100 mg is a short-acting injectable anabolic steroid prescribed for specific medical conditions under strict medical supervision.",
+      image: Npp100MgInj10mlBritish,
+      images: [Npp100MgInj10mlBritish],
+      shortDescription:
+        "Nandrolone Phenylpropionate 100 mg is a short-acting injectable anabolic steroid prescribed for specific medical conditions under strict medical supervision.",
     },
     {
       slug: "boldabol-250-mg-inj-1ml",
@@ -543,9 +688,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "26 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
+      image: Boldabol250MgInj1ml,
+      images: [Boldabol250MgInj1ml],
+      shortDescription:
+        "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
     },
     {
       slug: "boldabol-250-mg-inj-10ml",
@@ -559,9 +705,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "26 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
+      image: Boldabol250MgInj10ml,
+      images: [Boldabol250MgInj10ml],
+      shortDescription:
+        "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
     },
     {
       slug: "boldebol-250-mg-inj-1ml",
@@ -575,9 +722,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "26 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
+      image: Boldebol250MgInj1ml,
+      images: [Boldebol250MgInj1ml],
+      shortDescription:
+        "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
     },
     {
       slug: "boldebol-250-mg-inj-10ml",
@@ -591,9 +739,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "26 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
+      image: Boldebol250MgInj10ml,
+      images: [Boldebol250MgInj10ml],
+      shortDescription:
+        "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
     },
     {
       slug: "boldenan-250-mg-inj-10ml-british-row-66",
@@ -607,9 +756,10 @@ const steroids = {
       manufacturer: "BRITISH PHARMA",
       priceNote: "26 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
+      image: Boldenan250MgInj10mlBritishRow66,
+      images: [Boldenan250MgInj10mlBritishRow66],
+      shortDescription:
+        "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
     },
     {
       slug: "boldrix-250-mg-inj-1ml-jeerima",
@@ -623,9 +773,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "26 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
+      image: Boldrix250MgInj1mlJeerima,
+      images: [Boldrix250MgInj1mlJeerima],
+      shortDescription:
+        "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
     },
     {
       slug: "boldrix-250-mg-inj-10ml-jeerima",
@@ -639,9 +790,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "26 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
+      image: Boldrix250MgInj10mlJeerima,
+      images: [Boldrix250MgInj10mlJeerima],
+      shortDescription:
+        "Boldenone Undecylenate 250 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
     },
     {
       slug: "trennjee-a-100-mg-inj-10ml",
@@ -655,9 +807,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "30 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
+      image: TrennjeeA100MgInj10ml,
+      images: [TrennjeeA100MgInj10ml],
+      shortDescription:
+        "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
     },
     {
       slug: "trennjee-a-100-mg-inj-1ml",
@@ -671,9 +824,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "30 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
+      image: TrennjeeA100MgInj1ml,
+      images: [TrennjeeA100MgInj1ml],
+      shortDescription:
+        "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
     },
     {
       slug: "trenabol-100-mg-inj-1ml",
@@ -687,9 +841,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "30 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
+      image: Trenabol100MgInj1ml,
+      images: [Trenabol100MgInj1ml],
+      shortDescription:
+        "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
     },
     {
       slug: "trenabol-100-mg-inj-10ml",
@@ -703,9 +858,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "30 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
+      image: Trenabol100MgInj10ml,
+      images: [Trenabol100MgInj10ml],
+      shortDescription:
+        "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
     },
     {
       slug: "tren-a-100-mg-inj-10ml",
@@ -719,9 +875,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "30 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
+      image: TrenA100MgInj10ml,
+      images: [TrenA100MgInj10ml],
+      shortDescription:
+        "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
     },
     {
       slug: "tren-a-100-mg-inj-1ml",
@@ -735,9 +892,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "30 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
+      image: TrenA100MgInj1ml,
+      images: [TrenA100MgInj1ml],
+      shortDescription:
+        "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
     },
     {
       slug: "finaplix-100-mg-inj-10ml-british",
@@ -751,9 +909,10 @@ const steroids = {
       manufacturer: "BRITISH PHARMA",
       priceNote: "30 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
+      image: Finaplix100MgInj10mlBritish,
+      images: [Finaplix100MgInj10mlBritish],
+      shortDescription:
+        "Trenbolone Acetate 100 mg is a short-acting synthetic anabolic-androgenic steroid primarily used in veterinary applications and not approved for human therapeutic use.",
     },
     {
       slug: "masteron-100-mg-inj-1ml",
@@ -767,9 +926,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "25 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
+      image: Masteron100MgInj1ml,
+      images: [Masteron100MgInj1ml],
+      shortDescription:
+        "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
     },
     {
       slug: "masteron-100-mg-inj-10ml",
@@ -783,9 +943,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "25 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
+      image: Masteron100MgInj10ml,
+      images: [Masteron100MgInj10ml],
+      shortDescription:
+        "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
     },
     {
       slug: "drostawin-100-mg-inj-10ml",
@@ -799,9 +960,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "25 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
+      image: Drostawin100MgInj10ml,
+      images: [Drostawin100MgInj10ml],
+      shortDescription:
+        "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
     },
     {
       slug: "drostawin-100-mg-inj-1ml",
@@ -815,9 +977,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "25 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
+      image: Drostawin100MgInj1ml,
+      images: [Drostawin100MgInj1ml],
+      shortDescription:
+        "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
     },
     {
       slug: "masta-jee-inj-1ml-jeerima",
@@ -831,9 +994,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "25 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
+      image: MastaJeeInj1mlJeerima,
+      images: [MastaJeeInj1mlJeerima],
+      shortDescription:
+        "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
     },
     {
       slug: "masta-jee-inj-10ml-jeerima",
@@ -847,9 +1011,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "25 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
+      image: MastaJeeInj10mlJeerima,
+      images: [MastaJeeInj10mlJeerima],
+      shortDescription:
+        "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
     },
     {
       slug: "mastprop-100-mg-inj-10ml-british",
@@ -863,9 +1028,10 @@ const steroids = {
       manufacturer: "BRITISH PHARMA",
       priceNote: "25 USD  each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
+      image: Mastprop100MgInj10mlBritish,
+      images: [Mastprop100MgInj10mlBritish],
+      shortDescription:
+        "Drostanalone Propionate 100 mg is a short-acting synthetic anabolic-androgenic steroid with androgenic properties. It is not approved for routine human therapeutic use and carries potential health risks.",
     },
     {
       slug: "primobol-100-mg-inj-1ml-evolve",
@@ -879,9 +1045,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "50 USDeach box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
+      image: Primobol100MgInj1mlEvolve,
+      images: [Primobol100MgInj1mlEvolve],
+      shortDescription:
+        "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
     },
     {
       slug: "primobol-100-mg-inj-10ml-evolve",
@@ -895,9 +1062,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "50 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
+      image: Primobol100MgInj10mlEvolve,
+      images: [Primobol100MgInj10mlEvolve],
+      shortDescription:
+        "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
     },
     {
       slug: "primobolon-100-mg-inj-10ml-powerbolic",
@@ -911,9 +1079,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "50 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
+      image: Primobolon100MgInj10mlPowerbolic,
+      images: [Primobolon100MgInj10mlPowerbolic],
+      shortDescription:
+        "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
     },
     {
       slug: "primobolon-100-mg-inj-1ml-powerbolic",
@@ -927,9 +1096,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "50 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
+      image: Primobolon100MgInj1mlPowerbolic,
+      images: [Primobolon100MgInj1mlPowerbolic],
+      shortDescription:
+        "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
     },
     {
       slug: "primo-depot-100-inj-10ml-british",
@@ -943,9 +1113,10 @@ const steroids = {
       manufacturer: "BRITISH PHARMA",
       priceNote: "50 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
+      image: PrimoDepot100Inj10mlBritish,
+      images: [PrimoDepot100Inj10mlBritish],
+      shortDescription:
+        "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
     },
     {
       slug: "primolol-jee-100-mg-inj-1ml",
@@ -959,9 +1130,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "50 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
+      image: PrimololJee100MgInj1ml,
+      images: [PrimololJee100MgInj1ml],
+      shortDescription:
+        "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
     },
     {
       slug: "primolol-jee-100-mg-inj-10ml",
@@ -975,9 +1147,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "50 USDeach box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
+      image: PrimololJee100MgInj10ml,
+      images: [PrimololJee100MgInj10ml],
+      shortDescription:
+        "Methenolone Enanthate 100 mg is a long-acting anabolic-androgenic steroid formulation known for its mild androgenic properties. It is a prescription-controlled substance in many jurisdictions and requires appropriate medical supervision.",
     },
     {
       slug: "winvol-100-mg-inj-1ml",
@@ -991,9 +1164,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "18 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Stanozolol 100 mg is a synthetic anabolic-androgenic steroid with androgenic properties, requiring strict medical supervision due to potential health risks.",
+      image: Winvol100MgInj1ml,
+      images: [Winvol100MgInj1ml],
+      shortDescription:
+        "Stanozolol 100 mg is a synthetic anabolic-androgenic steroid with androgenic properties, requiring strict medical supervision due to potential health risks.",
     },
     {
       slug: "winvol-100-mg-inj-10ml",
@@ -1007,9 +1181,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "18 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Stanozolol 100 mg is a synthetic anabolic-androgenic steroid with androgenic properties, requiring strict medical supervision due to potential health risks.",
+      image: Winvol100MgInj10ml,
+      images: [Winvol100MgInj10ml],
+      shortDescription:
+        "Stanozolol 100 mg is a synthetic anabolic-androgenic steroid with androgenic properties, requiring strict medical supervision due to potential health risks.",
     },
     {
       slug: "stanobix-100-mg-inj-1ml",
@@ -1023,9 +1198,10 @@ const steroids = {
       manufacturer: "GEBIX",
       priceNote: "18 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Stanozolol 100 mg is a synthetic anabolic-androgenic steroid with androgenic properties, requiring strict medical supervision due to potential health risks.",
+      image: Stanobix100MgInj1ml,
+      images: [Stanobix100MgInj1ml],
+      shortDescription:
+        "Stanozolol 100 mg is a synthetic anabolic-androgenic steroid with androgenic properties, requiring strict medical supervision due to potential health risks.",
     },
     {
       slug: "stanobix-100-mg-inj-10ml",
@@ -1039,9 +1215,10 @@ const steroids = {
       manufacturer: "GEBIX",
       priceNote: "18 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Stanozolol 100 mg is a synthetic anabolic-androgenic steroid with androgenic properties, requiring strict medical supervision due to potential health risks.",
+      image: Stanobix100MgInj10ml,
+      images: [Stanobix100MgInj10ml],
+      shortDescription:
+        "Stanozolol 100 mg is a synthetic anabolic-androgenic steroid with androgenic properties, requiring strict medical supervision due to potential health risks.",
     },
     {
       slug: "trenbolon-200-mg-inj-1ml-row-114",
@@ -1055,9 +1232,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "42 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Enanthate 200 mg is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and is not approved for human therapeutic use.",
+      image: Trenbolon200MgInj1mlRow114,
+      images: [Trenbolon200MgInj1mlRow114],
+      shortDescription:
+        "Trenbolone Enanthate 200 mg is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and is not approved for human therapeutic use.",
     },
     {
       slug: "trenbolon-200-mg-inj-10ml-row-115",
@@ -1071,9 +1249,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "42 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Enanthate 200 mg is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and is not approved for human therapeutic use.",
+      image: Trenbolon200MgInj10mlRow115,
+      images: [Trenbolon200MgInj10mlRow115],
+      shortDescription:
+        "Trenbolone Enanthate 200 mg is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and is not approved for human therapeutic use.",
     },
     {
       slug: "trenjjee-e-200-mg-inj-1ml",
@@ -1087,9 +1266,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "42 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Enanthate 200 mg is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and is not approved for human therapeutic use.",
+      image: TrenjjeeE200MgInj1ml,
+      images: [TrenjjeeE200MgInj1ml],
+      shortDescription:
+        "Trenbolone Enanthate 200 mg is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and is not approved for human therapeutic use.",
     },
     {
       slug: "trenjjee-e-200-mg-inj-10ml",
@@ -1103,9 +1283,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "42 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Enanthate 200 mg is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and is not approved for human therapeutic use.",
+      image: TrenjjeeE200MgInj10ml,
+      images: [TrenjjeeE200MgInj10ml],
+      shortDescription:
+        "Trenbolone Enanthate 200 mg is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and is not approved for human therapeutic use.",
     },
     {
       slug: "trenabol-200-mg-inj-10ml-british-row-118",
@@ -1119,9 +1300,10 @@ const steroids = {
       manufacturer: "BRITISH PHARMA",
       priceNote: "42 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Enanthate 200 mg is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and is not approved for human therapeutic use.",
+      image: Trenabol200MgInj10mlBritishRow118,
+      images: [Trenabol200MgInj10mlBritishRow118],
+      shortDescription:
+        "Trenbolone Enanthate 200 mg is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and is not approved for human therapeutic use.",
     },
     {
       slug: "l-carnibol-5ml-inj",
@@ -1135,9 +1317,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "16 USD each box 5 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "L-Carnitine HCL 2000 mg is a carnitine-based formulation involved in energy metabolism and fatty acid transport, supporting cellular energy production",
+      image: LCarnibol5mlInj,
+      images: [LCarnibol5mlInj],
+      shortDescription:
+        "L-Carnitine HCL 2000 mg is a carnitine-based formulation involved in energy metabolism and fatty acid transport, supporting cellular energy production",
     },
     {
       slug: "boldamaxx-400mg-inj-1ml",
@@ -1151,9 +1334,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "24 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Boldenone Undecylenate 400 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
+      image: Boldamaxx400MgInj1ml,
+      images: [Boldamaxx400MgInj1ml],
+      shortDescription:
+        "Boldenone Undecylenate 400 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
     },
     {
       slug: "boldamaxx-400mg-inj-10ml",
@@ -1167,9 +1351,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "24 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Boldenone Undecylenate 400 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
+      image: Boldamaxx400MgInj10ml,
+      images: [Boldamaxx400MgInj10ml],
+      shortDescription:
+        "Boldenone Undecylenate 400 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
     },
     {
       slug: "boldenan-250-mg-inj-10ml-british-row-132",
@@ -1183,9 +1368,10 @@ const steroids = {
       manufacturer: "BRITISH PHARMA",
       priceNote: "24 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Boldenone Undecylenate 400 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
+      image: Boldenan250MgInj10mlBritishRow132,
+      images: [Boldenan250MgInj10mlBritishRow132],
+      shortDescription:
+        "Boldenone Undecylenate 400 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
     },
     {
       slug: "boldebol-400-mg-inj-1ml",
@@ -1199,9 +1385,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "24 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Boldenone Undecylenate 400 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
+      image: Boldebol400MgInj1ml,
+      images: [Boldebol400MgInj1ml],
+      shortDescription:
+        "Boldenone Undecylenate 400 mg is a long-acting anabolic-androgenic steroid formulation primarily associated with veterinary use and not approved for routine human use.",
     },
     {
       slug: "decamaxx-400-mg-inj-1ml",
@@ -1215,9 +1402,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "35 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Decanoate USP 400 mg is a long-acting injectable anabolic-androgenic steroid used for specific medical conditions where legally approved and prescribed under medical supervision.",
+      image: Decamaxx400MgInj1ml,
+      images: [Decamaxx400MgInj1ml],
+      shortDescription:
+        "Nandrolone Decanoate USP 400 mg is a long-acting injectable anabolic-androgenic steroid used for specific medical conditions where legally approved and prescribed under medical supervision.",
     },
     {
       slug: "decamaxx-400-mg-inj-10ml",
@@ -1231,9 +1419,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "35 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Decanoate USP 400 mg is a long-acting injectable anabolic-androgenic steroid used for specific medical conditions where legally approved and prescribed under medical supervision.",
+      image: Decamaxx400MgInj10ml,
+      images: [Decamaxx400MgInj10ml],
+      shortDescription:
+        "Nandrolone Decanoate USP 400 mg is a long-acting injectable anabolic-androgenic steroid used for specific medical conditions where legally approved and prescribed under medical supervision.",
     },
     {
       slug: "decadura-250mg-inj-10ml-british",
@@ -1247,9 +1436,10 @@ const steroids = {
       manufacturer: "BRITISH PHARMA",
       priceNote: "35 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Decanoate USP 400 mg is a long-acting injectable anabolic-androgenic steroid used for specific medical conditions where legally approved and prescribed under medical supervision.",
+      image: Decadura250MgInj10mlBritish,
+      images: [Decadura250MgInj10mlBritish],
+      shortDescription:
+        "Nandrolone Decanoate USP 400 mg is a long-acting injectable anabolic-androgenic steroid used for specific medical conditions where legally approved and prescribed under medical supervision.",
     },
     {
       slug: "decabix-maxx-inj-10ml",
@@ -1263,9 +1453,10 @@ const steroids = {
       manufacturer: "GEBIX",
       priceNote: "35 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Decanoate USP 400 mg is a long-acting injectable anabolic-androgenic steroid used for specific medical conditions where legally approved and prescribed under medical supervision.",
+      image: DecabixMaxxInj10ml,
+      images: [DecabixMaxxInj10ml],
+      shortDescription:
+        "Nandrolone Decanoate USP 400 mg is a long-acting injectable anabolic-androgenic steroid used for specific medical conditions where legally approved and prescribed under medical supervision.",
     },
     {
       slug: "decabix-maxx-inj-1ml",
@@ -1279,9 +1470,10 @@ const steroids = {
       manufacturer: "GEBIX",
       priceNote: "35 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Decanoate USP 400 mg is a long-acting injectable anabolic-androgenic steroid used for specific medical conditions where legally approved and prescribed under medical supervision.",
+      image: DecabixMaxxInj1ml,
+      images: [DecabixMaxxInj1ml],
+      shortDescription:
+        "Nandrolone Decanoate USP 400 mg is a long-acting injectable anabolic-androgenic steroid used for specific medical conditions where legally approved and prescribed under medical supervision.",
     },
     {
       slug: "testomaxx-400-mg-inj-1ml",
@@ -1295,9 +1487,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "27 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Enanthate 400 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels",
+      image: Testomaxx400MgInj1ml,
+      images: [Testomaxx400MgInj1ml],
+      shortDescription:
+        "Testosterone Enanthate 400 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels",
     },
     {
       slug: "testomaxx-400-mg-inj-10ml",
@@ -1311,9 +1504,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "27 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Enanthate 400 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels",
+      image: Testomaxx400MgInj10ml,
+      images: [Testomaxx400MgInj10ml],
+      shortDescription:
+        "Testosterone Enanthate 400 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels",
     },
     {
       slug: "testobix-e-maxx-inj-10ml",
@@ -1327,9 +1521,10 @@ const steroids = {
       manufacturer: "GEBIX",
       priceNote: "27 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Testosterone Enanthate 400 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels",
+      image: TestobixEMaxxInj10ml,
+      images: [TestobixEMaxxInj10ml],
+      shortDescription:
+        "Testosterone Enanthate 400 mg is a long-acting injectable testosterone formulation used for testosterone replacement therapy in men with clinically diagnosed low testosterone levels",
     },
     {
       slug: "decabol-200-mg-inj-1ml",
@@ -1343,9 +1538,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "22 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Nandrolone Decanoate 200 mg Injection is a long-acting injectable anabolic-androgenic steroid prescribed for specific medical conditions under appropriate medical supervision",
+      image: Decabol200MgInj1ml,
+      images: [Decabol200MgInj1ml],
+      shortDescription:
+        "Nandrolone Decanoate 200 mg Injection is a long-acting injectable anabolic-androgenic steroid prescribed for specific medical conditions under appropriate medical supervision",
     },
     {
       slug: "trenbolon-200-mg-inj-10ml-row-164",
@@ -1359,9 +1555,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "42 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Enanthate 200 mg Injection is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and not approved for human therapeutic use.",
+      image: Trenbolon200MgInj10mlRow164,
+      images: [Trenbolon200MgInj10mlRow164],
+      shortDescription:
+        "Trenbolone Enanthate 200 mg Injection is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and not approved for human therapeutic use.",
     },
     {
       slug: "trenbolon-200-mg-inj-1ml-row-165",
@@ -1375,9 +1572,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "42 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Enanthate 200 mg Injection is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and not approved for human therapeutic use.",
+      image: Trenbolon200MgInj1mlRow165,
+      images: [Trenbolon200MgInj1mlRow165],
+      shortDescription:
+        "Trenbolone Enanthate 200 mg Injection is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and not approved for human therapeutic use.",
     },
     {
       slug: "tren-e-200-mg-inj-10ml",
@@ -1391,9 +1589,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "42 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Enanthate 200 mg Injection is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and not approved for human therapeutic use.",
+      image: TrenE200MgInj10ml,
+      images: [TrenE200MgInj10ml],
+      shortDescription:
+        "Trenbolone Enanthate 200 mg Injection is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and not approved for human therapeutic use.",
     },
     {
       slug: "tren-e-200-mg-inj-1ml",
@@ -1407,9 +1606,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "42 USD each box 10 AMP",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Enanthate 200 mg Injection is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and not approved for human therapeutic use.",
+      image: TrenE200MgInj1ml,
+      images: [TrenE200MgInj1ml],
+      shortDescription:
+        "Trenbolone Enanthate 200 mg Injection is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and not approved for human therapeutic use.",
     },
     {
       slug: "trenabol-200-mg-inj-10ml-british-row-168",
@@ -1423,9 +1623,10 @@ const steroids = {
       manufacturer: "BRITISH",
       priceNote: "42 USD each box 1 vial",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Trenbolone Enanthate 200 mg Injection is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and not approved for human therapeutic use.",
+      image: Trenabol200MgInj10mlBritishRow168,
+      images: [Trenabol200MgInj10mlBritishRow168],
+      shortDescription:
+        "Trenbolone Enanthate 200 mg Injection is a long-acting synthetic anabolic-androgenic steroid primarily associated with veterinary use and not approved for human therapeutic use.",
     },
     {
       slug: "anabrook-10-mg",
@@ -1439,9 +1640,10 @@ const steroids = {
       manufacturer: "HEALING PHARMA",
       priceNote: "50 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Oxandrolone 10 mg Tablets are an oral anabolic steroid prescribed for specific medical conditions to support weight recovery and muscle maintenance under medical supervision.",
+      image: Anabrook10Mg,
+      images: [Anabrook10Mg],
+      shortDescription:
+        "Oxandrolone 10 mg Tablets are an oral anabolic steroid prescribed for specific medical conditions to support weight recovery and muscle maintenance under medical supervision.",
     },
     {
       slug: "oxalone-20-mg-jeerima",
@@ -1455,9 +1657,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "50 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Oxandrolone 10 mg Tablets are an oral anabolic steroid prescribed for specific medical conditions to support weight recovery and muscle maintenance under medical supervision.",
+      image: Oxalone20MgJeerima,
+      images: [Oxalone20MgJeerima],
+      shortDescription:
+        "Oxandrolone 10 mg Tablets are an oral anabolic steroid prescribed for specific medical conditions to support weight recovery and muscle maintenance under medical supervision.",
     },
     {
       slug: "oxadrol-10-mg",
@@ -1471,9 +1674,10 @@ const steroids = {
       manufacturer: "",
       priceNote: "50 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Oxandrolone 10 mg Tablets are an oral anabolic steroid prescribed for specific medical conditions to support weight recovery and muscle maintenance under medical supervision.",
+      image: Oxadrol10Mg,
+      images: [Oxadrol10Mg],
+      shortDescription:
+        "Oxandrolone 10 mg Tablets are an oral anabolic steroid prescribed for specific medical conditions to support weight recovery and muscle maintenance under medical supervision.",
     },
     {
       slug: "anavar-10mg-evolve",
@@ -1487,9 +1691,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "50 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Oxandrolone 10 mg Tablets are an oral anabolic steroid prescribed for specific medical conditions to support weight recovery and muscle maintenance under medical supervision.",
+      image: Anavar10mgEvolve,
+      images: [Anavar10mgEvolve],
+      shortDescription:
+        "Oxandrolone 10 mg Tablets are an oral anabolic steroid prescribed for specific medical conditions to support weight recovery and muscle maintenance under medical supervision.",
     },
     {
       slug: "anavar-maxx-10-mg",
@@ -1503,9 +1708,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "50 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Oxandrolone 10 mg Tablets are an oral anabolic steroid prescribed for specific medical conditions to support weight recovery and muscle maintenance under medical supervision.",
+      image: AnavarMaxx10Mg,
+      images: [AnavarMaxx10Mg],
+      shortDescription:
+        "Oxandrolone 10 mg Tablets are an oral anabolic steroid prescribed for specific medical conditions to support weight recovery and muscle maintenance under medical supervision.",
     },
     {
       slug: "danabol-10mg-evolve",
@@ -1519,9 +1725,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "20 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Methandienone 10 mg Tablets are oral anabolic-androgenic steroid tablets with androgenic and anabolic properties, requiring strict medical supervision due to potential health risks.",
+      image: Danabol10mgEvolve,
+      images: [Danabol10mgEvolve],
+      shortDescription:
+        "Methandienone 10 mg Tablets are oral anabolic-androgenic steroid tablets with androgenic and anabolic properties, requiring strict medical supervision due to potential health risks.",
     },
     {
       slug: "danabix-10-mg",
@@ -1535,9 +1742,10 @@ const steroids = {
       manufacturer: "GEBIX",
       priceNote: "20 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Methandienone 10 mg Tablets are oral anabolic-androgenic steroid tablets with androgenic and anabolic properties, requiring strict medical supervision due to potential health risks.",
+      image: Danabix10Mg,
+      images: [Danabix10Mg],
+      shortDescription:
+        "Methandienone 10 mg Tablets are oral anabolic-androgenic steroid tablets with androgenic and anabolic properties, requiring strict medical supervision due to potential health risks.",
     },
     {
       slug: "winstrol-10-mg-evolve",
@@ -1551,9 +1759,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "16 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Stanozolol 10 mg Tablets are oral anabolic-androgenic steroid tablets requiring strict medical supervision due to potential health risks and adverse effects",
+      image: Winstrol10MgEvolve,
+      images: [Winstrol10MgEvolve],
+      shortDescription:
+        "Stanozolol 10 mg Tablets are oral anabolic-androgenic steroid tablets requiring strict medical supervision due to potential health risks and adverse effects",
     },
     {
       slug: "jinzol-10-mg-jeerima",
@@ -1567,9 +1776,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "16 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Stanozolol 10 mg Tablets are oral anabolic-androgenic steroid tablets requiring strict medical supervision due to potential health risks and adverse effects",
+      image: Jinzol10MgJeerima,
+      images: [Jinzol10MgJeerima],
+      shortDescription:
+        "Stanozolol 10 mg Tablets are oral anabolic-androgenic steroid tablets requiring strict medical supervision due to potential health risks and adverse effects",
     },
     {
       slug: "stanobix-10-mg",
@@ -1583,9 +1793,10 @@ const steroids = {
       manufacturer: "GEBIX",
       priceNote: "16 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Stanozolol 10 mg Tablets are oral anabolic-androgenic steroid tablets requiring strict medical supervision due to potential health risks and adverse effects",
+      image: Stanobix10Mg,
+      images: [Stanobix10Mg],
+      shortDescription:
+        "Stanozolol 10 mg Tablets are oral anabolic-androgenic steroid tablets requiring strict medical supervision due to potential health risks and adverse effects",
     },
     {
       slug: "stanofit-tab",
@@ -1599,9 +1810,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "16 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Stanozolol 10 mg Tablets are oral anabolic-androgenic steroid tablets requiring strict medical supervision due to potential health risks and adverse effects",
+      image: StanofitTab,
+      images: [StanofitTab],
+      shortDescription:
+        "Stanozolol 10 mg Tablets are oral anabolic-androgenic steroid tablets requiring strict medical supervision due to potential health risks and adverse effects",
     },
     {
       slug: "stanobrook-10-mg",
@@ -1615,9 +1827,10 @@ const steroids = {
       manufacturer: "HEALING PHARMA",
       priceNote: "16 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Stanozolol 10 mg Tablets are oral anabolic-androgenic steroid tablets requiring strict medical supervision due to potential health risks and adverse effects",
+      image: Stanobrook10Mg,
+      images: [Stanobrook10Mg],
+      shortDescription:
+        "Stanozolol 10 mg Tablets are oral anabolic-androgenic steroid tablets requiring strict medical supervision due to potential health risks and adverse effects",
     },
     {
       slug: "clenbrook-40-mg",
@@ -1631,9 +1844,10 @@ const steroids = {
       manufacturer: "HEALING PHARMA",
       priceNote: "18 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Clenbuterol 40 mcg Tablets are bronchodilator-formulated tablets associated with airway relaxation and are subject to strict regulatory controls due to potential cardiovascular risks",
+      image: Clenbrook40Mg,
+      images: [Clenbrook40Mg],
+      shortDescription:
+        "Clenbuterol 40 mcg Tablets are bronchodilator-formulated tablets associated with airway relaxation and are subject to strict regulatory controls due to potential cardiovascular risks",
     },
     {
       slug: "clenabol-40-mg",
@@ -1647,9 +1861,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "18 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Clenbuterol 40 mcg Tablets are bronchodilator-formulated tablets associated with airway relaxation and are subject to strict regulatory controls due to potential cardiovascular risks",
+      image: Clenabol40Mg,
+      images: [Clenabol40Mg],
+      shortDescription:
+        "Clenbuterol 40 mcg Tablets are bronchodilator-formulated tablets associated with airway relaxation and are subject to strict regulatory controls due to potential cardiovascular risks",
     },
     {
       slug: "clenjee-40-mg",
@@ -1663,9 +1878,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "18 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Clenbuterol 40 mcg Tablets are bronchodilator-formulated tablets associated with airway relaxation and are subject to strict regulatory controls due to potential cardiovascular risks",
+      image: Clenjee40Mg,
+      images: [Clenjee40Mg],
+      shortDescription:
+        "Clenbuterol 40 mcg Tablets are bronchodilator-formulated tablets associated with airway relaxation and are subject to strict regulatory controls due to potential cardiovascular risks",
     },
     {
       slug: "clenfit-40-mg-1x10",
@@ -1679,9 +1895,10 @@ const steroids = {
       manufacturer: "POWERBOLIC",
       priceNote: "18 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Clenbuterol 40 mcg Tablets are bronchodilator-formulated tablets associated with airway relaxation and are subject to strict regulatory controls due to potential cardiovascular risks",
+      image: Clenfit40Mg1x10,
+      images: [Clenfit40Mg1x10],
+      shortDescription:
+        "Clenbuterol 40 mcg Tablets are bronchodilator-formulated tablets associated with airway relaxation and are subject to strict regulatory controls due to potential cardiovascular risks",
     },
     {
       slug: "oxythol-50-mg",
@@ -1695,9 +1912,10 @@ const steroids = {
       manufacturer: "SHREE VENKATESH",
       priceNote: "35 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Oxymetholone 50 mg Tablets are oral anabolic-androgenic steroid tablets prescribed for certain types of anemia under specialist medical supervision.",
+      image: Oxythol50Mg,
+      images: [Oxythol50Mg],
+      shortDescription:
+        "Oxymetholone 50 mg Tablets are oral anabolic-androgenic steroid tablets prescribed for certain types of anemia under specialist medical supervision.",
     },
     {
       slug: "mesteronum-25mg",
@@ -1711,9 +1929,10 @@ const steroids = {
       manufacturer: "HEALING PHARMA",
       priceNote: "40 USD Each box 30 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Mesterolone 25 mg Tablets are an oral androgen medication used for specific testosterone-related conditions under medical supervision.",
+      image: Mesteronum25mg,
+      images: [Mesteronum25mg],
+      shortDescription:
+        "Mesterolone 25 mg Tablets are an oral androgen medication used for specific testosterone-related conditions under medical supervision.",
     },
     {
       slug: "anabol-tab",
@@ -1727,9 +1946,10 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "50 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Anastrozole USP 1 mg is an oral aromatase inhibitor used to treat hormone receptor-positive breast cancer in postmenopausal women under medical supervision.",
+      image: AnabolTab,
+      images: [AnabolTab],
+      shortDescription:
+        "Anastrozole USP 1 mg is an oral aromatase inhibitor used to treat hormone receptor-positive breast cancer in postmenopausal women under medical supervision.",
     },
     {
       slug: "anaridex-1-mg",
@@ -1743,9 +1963,10 @@ const steroids = {
       manufacturer: "HEALING PHARMA",
       priceNote: "16 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Anastrozole USP 1 mg is an oral aromatase inhibitor used to treat hormone receptor-positive breast cancer in postmenopausal women under medical supervision.",
+      image: Anaridex1Mg,
+      images: [Anaridex1Mg],
+      shortDescription:
+        "Anastrozole USP 1 mg is an oral aromatase inhibitor used to treat hormone receptor-positive breast cancer in postmenopausal women under medical supervision.",
     },
     {
       slug: "jeezole-1-mg-jeerima",
@@ -1759,9 +1980,10 @@ const steroids = {
       manufacturer: "JEERIMA",
       priceNote: "16 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
-      shortDescription: "Anastrozole USP 1 mg is an oral aromatase inhibitor used to treat hormone receptor-positive breast cancer in postmenopausal women under medical supervision.",
+      image: Jeezole1MgJeerima,
+      images: [Jeezole1MgJeerima],
+      shortDescription:
+        "Anastrozole USP 1 mg is an oral aromatase inhibitor used to treat hormone receptor-positive breast cancer in postmenopausal women under medical supervision.",
     },
     {
       slug: "testobol-50mg-inj-1ml",
@@ -1775,8 +1997,8 @@ const steroids = {
       manufacturer: "EVOLVE",
       priceNote: "22 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Testobol50mgInj1ml,
+      images: [Testobol50mgInj1ml],
       shortDescription: "",
     },
   ],
