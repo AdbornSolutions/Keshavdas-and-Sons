@@ -33,7 +33,7 @@ function ScrollToTop() {
     window.scrollTo({
       top: 0,
       left: 0,
-      behavior: "instant",
+      behavior: "smooth",
     });
   }, [pathname]);
 
@@ -75,7 +75,7 @@ function App() {
       <CategoryNavbar />
 
       {/* ANIMATED PAGE ROUTES */}
-      <AnimatePresence mode="wait" initial={false}>
+      <AnimatePresence mode="wait">
         <motion.div
           key={location.pathname}
           initial="hidden"
