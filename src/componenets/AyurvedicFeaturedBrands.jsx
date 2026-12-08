@@ -206,7 +206,7 @@ export default function AyurvedicFeaturedBrands() {
     <section
       id="featured-ayurvedic-brands"
       className="
-        w-full bg-white
+        w-full
         text-[#153462]
       "
     >

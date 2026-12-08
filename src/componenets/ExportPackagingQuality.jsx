@@ -52,7 +52,6 @@ export default function ExportPackagingQuality() {
       aria-labelledby="export-packaging-title"
       className="
         w-full overflow-hidden
-        bg-[#F8FBFE]
         text-[#0B1E45]
       "
     >

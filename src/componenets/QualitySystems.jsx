@@ -1,4 +1,3 @@
-
 import { CheckCircle2 } from "lucide-react";
 
 import QualitySystemsImage from "../assets/quality-systems.webp";
@@ -79,14 +78,12 @@ export default function QualitySystems() {
       className="
         relative w-full
         overflow-hidden
-        bg-[#EAF5FF]
       "
     >
       {/* MAIN LAYOUT */}
       <div
         className="
           mx-auto grid w-full
-          max-w-[1440px]
           grid-cols-1
           lg:min-h-[400px]
           lg:grid-cols-[43%_minmax(0,1fr)]
@@ -168,10 +165,9 @@ export default function QualitySystems() {
                 xl:text-[18px]
               "
             >
-              We follow a robust quality management system
-              that covers the entire product lifecycle —
-              from sourcing and manufacturing to final
-              supply.
+              We follow a robust quality management system that covers the
+              entire product lifecycle — from sourcing and manufacturing to
+              final supply.
             </p>
           </div>
 
@@ -187,10 +183,7 @@ export default function QualitySystems() {
             "
           >
             {qualityPoints.map((point) => (
-              <QualityPoint
-                key={point.id}
-                title={point.title}
-              />
+              <QualityPoint key={point.id} title={point.title} />
             ))}
           </div>
         </div>

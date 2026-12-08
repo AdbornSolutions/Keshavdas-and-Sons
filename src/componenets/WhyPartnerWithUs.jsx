@@ -229,7 +229,7 @@ function ServiceCard({ service }) {
 
 export default function WhyPartnerWithUs() {
   return (
-    <section className="w-full bg-white">
+    <section className="w-full">
       <div
         className="
           mx-auto w-full

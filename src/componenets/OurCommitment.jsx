@@ -31,7 +31,7 @@ const commitments = [
 
 export default function OurCommitment() {
   return (
-    <section id="our-commitment" className="w-full bg-[#F7FAFC]">
+    <section id="our-commitment" className="w-full">
       <div
         className="
           mx-auto w-full max-w-[1440px] lg:min-w-[90%]

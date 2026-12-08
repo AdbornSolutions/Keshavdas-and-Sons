@@ -110,7 +110,6 @@ export default function QualityCommitment() {
       className="
         relative isolate
         w-full overflow-hidden
-        bg-[#EFF8FF]
       "
     >
       {/* BACKGROUND GRADIENT */}
@@ -119,7 +118,6 @@ export default function QualityCommitment() {
         className="
           pointer-events-none
           absolute inset-0
-          bg-[radial-gradient(ellipse_at_center,#FFFFFF_0%,#F5FAFF_55%,#E7F4FF_100%)]
         "
       />
 

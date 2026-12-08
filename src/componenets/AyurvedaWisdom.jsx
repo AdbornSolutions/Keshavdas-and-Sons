@@ -24,7 +24,7 @@ export default function AyurvedaWisdom() {
   return (
     <section
       id="ayurveda-wisdom"
-      className="w-full overflow-hidden bg-[#FFFFFF]"
+      className="w-full overflow-hidden"
     >
       <div
         className="

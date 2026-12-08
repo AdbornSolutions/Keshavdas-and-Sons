@@ -102,7 +102,7 @@ function OpportunityCard({ opportunity }) {
 
 export default function PartnershipOpportunities() {
   return (
-    <section id="partnership-opportunities" className="w-full bg-[#EAF5FF]">
+    <section id="partnership-opportunities" className="w-full">
       <div
         className="
           mx-auto grid w-full

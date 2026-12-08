@@ -370,7 +370,7 @@ export default function AyurvedicPortfolio() {
       : products.filter((product) => product.category === activeFilter);
 
   return (
-    <section id="ayurvedic-portfolio" className="w-full bg-[#F7F9FC]">
+    <section id="ayurvedic-portfolio" className="w-full">
       <div
         className="
           mx-auto w-full

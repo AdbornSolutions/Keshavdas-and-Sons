@@ -157,7 +157,7 @@ export default function ExploreByTopic() {
       aria-labelledby="explore-by-topic-heading"
       className="
         relative isolate w-full
-        overflow-hidden bg-[#F4FAFF]
+        overflow-hidden
       "
     >
       {/* SOFT BACKGROUND GRADIENT */}
@@ -166,7 +166,6 @@ export default function ExploreByTopic() {
         className="
           pointer-events-none
           absolute inset-0
-          bg-[linear-gradient(110deg,#F4FAFF_0%,#FFFFFF_52%,#EDF7FF_100%)]
         "
       />
 

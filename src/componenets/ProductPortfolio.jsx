@@ -106,7 +106,7 @@ export default function ProductPortfolio({
 }) {
 
   return (
-    <section className="w-full bg-[#F7F9FC]">
+    <section className="w-full">
       <div
         className="
           mx-auto w-full max-w-[1440px]

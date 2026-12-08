@@ -173,7 +173,6 @@ export default function FeaturedInsights() {
       className="
         relative isolate
         w-full overflow-hidden
-        bg-[#E7F4FF]
       "
     >
       {/* SUBTLE BACKGROUND */}
@@ -182,7 +181,6 @@ export default function FeaturedInsights() {
         className="
           pointer-events-none
           absolute inset-0
-          bg-[linear-gradient(115deg,#EAF6FF_0%,#F7FBFF_55%,#E4F3FF_100%)]
         "
       />
 

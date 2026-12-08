@@ -56,7 +56,7 @@ export default function ExportDocumentation() {
       aria-labelledby="export-documentation-title"
       className="
         w-full overflow-hidden
-        bg-[#F8FBFE] text-[#0B1E45]
+        text-[#0B1E45]
       "
     >
       <div

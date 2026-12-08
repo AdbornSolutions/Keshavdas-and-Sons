@@ -38,7 +38,7 @@ export default function ReliableExportNetwork() {
       aria-labelledby="reliable-export-network-heading"
       className="
         w-full overflow-hidden
-        bg-white text-[#0C1B42]
+        text-[#0C1B42]
       "
     >
       {/* MAIN GRID */}

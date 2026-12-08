@@ -61,7 +61,7 @@ const brands = [
 
 export default function AyurvedicBrands() {
   return (
-    <section className="w-full bg-[#F7F9FC]">
+    <section className="w-full">
       <div
         className="
           relative mx-auto flex h-full w-full

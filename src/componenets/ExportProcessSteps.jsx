@@ -65,8 +65,6 @@ export default function ExportProcessSteps() {
       aria-labelledby="export-process-steps-heading"
       className="
         relative isolate w-full overflow-hidden
-        bg-[linear-gradient(180deg,#F0F7FE_0%,#EAF5FF_74%,#E0EFFB_100%)]
-        text-[#0B1D42]
       "
     >
       <div

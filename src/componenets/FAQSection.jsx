@@ -165,7 +165,7 @@ export default function FAQSection() {
   };
 
   return (
-    <section id="faqs" className="w-full bg-[#F7FAFC]">
+    <section id="faqs" className="w-full">
       <div
         className="
           mx-auto grid w-full

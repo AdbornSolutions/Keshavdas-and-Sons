@@ -67,7 +67,7 @@ export default function TrustedAcrossBorders({
     <section
       id="trusted-across-borders"
       aria-labelledby="trusted-across-borders-title"
-      className="w-full overflow-hidden bg-[#FCFDFE] text-[#0B1C42]"
+      className="w-full overflow-hidden text-[#0B1C42]"
     >
       <div className="mx-auto flex w-full max-w-[1440px] lg:min-w-[90%] flex-col px-5 pb-[48px] pt-[48px] sm:px-10 sm:pb-[58px] sm:pt-[56px] lg:min-h-[520px] lg:px-[72px] lg:pb-[65px] lg:pt-[60px] xl:min-h-[550px] xl:px-[86px]">
         {/* TITLE AND INTRO */}

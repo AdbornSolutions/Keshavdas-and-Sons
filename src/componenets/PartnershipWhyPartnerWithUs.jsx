@@ -53,7 +53,6 @@ export default function PartnershipWhyPartnerWithUs() {
       className="
         relative w-full
         overflow-hidden
-        bg-[#F4FAFF]
       "
     >
       {/* Subtle gradient background */}
@@ -62,7 +61,6 @@ export default function PartnershipWhyPartnerWithUs() {
         className="
           pointer-events-none
           absolute inset-0
-          bg-[radial-gradient(ellipse_at_center,#FFFFFF_0%,#F5FAFF_55%,#EAF5FF_100%)]
         "
       />
 

@@ -74,7 +74,7 @@ export default function PharmaceuticalExpertise() {
     categories.find((item) => item.id === activeCategory) || categories[0];
 
   return (
-    <section id="pharmaceutical-expertise" className="w-full bg-[#F7FAFC]">
+    <section id="pharmaceutical-expertise" className="w-full">
       <div
         className="
           mx-auto w-full max-w-[1440px] lg:min-w-[90%]

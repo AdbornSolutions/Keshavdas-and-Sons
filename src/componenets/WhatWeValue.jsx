@@ -23,7 +23,7 @@ const values = [
 
 export default function WhatWeValue() {
   return (
-    <section id="what-we-value" className="w-full bg-[#F7FAFC]">
+    <section id="what-we-value" className="w-full">
       <div
         className="
           mx-auto grid w-full

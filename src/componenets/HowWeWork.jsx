@@ -37,7 +37,7 @@ const steps = [
 
 export default function HowWeWork() {
   return (
-    <section id="how-we-work" className="w-full bg-[#F7FAFC]">
+    <section id="how-we-work" className="w-full">
       <div
         className="
           mx-auto w-full max-w-[1440px] lg:min-w-[90%]

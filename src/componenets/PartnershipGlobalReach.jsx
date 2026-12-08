@@ -25,7 +25,6 @@ export default function PartnershipGlobalReach() {
       className="
         relative w-full
         overflow-hidden
-        bg-[#F2F9FF]
       "
     >
       {/* Light blue-white background */}
@@ -34,7 +33,6 @@ export default function PartnershipGlobalReach() {
         className="
           pointer-events-none
           absolute inset-0
-          bg-[radial-gradient(ellipse_at_center,#FFFFFF_0%,#F5FAFF_55%,#EAF5FF_100%)]
         "
       />
 

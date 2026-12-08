@@ -19,7 +19,7 @@ export default function OurMission() {
   return (
     <section
       id="mission-vision"
-      className="w-full overflow-hidden bg-[#F7FAFC]"
+      className="w-full overflow-hidden"
     >
       <div
         className="

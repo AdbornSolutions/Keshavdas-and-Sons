@@ -112,7 +112,6 @@ export default function RegulatoryCompliance() {
       className="
         relative isolate w-full
         overflow-hidden
-        bg-[#EFF8FF]
       "
     >
       {/* BACKGROUND GRADIENT */}
@@ -121,7 +120,6 @@ export default function RegulatoryCompliance() {
         className="
           pointer-events-none
           absolute inset-0
-          bg-[radial-gradient(ellipse_at_center,#FFFFFF_0%,#F3FAFF_58%,#E5F3FF_100%)]
         "
       />
 

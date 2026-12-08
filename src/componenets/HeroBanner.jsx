@@ -405,45 +405,45 @@ export default function HeroBanner() {
               type="button"
               onClick={() => setIsOrderOpen(true)}
               className="
-    absolute
-    bottom-[14%] left-[5%] z-10
-
-    inline-flex
-    items-center justify-center
-    gap-1 sm:gap-1.5 lg:gap-2
-
-    whitespace-nowrap
-    rounded-[6px] sm:rounded-[8px] lg:rounded-[12px]
-
-    bg-[#ff6f61]
-
-    px-5 py-3
-    md:px-3 md:py-2
-    lg:px-4 lg:py-2.5
-    xl:px-5 xl:py-3
-    2xl:px-8 2xl:py-4
-
-    text-[13px]
-    xl:text-[15px]
-    2xl:text-[18px]
-
-    font-bold
-    leading-none
-    text-white
-
-    shadow-[0_5px_15px_rgba(0,0,0,0.2)]
-
-    transition-all duration-300
-    hover:-translate-y-[2px]
-    hover:bg-[#FF594E]
-
-    focus-visible:outline
-    focus-visible:outline-2
-    focus-visible:outline-offset-2
-    focus-visible:outline-[#0C2D56]
-
-    cursor-pointer
-  "
+                absolute
+                bottom-[14%] left-[5%] z-10
+                        
+                inline-flex
+                items-center justify-center
+                gap-1 sm:gap-1.5 lg:gap-2
+                        
+                whitespace-nowrap
+                rounded-[6px] sm:rounded-[8px] lg:rounded-[12px]
+                        
+                bg-[#ff6f61]
+                        
+                px-5 py-3
+                md:px-3 md:py-2
+                lg:px-4 lg:py-2.5
+                xl:px-5 xl:py-3
+                2xl:px-8 2xl:py-4
+                        
+                text-[13px]
+                xl:text-[15px]
+                2xl:text-[18px]
+                        
+                font-bold
+                leading-none
+                text-white
+                        
+                shadow-[0_5px_15px_rgba(0,0,0,0.2)]
+                        
+                transition-all duration-300
+                hover:-translate-y-[2px]
+                hover:bg-[#FF594E]
+                        
+                focus-visible:outline
+                focus-visible:outline-2
+                focus-visible:outline-offset-2
+                focus-visible:outline-[#0C2D56]
+                        
+                cursor-pointer
+              "
             >
               Order Now
               <ArrowUpRight

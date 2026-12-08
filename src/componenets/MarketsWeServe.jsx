@@ -47,7 +47,7 @@ export default function MarketsWeServe() {
     <section
       id="markets-we-serve"
       aria-labelledby="markets-we-serve-heading"
-      className="w-full bg-[#FBFCFE] text-[#0B1B43]"
+      className="w-full text-[#0B1B43]"
     >
       <div className="mx-auto flex w-full max-w-[1440px] lg:min-w-[90%] flex-col px-5 pb-12 pt-12 sm:px-10 sm:pb-14 sm:pt-14 lg:min-h-[550px] lg:px-[72px] lg:pb-[56px] lg:pt-[50px] xl:min-h-[570px] xl:px-[86px]">
         <div className="mx-auto flex max-w-[820px] flex-col items-center text-center">

@@ -51,7 +51,7 @@ export default function FeaturedBrands() {
   return (
     <section
       className="
-        w-full bg-[#F7F9FC]
+        w-full
         xl:h-[345px]
       "
     >

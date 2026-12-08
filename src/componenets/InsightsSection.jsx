@@ -148,7 +148,7 @@ function InsightCard({ insight, featured = false }) {
 
 export default function InsightsSection() {
   return (
-    <section id="insights" className="w-full bg-[#F7FAFC]">
+    <section id="insights" className="w-full">
       <div
         className="
           mx-auto w-full max-w-[1440px] lg:min-w-[90%]

@@ -127,7 +127,7 @@ function PartnerCard({ partner }) {
 
 export default function BusinessPartners() {
   return (
-    <section id="business-partners" className="w-full bg-[#F7FAFC]">
+    <section id="business-partners" className="w-full">
       <div
         className="
           mx-auto w-full

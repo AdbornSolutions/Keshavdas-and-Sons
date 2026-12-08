@@ -39,7 +39,6 @@ export default function ExportSupport() {
       aria-labelledby="export-support-title"
       className="
         w-full overflow-hidden
-        bg-[#F8FBFE]
         text-[#091C43]
       "
     >

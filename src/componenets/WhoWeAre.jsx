@@ -155,7 +155,7 @@ function DiagonalImages() {
 
 export default function WhoWeAre() {
   return (
-    <section id="who-we-are" className="w-full overflow-hidden bg-[#F7FAFC]">
+    <section id="who-we-are" className="w-full overflow-hidden">
       <div
         className="
           relative mx-auto w-full

@@ -204,7 +204,6 @@ export default function ResourcesKnowledgeHub() {
       className="
         relative isolate
         w-full overflow-hidden
-        bg-[#F2FAFF]
       "
     >
       {/* SOFT BACKGROUND GRADIENT */}
@@ -213,7 +212,6 @@ export default function ResourcesKnowledgeHub() {
         className="
           pointer-events-none
           absolute inset-0
-          bg-[linear-gradient(115deg,#EAF6FF_0%,#FFFFFF_50%,#EAF6FF_100%)]
         "
       />
 
