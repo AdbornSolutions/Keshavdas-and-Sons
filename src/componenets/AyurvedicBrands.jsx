@@ -65,23 +65,25 @@ export default function AyurvedicBrands() {
       <div
         className="
           relative mx-auto flex h-full w-full
-          max-w-[1440px] lg:min-w-[90%] flex-col
-          px-4 py-7
-          sm:px-8
-          lg:px-[60px]
+          flex-col
+          py-7
           xl:h-[357px]
-          xl:px-[78px]
           xl:pt-[8px]
           xl:pb-0
-        "
+          "
       >
         {/* Heading and button */}
         <div
           className="
+            max-w-[1440px] lg:min-w-[90%] 
             flex flex-col
             items-start justify-between
             gap-5
+            px-4 
             sm:flex-row sm:items-end
+            sm:px-8
+            lg:px-[60px]
+            xl:px-[78px]
             xl:items-start
           "
         >

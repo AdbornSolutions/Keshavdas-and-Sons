@@ -161,7 +161,6 @@ function ProductGallery({ product, selectedImage, setSelectedImage }) {
           items-center justify-center
           overflow-hidden
           rounded-[17px]
-          bg-[#EDF3FA]
           aspect-[1.38/1]
           sm:aspect-[1.45/1]
           lg:aspect-[1.2/1]
