@@ -58,10 +58,6 @@ export default function RegulatoryComplianceProcess() {
       aria-labelledby="compliance-process-heading"
       className="
         relative isolate w-full overflow-hidden
-        bg-gradient-to-b
-        from-[#F7FBFF]
-        via-[#EFF7FE]
-        to-[#E1F2FD]
         text-[#081A40]
       "
     >

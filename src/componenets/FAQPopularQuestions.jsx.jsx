@@ -56,7 +56,7 @@ export default function FAQPopularQuestions() {
     <section
       id="popular-questions"
       aria-labelledby="popular-questions-title"
-      className="w-full overflow-hidden bg-[linear-gradient(115deg,#F9FCFF_0%,#F5FAFE_60%,#EAF5FD_100%)] text-[#091D41]"
+      className="w-full overflow-hidden text-[#091D41]"
     >
       <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 items-center gap-8 px-5 py-12 sm:px-10 sm:py-14 lg:min-h-[570px] lg:min-w-[90%] lg:grid-cols-[55%_45%] lg:gap-0 lg:px-[72px] lg:py-[54px] xl:min-h-[600px] xl:px-[86px]">
         {/* LEFT: FAQ ACCORDION */}

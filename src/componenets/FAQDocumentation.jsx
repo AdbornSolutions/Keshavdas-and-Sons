@@ -63,9 +63,10 @@ export default function FAQDocumentation() {
         className="
           relative mx-auto grid w-full
           grid-cols-1 items-center
+          gap-12
 
           lg:min-h-[550px]
-          lg:grid-cols-[69%_31%]
+          lg:grid-cols-[60%_40%]
 
           xl:min-h-[580px]
         "

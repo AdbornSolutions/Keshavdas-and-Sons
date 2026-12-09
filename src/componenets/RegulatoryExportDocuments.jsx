@@ -46,7 +46,7 @@ export default function RegulatoryExportDocuments() {
     <section
       id="regulatory-export-documents"
       aria-labelledby="regulatory-export-documents-title"
-      className="relative isolate w-full overflow-hidden bg-[linear-gradient(110deg,#F8FBFE_0%,#F2F8FD_55%,#EAF5FD_100%)] text-[#091C42]"
+      className="relative isolate w-full overflow-hidden #EAF5FD_100%)] text-[#091C42]"
     >
       <div className="mx-auto grid w-full max-w-[1440px] lg:min-w-[90%] grid-cols-1 items-center gap-8 px-5 py-12 sm:px-10 sm:py-14 md:px-12 lg:min-h-[550px] lg:grid-cols-[61%_39%] lg:gap-0 lg:py-9 xl:min-h-[580px] xl:grid-cols-[62%_38%]">
         {/* LEFT: heading and document grid */}

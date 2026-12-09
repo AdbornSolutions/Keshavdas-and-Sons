@@ -34,7 +34,6 @@ export default function RegulatoryFramework() {
       className="
         relative isolate
         w-full overflow-hidden
-        bg-[linear-gradient(110deg,#F4FAFF_0%,#E9F5FD_70%,#E3F1FB_100%)]
         text-[#0A1C43]
       "
     >

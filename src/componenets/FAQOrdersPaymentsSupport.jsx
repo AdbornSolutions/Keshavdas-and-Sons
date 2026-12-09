@@ -50,7 +50,6 @@ export default function FAQOrdersPaymentsSupport() {
       aria-labelledby="orders-payments-support-heading"
       className="
         w-full overflow-hidden
-        bg-[#F9FCFE]
         text-[#0B1E42]
       "
     >
@@ -67,11 +66,11 @@ export default function FAQOrdersPaymentsSupport() {
 
           lg:min-w-[90%]
           lg:min-h-[530px]
-          lg:px-[72px]
+          lg:px-[64px]
           lg:py-[60px]
 
           xl:min-h-[560px]
-          xl:px-[86px]
+          xl:px-[74px]
         "
       >
         {/* SECTION HEADING */}

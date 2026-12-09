@@ -66,7 +66,6 @@ export default function FAQExportProcess() {
       aria-labelledby="export-process-faq-heading"
       className="
         w-full overflow-hidden
-        bg-[#F8FBFE]
         text-[#0A1B40]
       "
     >
