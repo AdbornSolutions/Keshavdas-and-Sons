@@ -1,8 +1,8 @@
-body{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    background-color: #F7FAFC;
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f7fafc;
 }
 /* Hero slider */
 .hero-banner-swiper {
@@ -53,8 +53,6 @@ body{
     height: 6px;
   }
 }
-
-
 
 /* ========================================
    INTERNATIONAL PHONE INPUT
@@ -123,5 +121,47 @@ body{
 
   .international-phone-input .PhoneInputInput {
     font-size: 12px;
+  }
+}
+/* Floating WhatsApp contact button */
+.whatsapp-float {
+  position: fixed;
+  right: 14px;
+  bottom: 78px;
+  z-index: 1000;
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border-radius: 50%;
+  background: #25d366;
+  box-shadow: 0 5px 18px rgb(0 0 0 / 24%);
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgb(0 0 0 / 28%);
+}
+
+.whatsapp-float:focus-visible {
+  outline: 3px solid #17365a;
+  outline-offset: 3px;
+}
+
+.whatsapp-float svg {
+  width: 34px;
+  height: 34px;
+  fill: #fff;
+}
+
+@media (max-width: 640px) {
+  .whatsapp-float {
+    right: 16px;
+    bottom: 16px;
+    width: 54px;
+    height: 54px;
   }
 }

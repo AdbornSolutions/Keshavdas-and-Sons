@@ -20,7 +20,7 @@ import SeptilinSyrup from "../assets/septilin-syrup.webp";
 import Tapaday100 from "../assets/tapaday-100.webp";
 import Tapaday200 from "../assets/tapaday-200.webp";
 import TriphalaChurna from "../assets/triphala-churna.webp";
-import Typenta100 from "../assets/typenta-100.webp";
+import Typenta100 from "../assets/typenta-100-mg.webp";
 
 const productCatalog = [
   painKiller,

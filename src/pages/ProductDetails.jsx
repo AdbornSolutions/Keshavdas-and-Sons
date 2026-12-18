@@ -12,6 +12,8 @@ import {
   Globe2,
   Home,
   Layers3,
+  Mail,
+  MessageCircle,
   Package,
   PackageCheck,
   Pill,
@@ -19,8 +21,10 @@ import {
   Send,
   ShieldCheck,
   Target,
+  X,
 } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 
 import { Link, Navigate, useParams } from "react-router-dom";
 
@@ -56,6 +60,154 @@ const enquiryLink = (product, category) => {
 
   return `/contact?${params.toString()}`;
 };
+
+const ORDER_CONTACT = {
+  email: import.meta.env.VITE_ORDER_EMAIL?.trim() || "",
+  whatsapp: import.meta.env.VITE_ORDER_WHATSAPP?.trim() || "",
+  telegram: import.meta.env.VITE_ORDER_TELEGRAM?.trim() || "",
+};
+
+function getProductEnquiryOptions(product, category) {
+  const message = `Hello, I would like to enquire about ${product.name} in ${category.title}. Please share availability, pricing, and ordering details.`;
+  const email = ORDER_CONTACT.email;
+  const whatsappNumber = ORDER_CONTACT.whatsapp.replace(/\D/g, "");
+  const telegramUsername = ORDER_CONTACT.telegram
+    .replace(/^https?:\/\/(?:www\.)?t\.me\//i, "")
+    .replace(/^@/, "")
+    .replace(/\/.*$/, "")
+    .trim();
+
+  return [
+    {
+      id: "email",
+      title: "Enquire via Email",
+      description: "Opens your email app with a ready-to-send product enquiry.",
+      Icon: Mail,
+      bg: "bg-[#FFF3E8]",
+      iconColor: "text-[#F58220]",
+      href: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
+        ? `mailto:${email}?subject=${encodeURIComponent(`Product Enquiry: ${product.name}`)}&body=${encodeURIComponent(message)}`
+        : "",
+    },
+    {
+      id: "whatsapp",
+      title: "Enquire via WhatsApp",
+      description: "Opens a chat with a prefilled product enquiry.",
+      Icon: MessageCircle,
+      bg: "bg-[#E8F9EF]",
+      iconColor: "text-[#22C55E]",
+      href: /^\d{8,15}$/.test(whatsappNumber)
+        ? `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`
+        : "",
+    },
+    {
+      id: "telegram",
+      title: "Enquire via Telegram",
+      description: "Opens our Telegram chat to send your enquiry.",
+      Icon: Send,
+      bg: "bg-[#EAF6FF]",
+      iconColor: "text-[#229ED9]",
+      href: /^[a-zA-Z0-9_]{5,32}$/.test(telegramUsername)
+        ? `https://t.me/${telegramUsername}`
+        : "",
+    },
+  ];
+}
+
+function ProductEnquiryPopup({ product, category, onClose }) {
+  useEffect(() => {
+    const handleEscape = (event) => {
+      if (event.key === "Escape") onClose();
+    };
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", handleEscape);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", handleEscape);
+    };
+  }, [onClose]);
+
+  const options = getProductEnquiryOptions(product, category);
+  return createPortal(
+    <div
+      className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/60 px-4 py-6 backdrop-blur-[5px]"
+      onMouseDown={(event) => {
+        if (event.target === event.currentTarget) onClose();
+      }}
+    >
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="product-enquiry-title"
+        className="relative max-h-[90vh] w-full max-w-[470px] overflow-y-auto rounded-[22px] bg-white p-5 shadow-2xl sm:p-8"
+      >
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close enquiry options"
+          className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full bg-[#F1F5F9] text-[#334155] transition-colors hover:bg-[#E2E8F0] cursor-pointer"
+        >
+          <X size={19} />
+        </button>
+        <div className="mb-5 flex h-[58px] w-[58px] items-center justify-center rounded-[16px] bg-[#FFF0E3]">
+          <Send size={27} className="text-[#F58220]" />
+        </div>
+        <h2
+          id="product-enquiry-title"
+          className="pr-8 text-[26px] font-bold leading-tight text-[#0C2D56] sm:text-[30px]"
+        >
+          Send an Enquiry
+        </h2>
+        <p className="mt-2 text-[14px] leading-[1.6] text-[#64748B]">
+          Choose how you would like to enquire about {product.name}.
+        </p>
+        <div className="mt-7 flex flex-col gap-3">
+          {options.map((option) => {
+            const Icon = option.Icon;
+            const available = Boolean(option.href);
+            return (
+              <a
+                key={option.id}
+                href={available ? option.href : undefined}
+                target={option.id === "email" ? undefined : "_blank"}
+                rel={option.id === "email" ? undefined : "noopener noreferrer"}
+                aria-disabled={!available}
+                onClick={(event) => {
+                  if (!available) event.preventDefault();
+                  else onClose();
+                }}
+                className={`group flex w-full items-center gap-4 rounded-[14px] border border-[#E2E8F0] bg-white p-4 transition-all duration-200 ${
+                  available
+                    ? "cursor-pointer hover:-translate-y-[2px] hover:border-[#F58220] hover:shadow-md"
+                    : "cursor-not-allowed opacity-60"
+                }`}
+              >
+                <span
+                  className={`flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-[12px] ${option.bg}`}
+                >
+                  <Icon size={24} className={option.iconColor} />
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-[15px] font-bold text-[#0C2D56]">
+                    {option.title}
+                  </span>
+                  <span className="mt-1 block text-[12px] leading-[1.5] text-[#64748B]">
+                    {available
+                      ? option.description
+                      : "Contact details not configured yet."}
+                  </span>
+                </span>
+                <ArrowRight size={19} className="shrink-0 text-[#94A3B8]" />
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    </div>,
+    document.body,
+  );
+}
 
 const getImages = (product) => {
   if (product.images?.length) {
@@ -238,7 +390,7 @@ function ProductGallery({ product, selectedImage, setSelectedImage }) {
    PRODUCT INFORMATION
 ===================================== */
 
-function ProductInformation({ product, category }) {
+function ProductInformation({ product, category, onSendEnquiry }) {
   const specifications = getSpecifications(product, category);
 
   const badges = [
@@ -405,8 +557,9 @@ function ProductInformation({ product, category }) {
 
       {/* CTA buttons */}
       <div className="mt-[23px] grid grid-cols-1 gap-[10px] sm:grid-cols-2">
-        <Link
-          to={enquiryLink(product, category)}
+        <button
+          type="button"
+          onClick={onSendEnquiry}
           className="
             inline-flex min-h-[48px]
             items-center justify-center
@@ -418,11 +571,12 @@ function ProductInformation({ product, category }) {
             text-white
             transition-colors
             hover:bg-[#ff5f61]
+            cursor-pointer
           "
         >
           <Send size={18} />
           Send Enquiry
-        </Link>
+        </button>
 
         {product.pdfUrl && (
           <a
@@ -796,6 +950,7 @@ function ComplementaryProducts({
   product,
   slideIndex,
   setSlideIndex,
+  onSendEnquiry,
 }) {
   const related = category.products.filter(
     (item) => item.slug !== product.slug,
@@ -997,8 +1152,9 @@ function ComplementaryProducts({
                 <ArrowRight size={12} />
               </Link>
 
-              <Link
-                to={enquiryLink(item, category)}
+              <button
+                type="button"
+                onClick={() => onSendEnquiry(item)}
                 className="
                   inline-flex min-h-[34px]
                   items-center justify-center
@@ -1008,10 +1164,11 @@ function ComplementaryProducts({
                   text-[10px] font-semibold
                   text-[#FF781F]
                   hover:bg-[#FFF3EB]
+                  cursor-pointer
                 "
               >
                 Send Enquiry
-              </Link>
+              </button>
             </div>
           </article>
         ))}
@@ -1136,6 +1293,8 @@ function ProductDetailsContent({ category, product }) {
   const [selectedImage, setSelectedImage] = useState(0);
   const [activeTab, setActiveTab] = useState("description");
   const [slideIndex, setSlideIndex] = useState(0);
+  const [enquiryProduct, setEnquiryProduct] = useState(null);
+  const closeEnquiry = useCallback(() => setEnquiryProduct(null), []);
 
   useEffect(() => {
     window.scrollTo({
@@ -1221,7 +1380,11 @@ function ProductDetailsContent({ category, product }) {
             setSelectedImage={setSelectedImage}
           />
 
-          <ProductInformation product={product} category={category} />
+          <ProductInformation
+            product={product}
+            category={category}
+            onSendEnquiry={() => setEnquiryProduct(product)}
+          />
         </motion.section>
 
         {/* DYNAMIC TABS — SCROLL ANIMATION */}
@@ -1261,6 +1424,7 @@ function ProductDetailsContent({ category, product }) {
             product={product}
             slideIndex={slideIndex}
             setSlideIndex={setSlideIndex}
+            onSendEnquiry={setEnquiryProduct}
           />
         </motion.div>
 
@@ -1274,6 +1438,13 @@ function ProductDetailsContent({ category, product }) {
           <ExportEnquiryBanner product={product} category={category} />
         </motion.div>
       </div>
+      {enquiryProduct && (
+        <ProductEnquiryPopup
+          product={enquiryProduct}
+          category={category}
+          onClose={closeEnquiry}
+        />
+      )}
     </main>
   );
 }

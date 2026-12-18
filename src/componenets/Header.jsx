@@ -1,4 +1,4 @@
-import { ChevronDown, Menu, Search, X } from "lucide-react";
+import { Menu, Search, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import KNSLogo from "../assets/kns-logo.webp";
@@ -9,14 +9,6 @@ const navigation = [
   { label: "About us", href: "/about" },
   { label: "Ayurveda", href: "/ayurveda" },
   { label: "Partnership", href: "/partnership" },
-];
-
-// Category selector is visual only for now. It does not filter suggestions.
-const categories = [
-  { label: "All Categories", value: "all" },
-  { label: "Ayurveda", value: "ayurveda" },
-  { label: "Medicines", value: "medicines" },
-  { label: "Wellness", value: "wellness" },
 ];
 
 const normalize = (value = "") =>
@@ -74,7 +66,6 @@ export default function Header() {
 
   const [menuOpen, setMenuOpen] = useState(false);
   const [query, setQuery] = useState("");
-  const [category, setCategory] = useState("all");
   const [focusedSearch, setFocusedSearch] = useState(null);
   const [activeIndex, setActiveIndex] = useState(-1);
   const [error, setError] = useState("");
@@ -229,7 +220,7 @@ export default function Header() {
         {/* Desktop search + suggestions. Keep the dropdown OUTSIDE the overflow-hidden form. */}
         <div
           ref={desktopRef}
-          className="relative ml-auto hidden w-[382px] shrink-0 lg:block"
+          className="relative ml-auto hidden w-[352px] shrink-0 lg:block"
         >
           <form
             onSubmit={handleSubmit}
@@ -263,28 +254,6 @@ export default function Header() {
               }
               className="min-w-0 flex-1 bg-transparent px-[13px] text-[12px] text-[#24313e] outline-none placeholder:text-[#aeb4bb]"
             />
-            <span className="h-[23px] w-px bg-[#cdd2d8]" aria-hidden="true" />
-            <label htmlFor="desktop-category" className="sr-only">
-              Category
-            </label>
-            <div className="relative flex h-full w-[146px] shrink-0 items-center">
-              <select
-                id="desktop-category"
-                value={category}
-                onChange={(event) => setCategory(event.target.value)}
-                className="h-full w-full cursor-pointer appearance-none bg-transparent pl-[17px] pr-7 text-[12px] text-[#233243] outline-none"
-              >
-                {categories.map((item) => (
-                  <option key={item.value} value={item.value}>
-                    {item.label}
-                  </option>
-                ))}
-              </select>
-              <ChevronDown
-                size={12}
-                className="pointer-events-none absolute right-[15px] text-[#34536c]"
-              />
-            </div>
             <button
               type="submit"
               aria-label="Search product"
@@ -360,27 +329,6 @@ export default function Header() {
             }
             className="min-w-0 flex-1 bg-transparent px-3 text-xs outline-none placeholder:text-[#aeb4bb]"
           />
-          <label htmlFor="mobile-category" className="sr-only">
-            Category
-          </label>
-          <div className="relative flex w-[118px] shrink-0 items-center border-l border-[#cdd2d8] sm:w-[146px]">
-            <select
-              id="mobile-category"
-              value={category}
-              onChange={(event) => setCategory(event.target.value)}
-              className="h-full w-full appearance-none bg-transparent pl-2 pr-5 text-[10px] text-[#233243] outline-none sm:text-xs"
-            >
-              {categories.map((item) => (
-                <option key={item.value} value={item.value}>
-                  {item.label}
-                </option>
-              ))}
-            </select>
-            <ChevronDown
-              size={11}
-              className="pointer-events-none absolute right-2"
-            />
-          </div>
           <button
             type="submit"
             aria-label="Search product"

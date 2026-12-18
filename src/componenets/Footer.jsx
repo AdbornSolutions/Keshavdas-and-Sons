@@ -57,12 +57,12 @@ const footerLinks = [
 
 const contactDetails = [
   {
-    label: "+91 80427 55758",
-    href: "tel:+918042755758",
+    label: "+91 88060 01214",
+    href: "tel:+918806001214",
   },
   {
-    label: "onlinenglobalpharmacy.com",
-    href: "https://onlinenglobalpharmacy.com",
+    label: "importexjunction@gmail.com",
+    href: "https://importexjunction@gmail.com",
   },
   {
     label: "India",

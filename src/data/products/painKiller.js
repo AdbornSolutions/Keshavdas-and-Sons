@@ -7,22 +7,22 @@ import Lingesic300 from "../../assets/lingesic-300.webp";
 import Lingesic450 from "../../assets/lingesic-450.webp";
 import Nerviash300 from "../../assets/nerviash-300.webp";
 import Nerviash450 from "../../assets/nerviash-450.webp";
-import Nervigesic75 from "../../assets/nervigesic-75.webp";
 import Nervigesic150 from "../../assets/nervigesic-150.webp";
 import Nervigesic300 from "../../assets/nervigesic-300.webp";
 import Nervigesic450 from "../../assets/nervigesic-450.webp";
+import Nervigesic75 from "../../assets/nervigesic-75.webp";
 import Nerviguard150 from "../../assets/nerviguard-150.webp";
 import Nerviguard300 from "../../assets/nerviguard-300.webp";
 import Nerviguard450 from "../../assets/nerviguard-450.webp";
 import Nervisign300 from "../../assets/nervisign-300.webp";
 import Nervismart300 from "../../assets/nervismart-300.webp";
 import Nervismart450 from "../../assets/nervismart-450.webp";
-import Prebasun75 from "../../assets/prebasun-75.webp";
 import Prebasun300 from "../../assets/prebasun-300.webp";
 import Prebasun450 from "../../assets/prebasun-450.webp";
+import Prebasun75 from "../../assets/prebasun-75.webp";
 import Tapaday100 from "../../assets/tapaday-100.webp";
 import Tapaday200 from "../../assets/tapaday-200.webp";
-import Typenta100 from "../../assets/typenta-100.webp";
+import Typenta100 from "../../assets/typenta-100-mg.webp";
 import TypentaER200 from "../../assets/typenta-er-200.webp";
 
 const painKiller = {

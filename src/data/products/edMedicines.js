@@ -1,3 +1,38 @@
+import Blueforce1100Mg from "../../assets/blueforce-1-100-mg.webp";
+import Blueforce1200Mg from "../../assets/blueforce-1-200-mg.webp";
+import Blueforce1250Mg from "../../assets/blueforce-1-250-mg.webp";
+import Blueforce125Mg from "../../assets/blueforce-1-25-mg.webp";
+import Blueforce150Mg from "../../assets/blueforce-1-50-mg.webp";
+import Cenforce100mg from "../../assets/cenforce-100mg.webp";
+import Cenforce120Mg from "../../assets/cenforce-120-mg.webp";
+import Cenforce130Mg from "../../assets/cenforce-130-mg.webp";
+import Cenforce150mg from "../../assets/cenforce-150mg.webp";
+import Cenforce200mg from "../../assets/cenforce-200mg.webp";
+import Cenforce20Mg from "../../assets/cenforce-20-mg.webp";
+import Cenforce25mg from "../../assets/cenforce-25mg.webp";
+import Cenforce50mg from "../../assets/cenforce-50mg.webp";
+import CenforceD from "../../assets/cenforce-d.webp";
+import CenforceDExtraPowerTab from "../../assets/cenforce-d-extra-power-tab.webp";
+import CenforceFm from "../../assets/cenforce-fm.webp";
+import CenforceGold100Mg from "../../assets/cenforce-gold-100-mg.webp";
+import CenforceLd from "../../assets/cenforce-ld.webp";
+import CenforceNaturalGoldCaps1x6 from "../../assets/cenforce-natural-gold-caps-1x6.webp";
+import CenforcePro100Mg from "../../assets/cenforce-pro-100-mg.webp";
+import CenforceSoft100Mg from "../../assets/cenforce-soft-100-mg.webp";
+import ExtraSuperVidalista from "../../assets/extra-super-vidalista.webp";
+import SuperVidalista from "../../assets/super-vidalista.webp";
+import Tadarise5Mg from "../../assets/tadarise-5-mg.webp";
+import Vidalista10mg from "../../assets/vidalista-10mg.webp";
+import Vidalista20mg from "../../assets/vidalista-20mg.webp";
+import Vidalista25Mg from "../../assets/vidalista-2-5-mg.webp";
+import Vidalista40mg from "../../assets/vidalista-40mg.webp";
+import Vidalista5Mg from "../../assets/vidalista-5-mg.webp";
+import Vidalista60mg from "../../assets/vidalista-60mg.webp";
+import Vidalista80mg from "../../assets/vidalista-80mg.webp";
+import VidalistaBlack80Mg from "../../assets/vidalista-black-80-mg.webp";
+import VidalistaCt from "../../assets/vidalista-ct.webp";
+import VidalistaPro20Mg from "../../assets/vidalista-pro-20-mg.webp";
+
 const edMedicines = {
   slug: "ed-medicines",
   title: "Erectile Dysfunction Medicines",
@@ -16,8 +51,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "11 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Cenforce120Mg,
+      images: [Cenforce120Mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -33,8 +68,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "10 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CenforceGold100Mg,
+      images: [CenforceGold100Mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -50,8 +85,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "11 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Cenforce130Mg,
+      images: [Cenforce130Mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -67,8 +102,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "10 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CenforceLd,
+      images: [CenforceLd],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -84,8 +119,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "10 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Cenforce100mg,
+      images: [Cenforce100mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -101,8 +136,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "12 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Cenforce150mg,
+      images: [Cenforce150mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -118,8 +153,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "15 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Cenforce200mg,
+      images: [Cenforce200mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -135,8 +170,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "7 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Cenforce25mg,
+      images: [Cenforce25mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -152,8 +187,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "19 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Cenforce50mg,
+      images: [Cenforce50mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -169,8 +204,8 @@ const edMedicines = {
       manufacturer: "",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CenforceNaturalGoldCaps1x6,
+      images: [CenforceNaturalGoldCaps1x6],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -186,8 +221,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CenforceDExtraPowerTab,
+      images: [CenforceDExtraPowerTab],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -203,8 +238,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Cenforce20Mg,
+      images: [Cenforce20Mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -220,8 +255,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CenforceD,
+      images: [CenforceD],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -237,8 +272,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CenforcePro100Mg,
+      images: [CenforcePro100Mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -254,8 +289,8 @@ const edMedicines = {
       manufacturer: "",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CenforceFm,
+      images: [CenforceFm],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -271,8 +306,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CenforceSoft100Mg,
+      images: [CenforceSoft100Mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -288,8 +323,8 @@ const edMedicines = {
       manufacturer: "JEERIMA",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Blueforce150Mg,
+      images: [Blueforce150Mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -305,8 +340,8 @@ const edMedicines = {
       manufacturer: "JEERIMA",
       priceNote: "15 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Blueforce1200Mg,
+      images: [Blueforce1200Mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -322,8 +357,8 @@ const edMedicines = {
       manufacturer: "JEERIMA",
       priceNote: "10 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Blueforce1100Mg,
+      images: [Blueforce1100Mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -339,8 +374,8 @@ const edMedicines = {
       manufacturer: "JEERIMA",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Blueforce1250Mg,
+      images: [Blueforce1250Mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -356,8 +391,8 @@ const edMedicines = {
       manufacturer: "JEERIMA",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Blueforce125Mg,
+      images: [Blueforce125Mg],
       shortDescription:
         "Sildenafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Sildenafil is widely recognized in men's healthcare and is available in various strengths and tablet formulations. It is an established pharmaceutical product used under appropriate medical guidance.",
     },
@@ -373,8 +408,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "6 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Vidalista5Mg,
+      images: [Vidalista5Mg],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },
@@ -390,8 +425,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "6 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Vidalista25Mg,
+      images: [Vidalista25Mg],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },
@@ -407,8 +442,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: VidalistaCt,
+      images: [VidalistaCt],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },
@@ -424,8 +459,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "7 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: VidalistaPro20Mg,
+      images: [VidalistaPro20Mg],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },
@@ -441,8 +476,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "15 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: VidalistaBlack80Mg,
+      images: [VidalistaBlack80Mg],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },
@@ -458,8 +493,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "28 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: ExtraSuperVidalista,
+      images: [ExtraSuperVidalista],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },
@@ -475,8 +510,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "7 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Vidalista10mg,
+      images: [Vidalista10mg],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },
@@ -492,8 +527,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "7 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Vidalista20mg,
+      images: [Vidalista20mg],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },
@@ -509,8 +544,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "11 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Vidalista40mg,
+      images: [Vidalista40mg],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },
@@ -526,8 +561,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "13 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Vidalista60mg,
+      images: [Vidalista60mg],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },
@@ -543,8 +578,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "15 USDEach box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Vidalista80mg,
+      images: [Vidalista80mg],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },
@@ -560,8 +595,8 @@ const edMedicines = {
       manufacturer: "Centurion Laboratories*",
       priceNote: "28 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: SuperVidalista,
+      images: [SuperVidalista],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },
@@ -577,8 +612,8 @@ const edMedicines = {
       manufacturer: "Sunrise Remedies*",
       priceNote: "7 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Tadarise5Mg,
+      images: [Tadarise5Mg],
       shortDescription:
         "Tadalafil is a medication commonly used for the treatment of erectile dysfunction (ED) in adult men. It belongs to the PDE5 inhibitor class and works by improving blood flow to the penile region. Tadalafil is known for its longer duration of action compared to several other ED medications. It is available in different strengths and formulations, subject to market availability. Suitable for pharmaceutical product catalogues and authorized healthcare distribution.",
     },

@@ -1,4 +1,4 @@
-import { CheckCircle2, LoaderCircle, PhoneCall, X } from "lucide-react";
+import { CheckCircle2, PhoneCall, X } from "lucide-react";
 
 import { useState } from "react";
 
@@ -9,10 +9,10 @@ import PhoneInput, {
 
 import "react-phone-number-input/style.css";
 
-const SUPPORT_NUMBER = "18002122323";
-const SUPPORT_DISPLAY = "1800-212-2323";
+const SUPPORT_NUMBER = "+918806001214";
+const SUPPORT_DISPLAY = "+91 88060 01214";
 
-const CALLBACK_API_URL = import.meta.env.VITE_CALLBACK_API_URL;
+const WHATSAPP_NUMBER = "918042755758";
 
 export default function BottomCallBar() {
   const [open, setOpen] = useState(true);
@@ -33,45 +33,13 @@ export default function BottomCallBar() {
       return;
     }
 
-    if (!CALLBACK_API_URL) {
-      setStatus("error");
-      setMessage(
-        "Callback service is not configured yet. Please contact our support team.",
-      );
-      return;
-    }
+    const parsedPhone = parsePhoneNumber(phone);
+    const message = `Hello Keshavdas & Sons, please call me back to discuss ordering medicines. My phone number is ${parsedPhone?.number || phone}.`;
+    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
-    setStatus("loading");
-    setMessage("");
-
-    try {
-      const parsedPhone = parsePhoneNumber(phone);
-
-      const response = await fetch(CALLBACK_API_URL, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-
-        body: JSON.stringify({
-          phone: phone,
-          country: parsedPhone?.country || null,
-          countryCallingCode: parsedPhone?.countryCallingCode || null,
-          source: "bottom-call-bar",
-        }),
-      });
-
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status}`);
-      }
-
-      setStatus("success");
-      setMessage("Callback request received.");
-      setPhone("");
-    } catch {
-      setStatus("error");
-      setMessage("We couldn't submit your request. Please try again.");
-    }
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    setStatus("success");
+    setMessage("WhatsApp opened with your callback request. Send the message to complete your request.");
   }
 
   if (!open) return null;
@@ -201,13 +169,10 @@ export default function BottomCallBar() {
               onChange={(value) => {
                 setPhone(value || "");
 
-                if (status !== "loading") {
-                  setStatus("idle");
-                  setMessage("");
-                }
+                setStatus("idle");
+                setMessage("");
               }}
               placeholder="Enter Phone Number"
-              disabled={status === "loading"}
               aria-label="International phone number"
               aria-invalid={status === "error"}
               aria-describedby={message ? "bottom-call-feedback" : undefined}
@@ -218,7 +183,6 @@ export default function BottomCallBar() {
           {/* SUBMIT BUTTON */}
           <button
             type="submit"
-            disabled={status === "loading"}
             className="
               inline-flex h-[41px]
               w-full shrink-0
@@ -235,25 +199,18 @@ export default function BottomCallBar() {
               transition-colors
               hover:bg-[#FF594E]
 
-              disabled:cursor-wait
-              disabled:opacity-70
-
               sm:w-[246px]
               cursor-pointer
             "
           >
-            {status === "loading" ? (
-              <LoaderCircle size={16} className="animate-spin" />
-            ) : status === "success" ? (
+            {status === "success" ? (
               <CheckCircle2 size={16} />
             ) : (
               <PhoneCall size={16} fill="currentColor" />
             )}
 
-            {status === "loading"
-              ? "Submitting..."
-              : status === "success"
-                ? "Request Sent"
+            {status === "success"
+                ? "Open WhatsApp Again"
                 : "Get a Call to Order Medicines"}
           </button>
         </form>

@@ -7,6 +7,7 @@ import "./App.css";
 import CategoryNavbar from "./componenets/CategoryNavbar";
 import Footer from "./componenets/Footer";
 import Header from "./componenets/Header";
+import WhatsAppButton from "./componenets/WhatsAppButton";
 
 import BottomCallBar from "./componenets/BottomCallBar";
 import About from "./pages/About";
@@ -120,6 +121,7 @@ function App() {
       {/* FOOTER */}
       <Footer />
       <BottomCallBar />
+      <WhatsAppButton />
     </>
   );
 }

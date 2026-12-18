@@ -34,28 +34,32 @@ const activeCategories = [
 // =====================================
 const otherCategories = [
   {
-    slug: "steroid-tablets-injectables",
-    title: "Steroid Tablets & Injectables",
+    slug: "antibiotics",
+    title: "Antibiotics",
   },
   {
-    slug: "eye-drops-ear-care",
-    title: "Eye Drops & Ear Care",
+    slug: "weight-loss",
+    title: "Weight Loss ",
   },
   {
-    slug: "skin-care-products",
-    title: "Skin Care Products",
+    slug: "anti-diabetics",
+    title: "Anti Diabetics",
   },
   {
-    slug: "weight-loss-medicines",
-    title: "Weight Loss Medicines",
+    slug: "anti-hypertensives",
+    title: "Anti Hypertensives",
   },
   {
-    slug: "other-pharmaceutical-products",
-    title: "Other Pharmaceutical Products",
+    slug: "skin-creams",
+    title: "Skin Creams",
   },
   {
-    slug: "anti-cancer-medicines",
-    title: "Anti-Cancer Medicines",
+    slug: "veterinary-products",
+    title: "Veterinary Products",
+  },
+  {
+    slug: "hcgs-and-hgh",
+    title: "HCGs And HGH",
   },
 ];
 
@@ -186,8 +190,8 @@ function OtherCategoriesMenu({ onSelect }) {
             gap-y-[4px]
             sm:grid-cols-3
             md:grid-cols-4
-            lg:grid-cols-5
-            xl:grid-cols-6
+            lg:grid-cols-7
+            xl:grid-cols-7
           "
         >
           {otherCategories.map((category) => (

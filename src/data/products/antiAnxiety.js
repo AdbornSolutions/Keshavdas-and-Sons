@@ -1,3 +1,35 @@
+import Eszopiash2Mg from "../../assets/eszopiash-2-mg.webp";
+import Eszopiash3Mg from "../../assets/eszopiash-3-mg.webp";
+import Toficalm100Mg from "../../assets/toficalm-100-mg.webp";
+import Toficalm50Mg from "../../assets/toficalm-50-mg.webp";
+import Tofidaxin100Mg from "../../assets/tofidaxin-100-mg.webp";
+import Tofidaxin50Mg from "../../assets/tofidaxin-50-mg.webp";
+import Tofisern100Mg from "../../assets/tofisern-100-mg.webp";
+import Tofisign100Mg from "../../assets/tofisign-100-mg.webp";
+import Tofiso100Mg from "../../assets/tofiso-100-mg.webp";
+import Tofiso50Mg from "../../assets/tofiso-50-mg.webp";
+import Zop75Mg from "../../assets/zop-7-5-mg.webp";
+import Zop75MgWhitePills from "../../assets/zop-7-5-mg-white-pills.webp";
+import Zopanda20Mg from "../../assets/zopanda-20-mg.webp";
+import ZopandaMax25Mg from "../../assets/zopanda-max-25-mg.webp";
+import Zopfresh10Mg from "../../assets/zopfresh-10-mg.webp";
+import Zopfresh20Mg from "../../assets/zopfresh-20-mg.webp";
+import Zopfresh75Mg from "../../assets/zopfresh-7-5-mg.webp";
+import ZopfreshE6Mg from "../../assets/zopfresh-e-6-mg.webp";
+import Zopiash20Mg from "../../assets/zopiash-20-mg.webp";
+import Zopiash25Mg from "../../assets/zopiash-25-mg.webp";
+import Zopicon75Mg from "../../assets/zopicon-7-5-mg.webp";
+import Zopidaily10Mg from "../../assets/zopidaily-10-mg.webp";
+import Zopidaily75Mg from "../../assets/zopidaily-7-5-mg.webp";
+import Zopimaxx20Mg from "../../assets/zopimaxx-20-mg.webp";
+import Zopimaxx25Mg from "../../assets/zopimaxx-25-mg.webp";
+import Zopinap10Mg from "../../assets/zopinap-10-mg.webp";
+import Zopinap10Mg2 from "../../assets/zopinap-10-mg-2.webp";
+import Zopinap20Mg from "../../assets/zopinap-20-mg.webp";
+import Zopinap75Mg from "../../assets/zopinap-7-5-mg.webp";
+import Zopisign10Mg from "../../assets/zopisign-10-mg.webp";
+import Zopisign75Mg from "../../assets/zopisign-7-5-mg.webp";
+
 const antiAnxiety = {
   slug: "anti-anxiety",
   title: "Anti-Anxiety Medicines",
@@ -15,8 +47,8 @@ const antiAnxiety = {
       manufacturer: "JEERIMA",
       priceNote: "12 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopinap10Mg,
+      images: [Zopinap10Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -32,8 +64,8 @@ const antiAnxiety = {
       manufacturer: "JEERIMA",
       priceNote: "12 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopinap10Mg2,
+      images: [Zopinap10Mg2],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -49,8 +81,8 @@ const antiAnxiety = {
       manufacturer: "JEERIMA",
       priceNote: "10 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopinap75Mg,
+      images: [Zopinap75Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -66,8 +98,8 @@ const antiAnxiety = {
       manufacturer: "JEERIMA",
       priceNote: "17 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopinap20Mg,
+      images: [Zopinap20Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -83,8 +115,8 @@ const antiAnxiety = {
       manufacturer: "HAB",
       priceNote: "10 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zop75Mg,
+      images: [Zop75Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -100,8 +132,8 @@ const antiAnxiety = {
       manufacturer: "HAB",
       priceNote: "10 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zop75MgWhitePills,
+      images: [Zop75MgWhitePills],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -117,8 +149,8 @@ const antiAnxiety = {
       manufacturer: "SIGNATURE",
       priceNote: "12 USD Each box 140 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopisign10Mg,
+      images: [Zopisign10Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -134,8 +166,8 @@ const antiAnxiety = {
       manufacturer: "SIGNATURE",
       priceNote: "10 USD Each box 140 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopisign75Mg,
+      images: [Zopisign75Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -151,8 +183,8 @@ const antiAnxiety = {
       manufacturer: "ABBOTT",
       priceNote: "12 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopfresh10Mg,
+      images: [Zopfresh10Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -168,8 +200,8 @@ const antiAnxiety = {
       manufacturer: "ABBOTT",
       priceNote: "17 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopfresh20Mg,
+      images: [Zopfresh20Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -185,8 +217,8 @@ const antiAnxiety = {
       manufacturer: "ABBOTT",
       priceNote: "10 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopfresh75Mg,
+      images: [Zopfresh75Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -202,8 +234,8 @@ const antiAnxiety = {
       manufacturer: "ABBOTT",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: ZopfreshE6Mg,
+      images: [ZopfreshE6Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -219,8 +251,8 @@ const antiAnxiety = {
       manufacturer: "WINLIFE",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopimaxx25Mg,
+      images: [Zopimaxx25Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -236,8 +268,8 @@ const antiAnxiety = {
       manufacturer: "WINLIFE",
       priceNote: "17 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopimaxx20Mg,
+      images: [Zopimaxx20Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -253,8 +285,8 @@ const antiAnxiety = {
       manufacturer: "WINLIFE",
       priceNote: "12 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopidaily10Mg,
+      images: [Zopidaily10Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -270,8 +302,8 @@ const antiAnxiety = {
       manufacturer: "WINLIFE",
       priceNote: "10 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopidaily75Mg,
+      images: [Zopidaily75Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -287,8 +319,8 @@ const antiAnxiety = {
       manufacturer: "",
       priceNote: "17 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopanda20Mg,
+      images: [Zopanda20Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -304,8 +336,8 @@ const antiAnxiety = {
       manufacturer: "",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: ZopandaMax25Mg,
+      images: [ZopandaMax25Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -321,8 +353,8 @@ const antiAnxiety = {
       manufacturer: "ASHER PHARMA",
       priceNote: "17 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopiash20Mg,
+      images: [Zopiash20Mg],
       shortDescription: "",
     },
     {
@@ -337,8 +369,8 @@ const antiAnxiety = {
       manufacturer: "ASHER PHARMA",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Eszopiash2Mg,
+      images: [Eszopiash2Mg],
       shortDescription: "",
     },
     {
@@ -353,8 +385,8 @@ const antiAnxiety = {
       manufacturer: "ASHER PHARMA",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Eszopiash3Mg,
+      images: [Eszopiash3Mg],
       shortDescription: "",
     },
     {
@@ -369,8 +401,8 @@ const antiAnxiety = {
       manufacturer: "ASHER PHARMA",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopiash25Mg,
+      images: [Zopiash25Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -386,8 +418,8 @@ const antiAnxiety = {
       manufacturer: "INTAS",
       priceNote: "10 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Zopicon75Mg,
+      images: [Zopicon75Mg],
       shortDescription:
         "Zopiclone is a prescription sleep medication belonging to the non-benzodiazepine hypnotic class. It is used for the short-term management of insomnia and helps support sleep initiation and sleep maintenance. It works by enhancing the activity of GABA, a neurotransmitter that promotes relaxation and sleep.",
     },
@@ -403,8 +435,8 @@ const antiAnxiety = {
       manufacturer: "Apollo",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Toficalm50Mg,
+      images: [Toficalm50Mg],
       shortDescription:
         "Tofisopam is a prescription medication belonging to the 2,3-benzodiazepine class. It is an anxiolytic medicine used in the management of anxiety-related symptoms. It has a distinct pharmacological profile compared with conventional benzodiazepines.",
     },
@@ -420,8 +452,8 @@ const antiAnxiety = {
       manufacturer: "Apollo",
       priceNote: "30 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Toficalm100Mg,
+      images: [Toficalm100Mg],
       shortDescription:
         "Tofisopam is a prescription medication belonging to the 2,3-benzodiazepine class. It is an anxiolytic medicine used in the management of anxiety-related symptoms. It has a distinct pharmacological profile compared with conventional benzodiazepines.",
     },
@@ -437,8 +469,8 @@ const antiAnxiety = {
       manufacturer: "",
       priceNote: "30 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Tofisern100Mg,
+      images: [Tofisern100Mg],
       shortDescription:
         "Tofisopam is a prescription medication belonging to the 2,3-benzodiazepine class. It is an anxiolytic medicine used in the management of anxiety-related symptoms. It has a distinct pharmacological profile compared with conventional benzodiazepines.",
     },
@@ -454,8 +486,8 @@ const antiAnxiety = {
       manufacturer: "NEURO",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Tofiso50Mg,
+      images: [Tofiso50Mg],
       shortDescription:
         "Tofisopam is a prescription medication belonging to the 2,3-benzodiazepine class. It is an anxiolytic medicine used in the management of anxiety-related symptoms. It has a distinct pharmacological profile compared with conventional benzodiazepines.",
     },
@@ -471,8 +503,8 @@ const antiAnxiety = {
       manufacturer: "NEURO",
       priceNote: "30 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Tofiso100Mg,
+      images: [Tofiso100Mg],
       shortDescription:
         "Tofisopam is a prescription medication belonging to the 2,3-benzodiazepine class. It is an anxiolytic medicine used in the management of anxiety-related symptoms. It has a distinct pharmacological profile compared with conventional benzodiazepines.",
     },
@@ -488,8 +520,8 @@ const antiAnxiety = {
       manufacturer: "SIGNATURE",
       priceNote: "30 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Tofisign100Mg,
+      images: [Tofisign100Mg],
       shortDescription:
         "Tofisopam is a prescription medication belonging to the 2,3-benzodiazepine class. It is an anxiolytic medicine used in the management of anxiety-related symptoms. It has a distinct pharmacological profile compared with conventional benzodiazepines.",
     },
@@ -505,8 +537,8 @@ const antiAnxiety = {
       manufacturer: "HEALING PHARMA",
       priceNote: "Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Tofidaxin50Mg,
+      images: [Tofidaxin50Mg],
       shortDescription:
         "Tofisopam is a prescription medication belonging to the 2,3-benzodiazepine class. It is an anxiolytic medicine used in the management of anxiety-related symptoms. It has a distinct pharmacological profile compared with conventional benzodiazepines.",
     },
@@ -522,8 +554,8 @@ const antiAnxiety = {
       manufacturer: "HEALING PHARMA",
       priceNote: "30 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Tofidaxin100Mg,
+      images: [Tofidaxin100Mg],
       shortDescription:
         "Tofisopam is a prescription medication belonging to the 2,3-benzodiazepine class. It is an anxiolytic medicine used in the management of anxiety-related symptoms. It has a distinct pharmacological profile compared with conventional benzodiazepines.",
     },

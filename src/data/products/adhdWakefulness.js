@@ -1,3 +1,19 @@
+import Modafeel200Mg from "../../assets/modafeel-200-mg.webp";
+import Modafeel400Mg from "../../assets/modafeel-400-mg.webp";
+import Modafresh200Mg from "../../assets/modafresh-200-mg.webp";
+import Modaheal100Mg from "../../assets/modaheal-100-mg.webp";
+import Modaheal200Mg from "../../assets/modaheal-200-mg.webp";
+import Modalert100Mg from "../../assets/modalert-100-mg.webp";
+import Modalert200Mg from "../../assets/modalert-200-mg.webp";
+import Modasafe200Mg from "../../assets/modasafe-200-mg.webp";
+import Modasafe300mg from "../../assets/modasafe-300mg.webp";
+import ModasafeA250Mg from "../../assets/modasafe-a-250-mg.webp";
+import Modasmart200Mg from "../../assets/modasmart-200-mg.webp";
+import Modasmart400Mg from "../../assets/modasmart-400-mg.webp";
+import Modawake100mg from "../../assets/modawake-100mg.webp";
+import Modawake200Mg from "../../assets/modawake-200-mg.webp";
+import Modvigil200Mg from "../../assets/modvigil-200-mg.webp";
+
 const adhdWakefulness = {
   slug: "adhd-wakefulness",
   title: "ADHD & Wakefulness Medicines",
@@ -16,8 +32,8 @@ const adhdWakefulness = {
       manufacturer: "HAB",
       priceNote: "12 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modawake100mg,
+      images: [Modawake100mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -36,8 +52,8 @@ const adhdWakefulness = {
       manufacturer: "HAB",
       priceNote: "20 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modawake200Mg,
+      images: [Modawake200Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -56,8 +72,8 @@ const adhdWakefulness = {
       manufacturer: "WINLIFE",
       priceNote: "20 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modasmart200Mg,
+      images: [Modasmart200Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -76,8 +92,8 @@ const adhdWakefulness = {
       manufacturer: "WINLIFE",
       priceNote: "12 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modasmart400Mg,
+      images: [Modasmart400Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -96,8 +112,8 @@ const adhdWakefulness = {
       manufacturer: "APOLLO",
       priceNote: "35 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modalert100Mg,
+      images: [Modalert100Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -116,8 +132,8 @@ const adhdWakefulness = {
       manufacturer: "APOLLO",
       priceNote: "48 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modalert200Mg,
+      images: [Modalert200Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -136,8 +152,8 @@ const adhdWakefulness = {
       manufacturer: "",
       priceNote: "22 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: ModasafeA250Mg,
+      images: [ModasafeA250Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -156,8 +172,8 @@ const adhdWakefulness = {
       manufacturer: "",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modasafe300mg,
+      images: [Modasafe300mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -176,8 +192,8 @@ const adhdWakefulness = {
       manufacturer: "",
       priceNote: "20 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modasafe200Mg,
+      images: [Modasafe200Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -196,8 +212,8 @@ const adhdWakefulness = {
       manufacturer: "SIGNATURE",
       priceNote: "20 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modvigil200Mg,
+      images: [Modvigil200Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -216,8 +232,8 @@ const adhdWakefulness = {
       manufacturer: "",
       priceNote: "20 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modafresh200Mg,
+      images: [Modafresh200Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -236,8 +252,8 @@ const adhdWakefulness = {
       manufacturer: "HEALING PHARMA",
       priceNote: "12 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modaheal100Mg,
+      images: [Modaheal100Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -256,8 +272,8 @@ const adhdWakefulness = {
       manufacturer: "HEALING PHARMA",
       priceNote: "20 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modaheal200Mg,
+      images: [Modaheal200Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -276,8 +292,8 @@ const adhdWakefulness = {
       manufacturer: "JEERIMA",
       priceNote: "20 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modafeel200Mg,
+      images: [Modafeel200Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +
@@ -296,8 +312,8 @@ const adhdWakefulness = {
       manufacturer: "JEERIMA",
       priceNote: "35 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Modafeel400Mg,
+      images: [Modafeel400Mg],
       shortDescription:
         "Modafinil is a wakefulness-promoting medication used to improve alertness and reduce excessive " +
         "daytime sleepiness associated with conditions such as narcolepsy, obstructive sleep apnea, and " +

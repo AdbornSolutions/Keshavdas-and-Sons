@@ -1,3 +1,66 @@
+import Covilife12Mg from "../../assets/covilife-12-mg.webp";
+import Covilife187OralPaste from "../../assets/covilife-1-87-oral-paste.webp";
+import Covilife20Mg from "../../assets/covilife-20-mg.webp";
+import Covilife24Mg from "../../assets/covilife-24-mg.webp";
+import Covilife40Mg from "../../assets/covilife-40-mg.webp";
+import Covilife80Mg from "../../assets/covilife-80-mg.webp";
+import CovilifeCream100gm from "../../assets/covilife-cream-100gm.webp";
+import CovilifeCream30gm from "../../assets/covilife-cream-30gm.webp";
+import CovilifeCream60gm from "../../assets/covilife-cream-60gm.webp";
+import CovilifeMbd275Mg from "../../assets/covilife-mbd-275-mg.webp";
+import CovilifeMbd525Mg1x10 from "../../assets/covilife-mbd-525-mg-1x10.webp";
+import CovilifeNac600Mg from "../../assets/covilife-nac-600-mg.webp";
+import CovilifeQtn250Mg1x10 from "../../assets/covilife-qtn-250-mg-1x10.webp";
+import Covimectin6Mg1x4 from "../../assets/covimectin-6-mg-1x4.webp";
+import Fabkure150Mg from "../../assets/fabkure-150-mg.webp";
+import Fenbenzil1000Mg from "../../assets/fenbenzil-1000-mg.webp";
+import Fenbenzil150Mg from "../../assets/fenbenzil-150-mg.webp";
+import Fenbenzil222Mg from "../../assets/fenbenzil-222-mg.webp";
+import Fenbenzil444Mg from "../../assets/fenbenzil-444-mg.webp";
+import Fenbenzil500Mg from "../../assets/fenbenzil-500-mg.webp";
+import Fensafe222Mg from "../../assets/fensafe-222-mg.webp";
+import Fensafe500Mg from "../../assets/fensafe-500-mg.webp";
+import Iverguard12mg from "../../assets/iverguard-12mg.webp";
+import Iverguard15mg from "../../assets/iverguard-15mg.webp";
+import Iverguard24mg from "../../assets/iverguard-24mg.webp";
+import Iverguard3Mg from "../../assets/iverguard-3-mg.webp";
+import Iverheal12Mg from "../../assets/iverheal-12-mg.webp";
+import Iverheal24Mg1x10 from "../../assets/iverheal-24-mg-1x10.webp";
+import Iverheal3Mg from "../../assets/iverheal-3-mg.webp";
+import Iverheal6Mg from "../../assets/iverheal-6-mg.webp";
+import Iverhuman12Mg from "../../assets/iverhuman-12-mg.webp";
+import Iverhuman3Mg from "../../assets/iverhuman-3-mg.webp";
+import Iverhuman6Mg from "../../assets/iverhuman-6-mg.webp";
+import Iverjohn12Mg from "../../assets/iverjohn-12-mg.webp";
+import Iverjohn3Mg from "../../assets/iverjohn-3-mg.webp";
+import Iverjohn6Mg from "../../assets/iverjohn-6-mg.webp";
+import Iversun12Mg from "../../assets/iversun-12-mg.webp";
+import Iversun6Mg from "../../assets/iversun-6-mg.webp";
+import Ivervid12Mg from "../../assets/ivervid-12-mg.webp";
+import Ivervid20Mg from "../../assets/ivervid-20-mg.webp";
+import Ivervid24Mg from "../../assets/ivervid-24-mg.webp";
+import Ivervid3Mg from "../../assets/ivervid-3-mg.webp";
+import Ivervid40Mg from "../../assets/ivervid-40-mg.webp";
+import Ivervid6Mg from "../../assets/ivervid-6-mg.webp";
+import Mebechrist100Mg from "../../assets/mebechrist-100-mg.webp";
+import Mebechrist500Mg from "../../assets/mebechrist-500-mg.webp";
+import Mebenstar100Mg from "../../assets/mebenstar-100-mg.webp";
+import Mebentel1000Mg from "../../assets/mebentel-1000-mg.webp";
+import Mebentel100Mg1x10 from "../../assets/mebentel-100-mg-1x10.webp";
+import Mebentel500Mg1x10 from "../../assets/mebentel-500-mg-1x10.webp";
+import Mebenza100Mg1x6 from "../../assets/mebenza-100-mg-1x6.webp";
+import Mebenza500Mg from "../../assets/mebenza-500-mg.webp";
+import Mebex100Mg1x6 from "../../assets/mebex-100-mg-1x6.webp";
+import Meblol100Mg from "../../assets/meblol-100-mg.webp";
+import Meblol500Mg from "../../assets/meblol-500-mg.webp";
+import Wormchrist1000Mg from "../../assets/wormchrist-1000-mg.webp";
+import Wormchrist150Mg from "../../assets/wormchrist-150-mg.webp";
+import Wormchrist222Mg from "../../assets/wormchrist-222-mg.webp";
+import Wormchrist444Mg from "../../assets/wormchrist-444-mg.webp";
+import Wormchrist500Mg from "../../assets/wormchrist-500-mg.webp";
+import Wormentel10OralPaste25gm from "../../assets/wormentel-10-oral-paste-25gm.webp";
+import WormentelDuo156Mg from "../../assets/wormentel-duo-156-mg.webp";
+
 const antiParasite = {
   slug: "anti-parasite",
   title: "Antiparasitic Medicines",
@@ -15,8 +78,8 @@ const antiParasite = {
       manufacturer: "Jeerima*",
       priceNote: "10 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Ivervid3Mg,
+      images: [Ivervid3Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -32,8 +95,8 @@ const antiParasite = {
       manufacturer: "Jeerima*",
       priceNote: "12 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Ivervid6Mg,
+      images: [Ivervid6Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -49,8 +112,8 @@ const antiParasite = {
       manufacturer: "Jeerima*",
       priceNote: "14 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Ivervid12Mg,
+      images: [Ivervid12Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -66,8 +129,8 @@ const antiParasite = {
       manufacturer: "Jeerima*",
       priceNote: "18 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Ivervid20Mg,
+      images: [Ivervid20Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -83,8 +146,8 @@ const antiParasite = {
       manufacturer: "Jeerima*",
       priceNote: "20 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Ivervid24Mg,
+      images: [Ivervid24Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -100,8 +163,8 @@ const antiParasite = {
       manufacturer: "Jeerima*",
       priceNote: "22 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Ivervid40Mg,
+      images: [Ivervid40Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -117,8 +180,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "10 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverhuman3Mg,
+      images: [Iverhuman3Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -134,8 +197,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "14 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverhuman12Mg,
+      images: [Iverhuman12Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -151,8 +214,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "12 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverhuman6Mg,
+      images: [Iverhuman6Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -168,8 +231,8 @@ const antiParasite = {
       manufacturer: "Healing Pharma*",
       priceNote: "12 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverheal6Mg,
+      images: [Iverheal6Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -185,8 +248,8 @@ const antiParasite = {
       manufacturer: "Healing Pharma*",
       priceNote: "14 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverheal12Mg,
+      images: [Iverheal12Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -202,8 +265,8 @@ const antiParasite = {
       manufacturer: "Healing Pharma*",
       priceNote: "10 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverheal3Mg,
+      images: [Iverheal3Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -219,8 +282,8 @@ const antiParasite = {
       manufacturer: "Healing Pharma*",
       priceNote: "20 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverheal24Mg1x10,
+      images: [Iverheal24Mg1x10],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -236,8 +299,8 @@ const antiParasite = {
       manufacturer: "Fortune Healthcare*",
       priceNote: "10 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverguard3Mg,
+      images: [Iverguard3Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -253,8 +316,8 @@ const antiParasite = {
       manufacturer: "Fortune Healthcare*",
       priceNote: "15 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverguard15mg,
+      images: [Iverguard15mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -270,8 +333,8 @@ const antiParasite = {
       manufacturer: "Fortune Healthcare*",
       priceNote: "14 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverguard12mg,
+      images: [Iverguard12mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -287,8 +350,8 @@ const antiParasite = {
       manufacturer: "Fortune Healthcare*",
       priceNote: "20 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverguard24mg,
+      images: [Iverguard24mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -304,8 +367,8 @@ const antiParasite = {
       manufacturer: "Sunrise Remedies",
       priceNote: "12 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iversun6Mg,
+      images: [Iversun6Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -321,8 +384,8 @@ const antiParasite = {
       manufacturer: "Sunrise Remedies",
       priceNote: "14 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iversun12Mg,
+      images: [Iversun12Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -338,8 +401,8 @@ const antiParasite = {
       manufacturer: "Johnlee Pharmaceuticals*",
       priceNote: "10 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverjohn3Mg,
+      images: [Iverjohn3Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -355,8 +418,8 @@ const antiParasite = {
       manufacturer: "Johnlee Pharmaceuticals*",
       priceNote: "14 USD  Each box 140 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverjohn12Mg,
+      images: [Iverjohn12Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -372,8 +435,8 @@ const antiParasite = {
       manufacturer: "Johnlee Pharmaceuticals*",
       priceNote: "12 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Iverjohn6Mg,
+      images: [Iverjohn6Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -389,8 +452,8 @@ const antiParasite = {
       manufacturer: "Signature*",
       priceNote: "12 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Covimectin6Mg1x4,
+      images: [Covimectin6Mg1x4],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -406,8 +469,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CovilifeMbd525Mg1x10,
+      images: [CovilifeMbd525Mg1x10],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -423,8 +486,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "14 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Covilife12Mg,
+      images: [Covilife12Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -440,8 +503,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CovilifeNac600Mg,
+      images: [CovilifeNac600Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -457,8 +520,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CovilifeQtn250Mg1x10,
+      images: [CovilifeQtn250Mg1x10],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -474,8 +537,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "18 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Covilife20Mg,
+      images: [Covilife20Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -491,8 +554,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "20 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Covilife24Mg,
+      images: [Covilife24Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -508,8 +571,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "22 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Covilife40Mg,
+      images: [Covilife40Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -525,8 +588,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CovilifeMbd275Mg,
+      images: [CovilifeMbd275Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -542,8 +605,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Covilife187OralPaste,
+      images: [Covilife187OralPaste],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -559,8 +622,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CovilifeCream30gm,
+      images: [CovilifeCream30gm],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -576,8 +639,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CovilifeCream60gm,
+      images: [CovilifeCream60gm],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -593,8 +656,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: CovilifeCream100gm,
+      images: [CovilifeCream100gm],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -610,8 +673,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Covilife80Mg,
+      images: [Covilife80Mg],
       shortDescription:
         "Ivermectin is an antiparasitic medication used for the treatment of certain parasitic infections. It works by affecting the nervous system of susceptible parasites, helping eliminate them from the body. It is available in different strengths and dosage forms depending on the manufacturer.",
     },
@@ -627,8 +690,8 @@ const antiParasite = {
       manufacturer: "Jeerima Biocare*",
       priceNote: "12 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Meblol100Mg,
+      images: [Meblol100Mg],
       shortDescription:
         "Mebendazole is a broad-spectrum antiparasitic and anthelmintic medication used to treat various intestinal worm infections. It works by preventing parasites from absorbing glucose, helping eliminate them from the digestive tract. Mebendazole is commonly used for the treatment of pinworm, roundworm, whipworm, and hookworm infections. It is widely recognized for its effectiveness in managing gastrointestinal parasitic infections. Available in tablet and other formulations depending on the manufacturer, Mebendazole is an established option in deworming treatment. It should be used according to medical advice and prescribed dosage.",
     },
@@ -644,8 +707,8 @@ const antiParasite = {
       manufacturer: "Jeerima Biocare",
       priceNote: "15 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Meblol500Mg,
+      images: [Meblol500Mg],
       shortDescription:
         "Mebendazole is a broad-spectrum antiparasitic and anthelmintic medication used to treat various intestinal worm infections. It works by preventing parasites from absorbing glucose, helping eliminate them from the digestive tract. Mebendazole is commonly used for the treatment of pinworm, roundworm, whipworm, and hookworm infections. It is widely recognized for its effectiveness in managing gastrointestinal parasitic infections. Available in tablet and other formulations depending on the manufacturer, Mebendazole is an established option in deworming treatment. It should be used according to medical advice and prescribed dosage.",
     },
@@ -661,8 +724,8 @@ const antiParasite = {
       manufacturer: "Christ Business Hub",
       priceNote: "12 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Mebechrist100Mg,
+      images: [Mebechrist100Mg],
       shortDescription:
         "Mebendazole is a broad-spectrum antiparasitic and anthelmintic medication used to treat various intestinal worm infections. It works by preventing parasites from absorbing glucose, helping eliminate them from the digestive tract. Mebendazole is commonly used for the treatment of pinworm, roundworm, whipworm, and hookworm infections. It is widely recognized for its effectiveness in managing gastrointestinal parasitic infections. Available in tablet and other formulations depending on the manufacturer, Mebendazole is an established option in deworming treatment. It should be used according to medical advice and prescribed dosage.",
     },
@@ -678,8 +741,8 @@ const antiParasite = {
       manufacturer: "Christ Business Hub",
       priceNote: "15 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Mebechrist500Mg,
+      images: [Mebechrist500Mg],
       shortDescription:
         "Mebendazole is a broad-spectrum antiparasitic and anthelmintic medication used to treat various intestinal worm infections. It works by preventing parasites from absorbing glucose, helping eliminate them from the digestive tract. Mebendazole is commonly used for the treatment of pinworm, roundworm, whipworm, and hookworm infections. It is widely recognized for its effectiveness in managing gastrointestinal parasitic infections. Available in tablet and other formulations depending on the manufacturer, Mebendazole is an established option in deworming treatment. It should be used according to medical advice and prescribed dosage.",
     },
@@ -695,8 +758,8 @@ const antiParasite = {
       manufacturer: "Kachhela Medex",
       priceNote: "12 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Mebentel100Mg1x10,
+      images: [Mebentel100Mg1x10],
       shortDescription:
         "Mebendazole is a broad-spectrum antiparasitic and anthelmintic medication used to treat various intestinal worm infections. It works by preventing parasites from absorbing glucose, helping eliminate them from the digestive tract. Mebendazole is commonly used for the treatment of pinworm, roundworm, whipworm, and hookworm infections. It is widely recognized for its effectiveness in managing gastrointestinal parasitic infections. Available in tablet and other formulations depending on the manufacturer, Mebendazole is an established option in deworming treatment. It should be used according to medical advice and prescribed dosage.",
     },
@@ -712,8 +775,8 @@ const antiParasite = {
       manufacturer: "Kachhela Medex",
       priceNote: "15 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Mebentel500Mg1x10,
+      images: [Mebentel500Mg1x10],
       shortDescription:
         "Mebendazole is a broad-spectrum antiparasitic and anthelmintic medication used to treat various intestinal worm infections. It works by preventing parasites from absorbing glucose, helping eliminate them from the digestive tract. Mebendazole is commonly used for the treatment of pinworm, roundworm, whipworm, and hookworm infections. It is widely recognized for its effectiveness in managing gastrointestinal parasitic infections. Available in tablet and other formulations depending on the manufacturer, Mebendazole is an established option in deworming treatment. It should be used according to medical advice and prescribed dosage.",
     },
@@ -729,8 +792,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "20 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Mebentel1000Mg,
+      images: [Mebentel1000Mg],
       shortDescription:
         "Mebendazole is a broad-spectrum antiparasitic and anthelmintic medication used to treat various intestinal worm infections. It works by preventing parasites from absorbing glucose, helping eliminate them from the digestive tract. Mebendazole is commonly used for the treatment of pinworm, roundworm, whipworm, and hookworm infections. It is widely recognized for its effectiveness in managing gastrointestinal parasitic infections. Available in tablet and other formulations depending on the manufacturer, Mebendazole is an established option in deworming treatment. It should be used according to medical advice and prescribed dosage.",
     },
@@ -746,8 +809,8 @@ const antiParasite = {
       manufacturer: "Cipla Ltd.",
       priceNote: "12 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Mebex100Mg1x6,
+      images: [Mebex100Mg1x6],
       shortDescription:
         "Mebendazole is a broad-spectrum antiparasitic and anthelmintic medication used to treat various intestinal worm infections. It works by preventing parasites from absorbing glucose, helping eliminate them from the digestive tract. Mebendazole is commonly used for the treatment of pinworm, roundworm, whipworm, and hookworm infections. It is widely recognized for its effectiveness in managing gastrointestinal parasitic infections. Available in tablet and other formulations depending on the manufacturer, Mebendazole is an established option in deworming treatment. It should be used according to medical advice and prescribed dosage.",
     },
@@ -763,8 +826,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "12 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Mebenstar100Mg,
+      images: [Mebenstar100Mg],
       shortDescription:
         "Mebendazole is a broad-spectrum antiparasitic and anthelmintic medication used to treat various intestinal worm infections. It works by preventing parasites from absorbing glucose, helping eliminate them from the digestive tract. Mebendazole is commonly used for the treatment of pinworm, roundworm, whipworm, and hookworm infections. It is widely recognized for its effectiveness in managing gastrointestinal parasitic infections. Available in tablet and other formulations depending on the manufacturer, Mebendazole is an established option in deworming treatment. It should be used according to medical advice and prescribed dosage.",
     },
@@ -780,8 +843,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "12 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Mebenza100Mg1x6,
+      images: [Mebenza100Mg1x6],
       shortDescription:
         "Mebendazole is a broad-spectrum antiparasitic and anthelmintic medication used to treat various intestinal worm infections. It works by preventing parasites from absorbing glucose, helping eliminate them from the digestive tract. Mebendazole is commonly used for the treatment of pinworm, roundworm, whipworm, and hookworm infections. It is widely recognized for its effectiveness in managing gastrointestinal parasitic infections. Available in tablet and other formulations depending on the manufacturer, Mebendazole is an established option in deworming treatment. It should be used according to medical advice and prescribed dosage.",
     },
@@ -797,8 +860,8 @@ const antiParasite = {
       manufacturer: "",
       priceNote: "12 USD",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Mebenza500Mg,
+      images: [Mebenza500Mg],
       shortDescription:
         "Mebendazole is a broad-spectrum antiparasitic and anthelmintic medication used to treat various intestinal worm infections. It works by preventing parasites from absorbing glucose, helping eliminate them from the digestive tract. Mebendazole is commonly used for the treatment of pinworm, roundworm, whipworm, and hookworm infections. It is widely recognized for its effectiveness in managing gastrointestinal parasitic infections. Available in tablet and other formulations depending on the manufacturer, Mebendazole is an established option in deworming treatment. It should be used according to medical advice and prescribed dosage.",
     },
@@ -814,8 +877,8 @@ const antiParasite = {
       manufacturer: "JEERIMA",
       priceNote: "14 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Fenbenzil222Mg,
+      images: [Fenbenzil222Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -831,8 +894,8 @@ const antiParasite = {
       manufacturer: "JEERIMA",
       priceNote: "20 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Fenbenzil500Mg,
+      images: [Fenbenzil500Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -848,8 +911,8 @@ const antiParasite = {
       manufacturer: "JEERIMA",
       priceNote: "18 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Fenbenzil444Mg,
+      images: [Fenbenzil444Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -865,8 +928,8 @@ const antiParasite = {
       manufacturer: "JEERIMA",
       priceNote: "20 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Fenbenzil1000Mg,
+      images: [Fenbenzil1000Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -882,8 +945,8 @@ const antiParasite = {
       manufacturer: "JEERIMA",
       priceNote: "12 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Fenbenzil150Mg,
+      images: [Fenbenzil150Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -899,8 +962,8 @@ const antiParasite = {
       manufacturer: "CHRIST",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: WormentelDuo156Mg,
+      images: [WormentelDuo156Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -916,8 +979,8 @@ const antiParasite = {
       manufacturer: "CHRIST",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Wormentel10OralPaste25gm,
+      images: [Wormentel10OralPaste25gm],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -933,8 +996,8 @@ const antiParasite = {
       manufacturer: "CHRIST",
       priceNote: "18 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Wormchrist444Mg,
+      images: [Wormchrist444Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -950,8 +1013,8 @@ const antiParasite = {
       manufacturer: "CHRIST",
       priceNote: "20 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Wormchrist500Mg,
+      images: [Wormchrist500Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -967,8 +1030,8 @@ const antiParasite = {
       manufacturer: "CHRIST",
       priceNote: "14 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Wormchrist222Mg,
+      images: [Wormchrist222Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -984,8 +1047,8 @@ const antiParasite = {
       manufacturer: "CHRIST",
       priceNote: "12 USD Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Wormchrist150Mg,
+      images: [Wormchrist150Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -1001,8 +1064,8 @@ const antiParasite = {
       manufacturer: "CHRIST",
       priceNote: "",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Wormchrist1000Mg,
+      images: [Wormchrist1000Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -1018,8 +1081,8 @@ const antiParasite = {
       manufacturer: "SAFE IMPEX",
       priceNote: "20 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Fensafe500Mg,
+      images: [Fensafe500Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -1035,8 +1098,8 @@ const antiParasite = {
       manufacturer: "SAFE IMPEX",
       priceNote: "14 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Fensafe222Mg,
+      images: [Fensafe222Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },
@@ -1052,8 +1115,8 @@ const antiParasite = {
       manufacturer: "SAFE IMPEX",
       priceNote: "12 USD  Each box 100 pills",
       supplyType: "Subject to availability and applicable regulations",
-      image: null,
-      images: [],
+      image: Fabkure150Mg,
+      images: [Fabkure150Mg],
       shortDescription:
         "Fenbendazole is a broad-spectrum anthelmintic medication belonging to the benzimidazole class of compounds. It is primarily used in veterinary medicine to help treat and control various gastrointestinal parasitic worm infections in animals. Fenbendazole works by interfering with the energy metabolism of parasites, helping eliminate susceptible worms from the digestive system. It is commonly used against roundworms, hookworms, whipworms, and certain tapeworm species. Available in different strengths and formulations depending on the manufacturer, Fenbendazole is widely used in veterinary parasite management. It should be administered according to veterinary guidance.",
     },

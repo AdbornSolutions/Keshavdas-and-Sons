@@ -1,9 +1,174 @@
-import { ArrowRight, ArrowUpRight, Phone } from "lucide-react";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  Mail,
+  MessageCircle,
+  Phone,
+  Send,
+  X,
+} from "lucide-react";
+import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { Link } from "react-router-dom";
 import PharmaceuticalVials from "../assets/pharmaceutical-vials.webp";
 
+const EXPORT_CONTACT = {
+  email: import.meta.env.VITE_ORDER_EMAIL?.trim() || "",
+  whatsapp: import.meta.env.VITE_ORDER_WHATSAPP?.trim() || "",
+  telegram: import.meta.env.VITE_ORDER_TELEGRAM?.trim() || "",
+};
+
+function getExportOptions() {
+  const message =
+    "Hello Keshavdas & Sons, I would like to request an export quote. Please share product availability, pricing, and export details.";
+  const email = EXPORT_CONTACT.email;
+  const whatsappNumber = EXPORT_CONTACT.whatsapp.replace(/\D/g, "");
+  const telegramUsername = EXPORT_CONTACT.telegram
+    .replace(/^https?:\/\/(?:www\.)?t\.me\//i, "")
+    .replace(/^@/, "")
+    .replace(/\/.*$/, "")
+    .trim();
+
+  return [
+    {
+      id: "email",
+      title: "Request via Email",
+      description: "Opens your email app with a ready-to-send quote request.",
+      Icon: Mail,
+      bg: "bg-[#FFF3E8]",
+      iconColor: "text-[#F58220]",
+      href: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
+        ? `mailto:${email}?subject=${encodeURIComponent("Export Quote Request")}&body=${encodeURIComponent(message)}`
+        : "",
+    },
+    {
+      id: "whatsapp",
+      title: "Request via WhatsApp",
+      description: "Opens a chat with a prefilled export quote request.",
+      Icon: MessageCircle,
+      bg: "bg-[#E8F9EF]",
+      iconColor: "text-[#22C55E]",
+      href: /^\d{8,15}$/.test(whatsappNumber)
+        ? `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`
+        : "",
+    },
+    {
+      id: "telegram",
+      title: "Request via Telegram",
+      description: "Opens our Telegram chat to send your quote request.",
+      Icon: Send,
+      bg: "bg-[#EAF6FF]",
+      iconColor: "text-[#229ED9]",
+      href: /^[a-zA-Z0-9_]{5,32}$/.test(telegramUsername)
+        ? `https://t.me/${telegramUsername}`
+        : "",
+    },
+  ];
+}
+
+function ExportQuotePopup({ isOpen, onClose }) {
+  useEffect(() => {
+    if (!isOpen) return undefined;
+
+    const handleEscape = (event) => {
+      if (event.key === "Escape") onClose();
+    };
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", handleEscape);
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", handleEscape);
+    };
+  }, [isOpen, onClose]);
+
+  if (!isOpen) return null;
+  const options = getExportOptions();
+
+  return createPortal(
+    <div
+      className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/60 px-4 py-6 backdrop-blur-[5px]"
+      onMouseDown={(event) => {
+        if (event.target === event.currentTarget) onClose();
+      }}
+    >
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="export-quote-popup-title"
+        className="relative max-h-[90vh] w-full max-w-[470px] overflow-y-auto rounded-[22px] bg-white p-5 shadow-2xl sm:p-8"
+      >
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close export quote options"
+          className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full bg-[#F1F5F9] text-[#334155] transition-colors hover:bg-[#E2E8F0] cursor-pointer"
+        >
+          <X size={19} />
+        </button>
+        <div className="mb-5 flex h-[58px] w-[58px] items-center justify-center rounded-[16px] bg-[#FFF0E3]">
+          <Mail size={28} className="text-[#F58220]" />
+        </div>
+        <h2
+          id="export-quote-popup-title"
+          className="pr-8 text-[26px] font-bold leading-tight text-[#0C2D56] sm:text-[30px]"
+        >
+          Request an Export Quote
+        </h2>
+        <p className="mt-2 text-[14px] leading-[1.6] text-[#64748B]">
+          Choose how you would like to send your export enquiry.
+        </p>
+        <div className="mt-7 flex flex-col gap-3">
+          {options.map((option) => {
+            const Icon = option.Icon;
+            const available = Boolean(option.href);
+            return (
+              <a
+                key={option.id}
+                href={available ? option.href : undefined}
+                target={option.id === "email" ? undefined : "_blank"}
+                rel={option.id === "email" ? undefined : "noopener noreferrer"}
+                aria-disabled={!available}
+                onClick={(event) => {
+                  if (!available) event.preventDefault();
+                  else onClose();
+                }}
+                className={`group flex w-full items-center gap-4 rounded-[14px] border border-[#E2E8F0] bg-white p-4 transition-all duration-200 ${
+                  available
+                    ? "cursor-pointer hover:-translate-y-[2px] hover:border-[#F58220] hover:shadow-md"
+                    : "cursor-not-allowed opacity-60"
+                }`}
+              >
+                <span
+                  className={`flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-[12px] ${option.bg}`}
+                >
+                  <Icon size={24} className={option.iconColor} />
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-[15px] font-bold text-[#0C2D56]">
+                    {option.title}
+                  </span>
+                  <span className="mt-1 block text-[12px] leading-[1.5] text-[#64748B]">
+                    {available
+                      ? option.description
+                      : "Contact details not configured yet."}
+                  </span>
+                </span>
+                <ArrowUpRight size={19} className="shrink-0 text-[#94A3B8]" />
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    </div>,
+    document.body,
+  );
+}
+
 export default function ExportInquiryCTA() {
   const phoneNumber = "+918042755758";
+  const [isQuoteOpen, setIsQuoteOpen] = useState(false);
 
   return (
     <section
@@ -94,8 +259,9 @@ export default function ExportInquiryCTA() {
             "
           >
             {/* Primary CTA */}
-            <Link
-              to="/contact"
+            <button
+              type="button"
+              onClick={() => setIsQuoteOpen(true)}
               className="
                 group inline-flex
                 min-h-[54px]
@@ -110,6 +276,7 @@ export default function ExportInquiryCTA() {
                 hover:bg-[#F3F7FB]
                 hover:shadow-lg
                 sm:text-[15px]
+                cursor-pointer
               "
             >
               Request an Export Quote
@@ -126,7 +293,7 @@ export default function ExportInquiryCTA() {
               >
                 <ArrowUpRight size={20} strokeWidth={2} />
               </span>
-            </Link>
+            </button>
 
             {/* Secondary CTA */}
             <Link
@@ -249,13 +416,17 @@ export default function ExportInquiryCTA() {
                     sm:text-[18px]
                   "
                 >
-                  +91 80427 55758
+                  +91 88060 01214
                 </span>
               </span>
             </a>
           </div>
         </div>
       </div>
+      <ExportQuotePopup
+        isOpen={isQuoteOpen}
+        onClose={() => setIsQuoteOpen(false)}
+      />
     </section>
   );
 }

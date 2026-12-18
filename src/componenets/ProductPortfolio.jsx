@@ -9,7 +9,7 @@ import AspadolER200Alt from "../assets/aspadol-er-200-alt.webp";
 import AspadolER200 from "../assets/aspadol-er-200.webp";
 import Tapaday100 from "../assets/tapaday-100.webp";
 import Tapaday200 from "../assets/tapaday-200.webp";
-import Typenta100 from "../assets/typenta-100.webp";
+import Typenta100 from "../assets/typenta-100-mg.webp";
 
 const products = [
   {
@@ -104,7 +104,6 @@ export default function ProductPortfolio({
   onViewAll = () => {},
   onProductClick = () => {},
 }) {
-
   return (
     <section className="w-full">
       <div
@@ -200,7 +199,6 @@ export default function ProductPortfolio({
           "
         >
           {products.map((product) => {
-
             return (
               <article
                 key={product.id}
