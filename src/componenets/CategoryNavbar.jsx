@@ -61,6 +61,10 @@ const otherCategories = [
     slug: "hcgs-and-hgh",
     title: "HCGs And HGH",
   },
+  {
+    slug: "hair-loss-medicines",
+    title: "Hair Loss Medicines",
+  },
 ];
 
 // =====================================
@@ -190,8 +194,8 @@ function OtherCategoriesMenu({ onSelect }) {
             gap-y-[4px]
             sm:grid-cols-3
             md:grid-cols-4
-            lg:grid-cols-7
-            xl:grid-cols-7
+            lg:grid-cols-8
+            xl:grid-cols-8
           "
         >
           {otherCategories.map((category) => (
