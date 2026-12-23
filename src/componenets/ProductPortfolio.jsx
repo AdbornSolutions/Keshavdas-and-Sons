@@ -1,104 +1,48 @@
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import antiParasite from "../data/products/antiParasite";
+import edMedicines from "../data/products/edMedicines";
+import steroids from "../data/products/steroids";
 
-// Updated product images
-import Aspadol100 from "../assets/aspadol-100.webp";
-import Aspadol50 from "../assets/aspadol-50.webp";
-import AspadolER150 from "../assets/aspadol-er-150.webp";
-import AspadolER200Alt from "../assets/aspadol-er-200-alt.webp";
-import AspadolER200 from "../assets/aspadol-er-200.webp";
-import Tapaday100 from "../assets/tapaday-100.webp";
-import Tapaday200 from "../assets/tapaday-200.webp";
-import Typenta100 from "../assets/typenta-100-mg.webp";
-
-const products = [
-  {
-    id: 1,
-    slug: "typenta-100-mg",
-    categorySlug: "tapentadol",
-    name: "TYPENTA 100 MG",
-    description: "Tapentadol Hydrochloride 100 mg tablets in oral tablet form.",
-    image: Typenta100,
-    brand: "TYPENTA",
-    category: "tablets",
-  },
-  {
-    id: 2,
-    slug: "aspadol-er-200-mg",
-    categorySlug: "tapentadol",
-    name: "ASPADOL ER 200 MG",
-    description:
-      "Tapentadol 200 mg extended-release tablets in packaged blister form.",
-    image: AspadolER200Alt,
-    brand: "ASPADOL",
-    category: "extended-release",
-  },
-  {
-    id: 3,
-    slug: "tapaday-100-mg",
-    categorySlug: "tapentadol",
-    name: "TAPADAY 100 MG",
-    description:
-      "Tapentadol 100 mg tablets supplied in a pharmaceutical blister pack.",
-    image: Tapaday100,
-    brand: "TAPADAY",
-    category: "tablets",
-  },
-  {
-    id: 4,
-    slug: "tapaday-200-mg",
-    categorySlug: "tapentadol",
-    name: "TAPADAY 200 MG",
-    description:
-      "Tapentadol 200 mg tablets presented in box and blister packaging.",
-    image: Tapaday200,
-    brand: "TAPADAY",
-    category: "tablets",
-  },
-  {
-    id: 5,
-    slug: "aspadol-100-mg",
-    categorySlug: "tapentadol",
-    name: "ASPADOL 100 MG",
-    description: "Tapentadol 100 mg tablets in pharmaceutical strip packaging.",
-    image: Aspadol100,
-    brand: "ASPADOL",
-    category: "tablets",
-  },
-  {
-    id: 6,
-    slug: "aspadol-50-mg",
-    categorySlug: "tapentadol",
-    name: "ASPADOL 50 MG",
-    description:
-      "Tapentadol 50 mg tablets available in packaged blister strips.",
-    image: Aspadol50,
-    brand: "ASPADOL",
-    category: "tablets",
-  },
-  {
-    id: 7,
-    slug: "aspadol-er-150-mg",
-    categorySlug: "tapentadol",
-    name: "ASPADOL ER 150 MG",
-    description:
-      "Tapentadol 150 mg extended-release tablets in blister packaging.",
-    image: AspadolER150,
-    brand: "ASPADOL",
-    category: "extended-release",
-  },
-  {
-    id: 8,
-    slug: "aspadol-er-200-mg-standard",
-    categorySlug: "tapentadol",
-    name: "ASPADOL ER 200 MG",
-    description:
-      "Tapentadol 200 mg extended-release tablets in box and blister packaging.",
-    image: AspadolER200,
-    brand: "ASPADOL",
-    category: "extended-release",
-  },
+const featuredNames = [
+  "IVERVID 3 MG",
+  "BLUEFORCE 1-50 MG",
+  "MEBLOL 100 MG",
+  "FENBENZIL 150 MG",
 ];
+const featuredProducts = [
+  antiParasite.products.find((product) => product.name === featuredNames[0]),
+  edMedicines.products.find((product) => product.name === featuredNames[1]),
+  antiParasite.products.find((product) => product.name === featuredNames[2]),
+  antiParasite.products.find((product) => product.name === featuredNames[3]),
+].filter(Boolean);
+
+const relatedSteroidNames = [
+  "ANAVAR 10MG (EVOLVE)",
+  "ANAVAR MAXX 10 MG",
+  "DANABOL 10MG (EVOLVE)",
+  "DANABIX 10 MG",
+  "WINSTROL 10 MG (EVOLVE)",
+  "STANOBIX 10 MG",
+];
+const relatedSteroidProducts = relatedSteroidNames
+  .map((name) => steroids.products.find((product) => product.name === name))
+  .filter(Boolean);
+
+// Show four requested products and six related steroid products.
+const products = [...featuredProducts, ...relatedSteroidProducts].map(
+  (product, index) => ({
+    ...product,
+    id: index + 1,
+    categorySlug:
+      product.therapeuticCategory === "Erectile Dysfunction Medicines"
+        ? edMedicines.slug
+        : product.therapeuticCategory === "Antiparasitic Medicines"
+          ? antiParasite.slug
+          : steroids.slug,
+    description: product.shortDescription || product.subtitle,
+  }),
+);
 
 export default function ProductPortfolio({
   onViewAll = () => {},
@@ -194,7 +138,7 @@ export default function ProductPortfolio({
             gap-[12px]
             sm:grid-cols-3
             lg:grid-cols-4
-            {xl:grid-cols-5}
+            xl:grid-cols-5
             xl:gap-[18px]
           "
         >
@@ -237,7 +181,7 @@ export default function ProductPortfolio({
                         loading="lazy"
                         className="
                           h-full w-full
-                          object-contain
+                          object-cover
                           transition-transform duration-500
                           group-hover:scale-105
                           cursor-pointer

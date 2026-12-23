@@ -1,5 +1,6 @@
 import {
-  Award,
+  Ban,
+  Box,
   ChartNoAxesCombined,
   Globe2,
   Handshake,
@@ -10,38 +11,44 @@ import {
 const benefits = [
   {
     id: 1,
-    title: "Trusted Heritage",
-    description: "Decades of expertise in pharmaceuticals.",
-    icon: ShieldCheck,
+    title: "No Stock Required",
+    description:
+      "Sell medicines without investing in or maintaining inventory.",
+    icon: Box,
+    secondaryIcon: Ban,
   },
   {
     id: 2,
-    title: "Quality Products",
-    description: "A wide range of high-quality, compliant products.",
-    icon: Award,
+    title: "Trusted Supplier",
+    description:
+      "Partner with an experienced and reliable pharmaceutical exporter.",
+    icon: Handshake,
   },
   {
     id: 3,
-    title: "Global Supply",
-    description: "Reliable and consistent supply across markets.",
+    title: "Worldwide Shipping",
+    description:
+      "We pack and ship orders directly to your customers, globally.",
     icon: Globe2,
   },
   {
     id: 4,
-    title: "Mutual Growth",
-    description: "Long-term, win-win partnerships.",
-    icon: Handshake,
+    title: "Quality Medicines",
+    description: "Access high-quality, compliant pharmaceutical products.",
+    icon: ShieldCheck,
   },
   {
     id: 5,
     title: "Partner Support",
-    description: "Dedicated team for business and regulatory support.",
+    description:
+      "A dedicated team for business, regulatory, and operational assistance.",
     icon: UsersRound,
   },
   {
     id: 6,
-    title: "Market Opportunity",
-    description: "Expand your portfolio with proven and demanded products.",
+    title: "Grow Your Business Easily",
+    description:
+      "Expand your product offering, reach new markets, and increase revenue with ease.",
     icon: ChartNoAxesCombined,
   },
 ];
@@ -92,7 +99,7 @@ export default function PartnershipWhyPartnerWithUs() {
               xl:text-[42px]
             "
           >
-            Why Partner With Us?
+            Why Choose Dropshipping with Us?
           </h2>
 
           {/* Orange underline */}
@@ -121,6 +128,7 @@ export default function PartnershipWhyPartnerWithUs() {
         >
           {benefits.map((benefit, index) => {
             const Icon = benefit.icon;
+            const SecondaryIcon = benefit.secondaryIcon;
 
             return (
               <article
@@ -141,6 +149,7 @@ export default function PartnershipWhyPartnerWithUs() {
                 {/* ICON */}
                 <div
                   className="
+                    relative
                     flex h-[60px] w-[60px]
                     items-center justify-center
                     text-[#075BA8]
@@ -158,6 +167,23 @@ export default function PartnershipWhyPartnerWithUs() {
                       xl:h-[55px] xl:w-[55px]
                     "
                   />
+
+                  {/* No Stock Required overlay */}
+                  {SecondaryIcon && (
+                    <SecondaryIcon
+                      strokeWidth={2.3}
+                      className="
+                        absolute
+                        bottom-0 right-0
+                        h-[23px] w-[23px]
+                        rounded-full
+                        bg-white
+                        text-[#FF790B]
+                        sm:h-[26px] sm:w-[26px]
+                        xl:h-[29px] xl:w-[29px]
+                      "
+                    />
+                  )}
                 </div>
 
                 {/* TITLE */}

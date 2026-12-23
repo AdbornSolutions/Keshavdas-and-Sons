@@ -1,9 +1,10 @@
-import { Link } from "react-router-dom";
+import { Autoplay } from "swiper/modules";
+import { Swiper, SwiperSlide } from "swiper/react";
+import "swiper/css";
 
 // Updated pharmaceutical brand logos
 import Centurion from "../assets/centurion.webp";
 import DrMorepen from "../assets/dr-morepen.webp";
-import Evolve from "../assets/evolve.webp";
 import Healing from "../assets/healing.webp";
 import Jeerima from "../assets/jeerima.webp";
 import Signature from "../assets/signature.webp";
@@ -13,37 +14,26 @@ const brands = [
     id: 1,
     name: "Jeerima",
     logo: Jeerima,
-    link: "/brands/jeerima",
   },
   {
     id: 2,
-    name: "Evolve",
-    logo: Evolve,
-    link: "/brands/evolve",
+    name: "Centurion",
+    logo: Centurion,
   },
   {
     id: 3,
-    name: "Centurion",
-    logo: Centurion,
-    link: "/brands/centurion",
+    name: "Healing",
+    logo: Healing,
   },
   {
     id: 4,
-    name: "Healing",
-    logo: Healing,
-    link: "/brands/healing",
+    name: "Signature",
+    logo: Signature,
   },
   {
     id: 5,
-    name: "Signature",
-    logo: Signature,
-    link: "/brands/signature",
-  },
-  {
-    id: 6,
     name: "Dr. Morepen",
     logo: DrMorepen,
-    link: "/brands/dr-morepen",
   },
 ];
 
@@ -111,59 +101,48 @@ export default function FeaturedBrands() {
         </div>
 
         {/* Brand logos - responsive slider */}
-        <div
-          className="
-            mt-[24px] w-full
-            overflow-x-auto
-            scroll-smooth
-            pb-3
-            [scrollbar-width:none]
-            [&::-webkit-scrollbar]:hidden
-            xl:mt-[30px]
-            xl:overflow-visible
-            xl:pb-0
-          "
-        >
-          <div
-            className="
-              flex w-max
-              items-center gap-[18px]
-              sm:gap-[24px]
-              xl:w-full
-              xl:justify-between
-              xl:gap-0
-            "
+        <div className="relative left-1/2 mt-[24px] w-screen -translate-x-1/2 pb-3 xl:static xl:mt-[30px] xl:w-full xl:translate-x-0 xl:pb-0">
+          <Swiper
+            modules={[Autoplay]}
+            slidesPerView={2}
+            spaceBetween={18}
+            loop
+            speed={4500}
+            autoplay={{
+              delay: 0,
+              disableOnInteraction: false,
+              pauseOnMouseEnter: true,
+            }}
+            breakpoints={{
+              480: { slidesPerView: 3, spaceBetween: 20 },
+              768: { slidesPerView: 4, spaceBetween: 24 },
+              1280: { slidesPerView: 5, spaceBetween: 24 },
+            }}
+            onBreakpoint={(swiper) => {
+              if (swiper.params.breakpoints) {
+                const breakpoint = Number(swiper.currentBreakpoint);
+                if (breakpoint >= 1280) swiper.autoplay.stop();
+                else swiper.autoplay.start();
+              }
+            }}
+            className="w-full [&_.swiper-wrapper]:!ease-linear xl:!overflow-visible"
           >
             {brands.map((brand) => (
-              <Link
-                key={brand.id}
-                to={brand.link}
-                aria-label={`Explore ${brand.name}`}
-                className={`
-      group flex shrink-0
-      h-[110px] w-[110px]
-      items-center justify-center
-      overflow-hidden rounded-full
-      transition-all duration-300
-      hover:-translate-y-[4px]
-      sm:h-[130px] sm:w-[130px]
-      xl:h-[160px] xl:w-[160px]
-    `}
-              >
-                <img
-                  src={brand.logo}
-                  alt={`${brand.name} logo`}
-                  loading="lazy"
-                  className="
-        block h-full w-full
-        object-contain
-        transition-transform duration-300
-        group-hover:scale-105
-      "
-                />
-              </Link>
+              <SwiperSlide key={brand.id} className="!flex items-center justify-center">
+                <div
+                  aria-label={brand.name}
+                  className="group flex h-[110px] w-[110px] items-center justify-center overflow-hidden rounded-full transition-transform duration-300 hover:-translate-y-1 sm:h-[130px] sm:w-[130px] xl:h-[160px] xl:w-[160px]"
+                >
+                  <img
+                    src={brand.logo}
+                    alt={`${brand.name} logo`}
+                    loading="lazy"
+                    className="block h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
+              </SwiperSlide>
             ))}
-          </div>
+          </Swiper>
         </div>
       </div>
     </section>

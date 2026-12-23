@@ -13,49 +13,41 @@ const brands = [
     id: 1,
     name: "Dabur",
     logo: Dabur,
-    link: "/brands/dabur",
   },
   {
     id: 2,
     name: "Baidyanath",
     logo: Baidyanath,
-    link: "/brands/baidyanath",
   },
   {
     id: 3,
     name: "Dhootapapeshwar",
     logo: Dhootapapeshwar,
-    link: "/brands/dhootapapeshwar",
   },
   {
     id: 4,
     name: "Himalaya",
     logo: Himalaya,
-    link: "/brands/himalaya",
   },
   {
     id: 5,
     name: "Dabur",
     logo: Dabur,
-    link: "/brands/dabur",
   },
   {
     id: 6,
     name: "Baidyanath",
     logo: Baidyanath,
-    link: "/brands/baidyanath",
   },
   {
     id: 7,
     name: "Dhootapapeshwar",
     logo: Dhootapapeshwar,
-    link: "/brands/dhootapapeshwar",
   },
   {
     id: 8,
     name: "Himalaya",
     logo: Himalaya,
-    link: "/brands/himalaya",
   },
 ];
 
@@ -75,8 +67,8 @@ export default function AyurvedicBrands() {
         {/* Heading and button */}
         <div
           className="
-            max-w-[1440px] lg:min-w-[90%] 
-            flex flex-col
+          max-w-[1440px] lg:min-w-[90%] 
+          flex flex-col
             items-start justify-between
             gap-5
             px-4 
@@ -163,9 +155,8 @@ export default function AyurvedicBrands() {
                 key={brand.id}
                 className="!flex items-center justify-center"
               >
-                <a
-                  href={brand.link}
-                  aria-label={`Explore ${brand.name}`}
+                <div
+                  aria-label={brand.name}
                   className="
                     group flex h-[105px] w-[105px]
                     items-center justify-center
@@ -187,7 +178,7 @@ export default function AyurvedicBrands() {
                       group-hover:scale-105
                     "
                   />
-                </a>
+                </div>
               </SwiperSlide>
             ))}
           </Swiper>

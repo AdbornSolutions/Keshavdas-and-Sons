@@ -4,7 +4,6 @@ import ExportInquiryCTA from "../componenets/ExportInquiryCTA";
 import PartnershipGlobalReach from "../componenets/PartnershipGlobalReach";
 import PartnershipHero from "../componenets/PartnershipHero";
 import PartnershipOpportunities from "../componenets/PartnershipOpportunities";
-import PartnershipProcess from "../componenets/PartnershipProcess";
 import PartnershipTestimonials from "../componenets/PartnershipTestimonials";
 import PartnershipWhyPartnerWithUs from "../componenets/PartnershipWhyPartnerWithUs";
 
@@ -44,12 +43,10 @@ const viewport = {
 const Partnership = () => {
   return (
     <main className="flex w-full flex-col gap-[60px] overflow-x-clip">
-      {/* 1. PARTNERSHIP HERO */}
       <motion.div initial="hidden" animate="visible" variants={fadeUp}>
         <PartnershipHero />
       </motion.div>
 
-      {/* 2. WHY PARTNER WITH US */}
       <motion.div
         initial="hidden"
         whileInView="visible"
@@ -59,7 +56,6 @@ const Partnership = () => {
         <PartnershipWhyPartnerWithUs />
       </motion.div>
 
-      {/* 3. PARTNERSHIP OPPORTUNITIES */}
       <motion.div
         initial="hidden"
         whileInView="visible"
@@ -69,17 +65,6 @@ const Partnership = () => {
         <PartnershipOpportunities />
       </motion.div>
 
-      {/* 4. PARTNERSHIP PROCESS */}
-      <motion.div
-        initial="hidden"
-        whileInView="visible"
-        viewport={viewport}
-        variants={fadeUp}
-      >
-        <PartnershipProcess />
-      </motion.div>
-
-      {/* 5. PARTNERSHIP GLOBAL REACH */}
       <motion.div
         initial="hidden"
         whileInView="visible"
@@ -89,17 +74,6 @@ const Partnership = () => {
         <PartnershipGlobalReach />
       </motion.div>
 
-      {/* 6. PARTNERSHIP TESTIMONIALS */}
-      <motion.div
-        initial="hidden"
-        whileInView="visible"
-        viewport={viewport}
-        variants={fadeUp}
-      >
-        <PartnershipTestimonials />
-      </motion.div>
-
-      {/* 7. EXPORT INQUIRY CTA */}
       <motion.div
         initial="hidden"
         whileInView="visible"
