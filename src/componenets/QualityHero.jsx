@@ -1,14 +1,12 @@
-import { ArrowRight } from "lucide-react";
-
 import QualityBanner from "../assets/quality-compliance-banner.webp";
 
 export default function QualityHero() {
-  const scrollToApproach = () => {
-    document.getElementById("quality-commitment")?.scrollIntoView({
-      behavior: "smooth",
-      block: "start",
-    });
-  };
+  // const scrollToApproach = () => {
+  //   document.getElementById("quality-commitment")?.scrollIntoView({
+  //     behavior: "smooth",
+  //     block: "start",
+  //   });
+  // };
 
   return (
     <section
@@ -139,7 +137,7 @@ export default function QualityHero() {
               </p>
 
               {/* CTA */}
-              <button
+              {/* <button
                 type="button"
                 onClick={scrollToApproach}
                 className="
@@ -166,7 +164,7 @@ export default function QualityHero() {
               >
                 Our Quality Approach
                 <ArrowRight size={19} strokeWidth={1.9} />
-              </button>
+              </button> */}
             </div>
           </div>
         </div>
@@ -275,7 +273,7 @@ export default function QualityHero() {
             </p>
 
             {/* CTA */}
-            <button
+            {/* <button
               type="button"
               onClick={scrollToApproach}
               className="
@@ -298,7 +296,7 @@ export default function QualityHero() {
             >
               Our Quality Approach
               <ArrowRight size={19} strokeWidth={1.9} />
-            </button>
+            </button> */}
           </div>
         </div>
 

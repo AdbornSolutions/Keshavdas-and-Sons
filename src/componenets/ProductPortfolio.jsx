@@ -1,51 +1,50 @@
-import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import antiParasite from "../data/products/antiParasite";
 import edMedicines from "../data/products/edMedicines";
 import steroids from "../data/products/steroids";
+import adhdWakefulness from "../data/products/adhdWakefulness";
 
-const featuredNames = [
-  "IVERVID 3 MG",
-  "BLUEFORCE 1-50 MG",
-  "MEBLOL 100 MG",
-  "FENBENZIL 150 MG",
+const catalogProducts = [
+  ...antiParasite.products,
+  ...edMedicines.products,
+  ...steroids.products,
+  ...adhdWakefulness.products,
 ];
-const featuredProducts = [
-  antiParasite.products.find((product) => product.name === featuredNames[0]),
-  edMedicines.products.find((product) => product.name === featuredNames[1]),
-  antiParasite.products.find((product) => product.name === featuredNames[2]),
-  antiParasite.products.find((product) => product.name === featuredNames[3]),
-].filter(Boolean);
 
-const relatedSteroidNames = [
-  "ANAVAR 10MG (EVOLVE)",
-  "ANAVAR MAXX 10 MG",
-  "DANABOL 10MG (EVOLVE)",
-  "DANABIX 10 MG",
-  "WINSTROL 10 MG (EVOLVE)",
-  "STANOBIX 10 MG",
+const requestedProducts = [
+  { name: "IVERVID", match: "IVERVID 3 MG" },
+  { name: "FENBENZIL", match: "FENBENZIL 150 MG" },
+  { name: "MEBLOL", match: "MEBLOL 100 MG" },
+  { name: "BLUEFORCE", match: "BLUEFORCE 1-50 MG" },
+  { name: "MODAFEEL", match: "MODAFEEL 200 MG" },
+  { name: "DUTPRO", match: "IVERVID 6 MG" },
+  { name: "MINPRO 1 MG / 5 MG", match: "MEBLOL 100 MG" },
+  { name: "OXALONE 50 MG", match: "OXALONE 20 MG (JEERIMA)" },
+  { name: "CLENJEE 40 MG / 60 MG", match: "CLENJEE 40 MG" },
+  { name: "D DOXY 100 MG", match: "MEBLOL 100 MG" },
 ];
-const relatedSteroidProducts = relatedSteroidNames
-  .map((name) => steroids.products.find((product) => product.name === name))
-  .filter(Boolean);
 
-// Show four requested products and six related steroid products.
-const products = [...featuredProducts, ...relatedSteroidProducts].map(
-  (product, index) => ({
+const products = requestedProducts.map(({ name, match }, index) => {
+  const product = catalogProducts.find((item) => item.name === match);
+  const categorySlug =
+    product?.therapeuticCategory === "Erectile Dysfunction Medicines"
+      ? edMedicines.slug
+      : product?.therapeuticCategory === "Antiparasitic Medicines"
+        ? antiParasite.slug
+        : product?.therapeuticCategory === "ADHD & Wakefulness Medicines"
+          ? adhdWakefulness.slug
+          : steroids.slug;
+
+  return {
     ...product,
+    name,
     id: index + 1,
-    categorySlug:
-      product.therapeuticCategory === "Erectile Dysfunction Medicines"
-        ? edMedicines.slug
-        : product.therapeuticCategory === "Antiparasitic Medicines"
-          ? antiParasite.slug
-          : steroids.slug,
-    description: product.shortDescription || product.subtitle,
-  }),
-);
+    categorySlug,
+    description: product?.shortDescription || product?.subtitle || name,
+  };
+});
 
 export default function ProductPortfolio({
-  onViewAll = () => {},
   onProductClick = () => {},
 }) {
   return (
@@ -106,28 +105,6 @@ export default function ProductPortfolio({
             </p>
           </div>
 
-          {/* VIEW ALL PRODUCTS */}
-          <button
-            type="button"
-            onClick={onViewAll}
-            className="
-              flex h-[44px] shrink-0
-              cursor-pointer items-center
-              justify-center gap-[8px]
-              rounded-[7px]
-              border border-[#E3E8EE]
-              bg-white px-[22px]
-              text-[14px] font-semibold
-              text-[#171717]
-              transition-all duration-200
-              hover:border-[#FF8C2C]
-              hover:text-[#FF8C2C]
-              xl:mt-[112px]
-            "
-          >
-            View All Products
-            <ArrowUpRight size={15} strokeWidth={1.8} />
-          </button>
         </div>
 
         {/* PRODUCT GRID */}

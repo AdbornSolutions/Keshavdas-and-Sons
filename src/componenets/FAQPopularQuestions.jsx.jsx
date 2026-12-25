@@ -42,7 +42,7 @@ const stats = [
 ];
 
 export default function FAQPopularQuestions() {
-  const [expanded, setExpanded] = useState([0, 2]);
+  const [expanded, setExpanded] = useState([]);
 
   function toggle(index) {
     setExpanded((current) =>

@@ -1,5 +1,3 @@
-import { ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom";
 import exportHeroImage from "../assets/export-process-hero.webp";
 
 export default function ExportProcessHero() {
@@ -127,7 +125,7 @@ export default function ExportProcessHero() {
           </p>
 
           {/* CTA */}
-          <Link
+          {/* <Link
             to="/contact"
             className="
               mt-[28px] inline-flex min-h-[49px]
@@ -146,7 +144,7 @@ export default function ExportProcessHero() {
           >
             Enquire for Export
             <ArrowRight size={18} strokeWidth={2} aria-hidden="true" />
-          </Link>
+          </Link> */}
         </div>
 
         {/* MOBILE AND TABLET IMAGE */}

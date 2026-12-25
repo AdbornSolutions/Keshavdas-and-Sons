@@ -1,6 +1,3 @@
-import { ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom";
-
 // Featured Insights Images
 import AyurvedaImage from "../assets/featured-ayurveda.webp";
 import PharmaImage from "../assets/featured-pharma.webp";
@@ -17,7 +14,6 @@ const featuredInsights = [
     description:
       "An overview of emerging opportunities, demand patterns and market developments.",
     image: PharmaImage,
-    slug: "global-pharmaceutical-market-trends",
   },
   {
     id: 2,
@@ -26,7 +22,6 @@ const featuredInsights = [
     description:
       "Best practices to ensure consistent quality and global compliance.",
     image: QualityImage,
-    slug: "pharmaceutical-quality-standards",
   },
   {
     id: 3,
@@ -35,7 +30,6 @@ const featuredInsights = [
     description:
       "How traditional formulations are finding new markets worldwide.",
     image: AyurvedaImage,
-    slug: "global-interest-ayurvedic-products",
   },
 ];
 
@@ -43,7 +37,7 @@ const featuredInsights = [
 // FEATURED INSIGHT CARD
 // =====================================
 function InsightCard({ insight }) {
-  const articleUrl = `/insights/${insight.slug}`;
+  // const articleUrl = `/insights/${insight.slug}`;
 
   return (
     <article
@@ -63,8 +57,7 @@ function InsightCard({ insight }) {
       {/* =====================================
           ARTICLE IMAGE
       ===================================== */}
-      <Link
-        to={articleUrl}
+      <div
         aria-label={`Read ${insight.title}`}
         className="
           relative block w-full
@@ -88,7 +81,7 @@ function InsightCard({ insight }) {
             group-hover:scale-[1.05]
           "
         />
-      </Link>
+      </div>
 
       {/* =====================================
           CARD CONTENT
@@ -132,15 +125,13 @@ function InsightCard({ insight }) {
             xl:text-[24px]
           "
         >
-          <Link
-            to={articleUrl}
+          <div
             className="
               transition-colors duration-200
-              hover:text-[#F07817]
             "
           >
             {insight.title}
-          </Link>
+          </div>
         </h3>
 
         {/* Description */}
@@ -244,7 +235,7 @@ export default function FeaturedInsights() {
           </div>
 
           {/* VIEW ALL INSIGHTS */}
-          <Link
+          {/* <Link
             to="/insights/articles"
             className="
               group/link
@@ -268,7 +259,7 @@ export default function FeaturedInsights() {
                 group-hover/link:translate-x-[4px]
               "
             />
-          </Link>
+          </Link> */}
         </div>
 
         {/* =====================================

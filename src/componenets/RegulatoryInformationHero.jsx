@@ -1,5 +1,3 @@
-import { ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom";
 import regulatoryHeroVisual from "../assets/regulatory-hero-visual.webp";
 
 export default function RegulatoryInformationHero() {
@@ -56,14 +54,6 @@ export default function RegulatoryInformationHero() {
             standards to ensure the safe and legal export of pharmaceutical
             products worldwide.
           </p>
-
-          <Link
-            to="/contact"
-            className="mt-[26px] inline-flex min-h-[49px] items-center justify-center gap-[16px] rounded-[10px] bg-[#ff6f61] px-[23px] py-[12px] text-[14px] font-bold text-white shadow-[0_5px_14px_rgba(220,101,6,0.15)] transition-colors hover:bg-[#ff5f61] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F47710] sm:text-[15px]"
-          >
-            Get Regulatory Support
-            <ArrowRight aria-hidden="true" size={18} strokeWidth={2} />
-          </Link>
         </div>
 
         {/* On tablets and phones, keep the photo below all text instead of overlapping it */}

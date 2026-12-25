@@ -1,12 +1,4 @@
-
-import {
-  FileSearch,
-  Files,
-  BookOpen,
-  Gavel,
-  ArrowUpRight,
-} from "lucide-react";
-import { Link } from "react-router-dom";
+import { BookOpen, FileSearch, Files, Gavel } from "lucide-react";
 
 // =====================================
 // RESOURCE DATA
@@ -17,7 +9,6 @@ const resources = [
     title: "Case Studies",
     description: "Real-world insights and success stories.",
     icon: FileSearch,
-    link: "/insights/resources/case-studies",
     background: "#DDF0FF",
     iconColor: "#0755A5",
     borderColor: "#0878D9",
@@ -27,7 +18,6 @@ const resources = [
     title: "White Papers",
     description: "In-depth research and expert analysis.",
     icon: Files,
-    link: "/insights/resources/white-papers",
     background: "#FFF0E1",
     iconColor: "#FF790B",
     borderColor: "#FF790B",
@@ -37,7 +27,6 @@ const resources = [
     title: "Industry Guides",
     description: "Practical guides on key industry topics.",
     icon: BookOpen,
-    link: "/insights/resources/industry-guides",
     background: "#DFF0FF",
     iconColor: "#0755A5",
     borderColor: "#0878D9",
@@ -47,7 +36,6 @@ const resources = [
     title: "Regulatory Resources",
     description: "Latest guidelines, policies and compliance resources.",
     icon: Gavel,
-    link: "/insights/resources/regulatory-resources",
     background: "#DDF8E9",
     iconColor: "#076A25",
     borderColor: "#078529",
@@ -61,8 +49,7 @@ function ResourceCard({ resource }) {
   const Icon = resource.icon;
 
   return (
-    <Link
-      to={resource.link}
+    <div
       aria-label={`Explore ${resource.title}`}
       className="
         group relative
@@ -153,27 +140,6 @@ function ResourceCard({ resource }) {
       </p>
 
       {/* =====================================
-          HOVER ARROW
-      ===================================== */}
-      <span
-        className="
-          absolute right-[15px] top-[15px]
-          flex h-[28px] w-[28px]
-          items-center justify-center
-          rounded-full
-          bg-white/70
-          opacity-0
-          transition-all duration-300
-          group-hover:opacity-100
-          group-focus-visible:opacity-100
-        "
-        style={{ color: resource.iconColor }}
-        aria-hidden="true"
-      >
-        <ArrowUpRight size={16} strokeWidth={1.8} />
-      </span>
-
-      {/* =====================================
           COLORED BOTTOM BORDER
       ===================================== */}
       <span
@@ -189,7 +155,7 @@ function ResourceCard({ resource }) {
           backgroundColor: resource.borderColor,
         }}
       />
-    </Link>
+    </div>
   );
 }
 
@@ -297,8 +263,8 @@ export default function ResourcesKnowledgeHub() {
               xl:text-[18px]
             "
           >
-            Access valuable resources including case studies,
-            white papers, guides and reference materials.
+            Access valuable resources including case studies, white papers,
+            guides and reference materials.
           </p>
         </div>
 
@@ -321,10 +287,7 @@ export default function ResourcesKnowledgeHub() {
           "
         >
           {resources.map((resource) => (
-            <ResourceCard
-              key={resource.id}
-              resource={resource}
-            />
+            <ResourceCard key={resource.id} resource={resource} />
           ))}
         </div>
       </div>

@@ -1,6 +1,5 @@
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
 
 import Baidyanath from "../assets/baidyanath.webp";
 import Dabur from "../assets/daburtree.webp";
@@ -74,9 +73,7 @@ function BrandCard({ brand }) {
       "
     >
       {/* BRAND IMAGE */}
-      <Link
-        to={brand.link}
-        aria-label={`Explore ${brand.name}`}
+      <div
         className="
           flex h-[110px] w-full
           items-center justify-center
@@ -102,7 +99,7 @@ function BrandCard({ brand }) {
             group-hover:scale-[1.05]
           "
         />
-      </Link>
+      </div>
 
       {/* BRAND NAME */}
       <h3
@@ -135,7 +132,7 @@ function BrandCard({ brand }) {
       </p>
 
       {/* EXPLORE BRAND */}
-      <Link
+      {/* <Link
         to={brand.link}
         className="
           mt-[15px]
@@ -151,7 +148,7 @@ function BrandCard({ brand }) {
       >
         Explore Brand
         <ArrowRight size={13} strokeWidth={2} />
-      </Link>
+      </Link> */}
     </article>
   );
 }
@@ -302,7 +299,7 @@ export default function AyurvedicFeaturedBrands() {
                 disabled:bg-[#AEB8C8]
                 cursor-pointer
                 "
-                >
+            >
               <ArrowLeft size={17} strokeWidth={1.8} />
             </button>
 

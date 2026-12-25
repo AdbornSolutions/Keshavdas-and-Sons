@@ -1,6 +1,3 @@
-import { ArrowUpRight } from "lucide-react";
-import { Link } from "react-router-dom";
-
 // Ayurveda category images
 import Oils from "../assets/ayurvedic-oils.webp";
 import Tablets from "../assets/ayurvedic-tablets.webp";
@@ -25,8 +22,7 @@ const categories = [
     id: 2,
     number: "02",
     title: "Herbal Powders & Churna",
-    description:
-      "Single-herb and classical blended churna preparations.",
+    description: "Single-herb and classical blended churna preparations.",
     image: Powders,
     link: "/ayurveda/herbal-powders",
     layout: "small-top",
@@ -36,8 +32,7 @@ const categories = [
     id: 3,
     number: "03",
     title: "Ayurvedic Oils",
-    description:
-      "Thailam and botanical oils for external application.",
+    description: "Thailam and botanical oils for external application.",
     image: Oils,
     link: "/ayurveda/oils",
     layout: "small-top",
@@ -47,8 +42,7 @@ const categories = [
     id: 4,
     number: "04",
     title: "Herbal Syrups & Juices",
-    description:
-      "Liquid formulations, arishta and herbal juices.",
+    description: "Liquid formulations, arishta and herbal juices.",
     image: Syrups,
     link: "/ayurveda/syrups-juices",
     layout: "small-middle",
@@ -58,8 +52,7 @@ const categories = [
     id: 5,
     number: "05",
     title: "Traditional Ayurvedic Formulations",
-    description:
-      "Avaleha, bhasma and classical text-based preparations.",
+    description: "Avaleha, bhasma and classical text-based preparations.",
     image: Traditional,
     link: "/ayurveda/traditional-formulations",
     layout: "large-right",
@@ -69,8 +62,7 @@ const categories = [
     id: 6,
     number: "06",
     title: "Herbal Personal Care",
-    description:
-      "Herbal skincare, haircare and everyday personal care.",
+    description: "Herbal skincare, haircare and everyday personal care.",
     image: PersonalCare,
     link: "/ayurveda/personal-care",
     layout: "wide-bottom",
@@ -81,29 +73,29 @@ const categories = [
 // =====================================
 // ARROW BUTTON
 // =====================================
-function CategoryArrow({ category }) {
-  return (
-    <Link
-      to={category.link}
-      aria-label={`Explore ${category.title}`}
-      className="
-        flex h-[34px] w-[34px]
-        shrink-0 items-center justify-center
-        rounded-full bg-white
-        text-[#16335E]
-        transition-all duration-300
-        hover:bg-[#16335E]
-        hover:text-white
-        focus-visible:outline-2
-        focus-visible:outline-offset-2
-        focus-visible:outline-[#16335E]
-        xl:h-[36px] xl:w-[36px]
-      "
-    >
-      <ArrowUpRight size={17} strokeWidth={1.8} />
-    </Link>
-  );
-}
+// function CategoryArrow({ category }) {
+//   return (
+//     <Link
+//       to={category.link}
+//       aria-label={`Explore ${category.title}`}
+//       className="
+//         flex h-[34px] w-[34px]
+//         shrink-0 items-center justify-center
+//         rounded-full bg-white
+//         text-[#16335E]
+//         transition-all duration-300
+//         hover:bg-[#16335E]
+//         hover:text-white
+//         focus-visible:outline-2
+//         focus-visible:outline-offset-2
+//         focus-visible:outline-[#16335E]
+//         xl:h-[36px] xl:w-[36px]
+//       "
+//     >
+//       <ArrowUpRight size={17} strokeWidth={1.8} />
+//     </Link>
+//   );
+// }
 
 // =====================================
 // CATEGORY CONTENT
@@ -154,9 +146,8 @@ function CategoryContent({ category }) {
 // CATEGORY CARD
 // =====================================
 function CategoryCard({ category }) {
-  const isLarge =
-    category.layout === "large-left" ||
-    category.layout === "large-right";
+  // const isLarge =
+  //   category.layout === "large-left" || category.layout === "large-right";
 
   const isWide = category.layout === "wide-bottom";
 
@@ -191,8 +182,7 @@ function CategoryCard({ category }) {
       {/* =====================================
           RESPONSIVE IMAGE CONTAINER
       ===================================== */}
-      <Link
-        to={category.link}
+      <div
         aria-label={`View ${category.title}`}
         className={`
           relative flex min-w-0
@@ -212,7 +202,7 @@ function CategoryCard({ category }) {
             group-hover:scale-[1.02]
           "
         />
-      </Link>
+      </div>
 
       {/* =====================================
           CATEGORY INFORMATION
@@ -232,19 +222,19 @@ function CategoryCard({ category }) {
           <CategoryContent category={category} />
 
           {/* COMPACT CARD ARROW */}
-          {!isLarge && !isWide && (
+          {/* {!isLarge && !isWide && (
             <div className="shrink-0">
               <CategoryArrow category={category} />
             </div>
-          )}
+          )} */}
         </div>
 
         {/* LARGE AND WIDE CARD ARROW */}
-        {(isLarge || isWide) && (
+        {/* {(isLarge || isWide) && (
           <div className="mt-[14px] flex justify-end">
             <CategoryArrow category={category} />
           </div>
-        )}
+        )} */}
       </div>
     </article>
   );
@@ -325,13 +315,13 @@ export default function AyurvedaCategories() {
                 xl:text-[17px]
               "
             >
-              Browse Ayurvedic and herbal products by formulation
-              to discover options relevant to your sourcing requirements.
+              Browse Ayurvedic and herbal products by formulation to discover
+              options relevant to your sourcing requirements.
             </p>
           </div>
 
           {/* Explore all button */}
-          <Link
+          {/* <Link
             to="/ayurveda/categories"
             className="
               inline-flex min-h-[46px]
@@ -348,7 +338,7 @@ export default function AyurvedaCategories() {
             "
           >
             Explore All Ayurveda Categories
-          </Link>
+          </Link> */}
         </div>
 
         {/* =====================================
@@ -367,10 +357,7 @@ export default function AyurvedaCategories() {
           "
         >
           {categories.map((category) => (
-            <CategoryCard
-              key={category.id}
-              category={category}
-            />
+            <CategoryCard key={category.id} category={category} />
           ))}
         </div>
       </div>

@@ -1,4 +1,3 @@
-import { ArrowRight } from "lucide-react";
 import globalReachShipping from "../assets/global-reach-shipping.webp";
 
 export default function GlobalReachHero() {
@@ -162,7 +161,7 @@ export default function GlobalReachHero() {
           </p>
 
           {/* CALL TO ACTION */}
-          <a
+          {/* <a
             href="#markets-we-serve"
             className="
               mt-7 inline-flex
@@ -187,7 +186,7 @@ export default function GlobalReachHero() {
           >
             Explore Markets
             <ArrowRight size={19} strokeWidth={2} aria-hidden="true" />
-          </a>
+          </a> */}
         </div>
 
         {/* MOBILE AND TABLET IMAGE */}

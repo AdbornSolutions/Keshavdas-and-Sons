@@ -1,5 +1,3 @@
-import { ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom";
 import faqVisual from "../assets/faq-hero-visual.webp";
 
 export default function FAQHero() {
@@ -26,7 +24,7 @@ export default function FAQHero() {
         aria-hidden="true"
         className="
           pointer-events-none absolute inset-y-0 right-0
-          hidden w-[57.5%] lg:block
+          hidden w-[55.5%] lg:block
         "
       >
         <img
@@ -117,7 +115,7 @@ export default function FAQHero() {
           </p>
 
           {/* CTA BUTTON */}
-          <Link
+          {/* <Link
             to="/contact"
             className="
               mt-7 inline-flex min-h-[48px]
@@ -131,7 +129,7 @@ export default function FAQHero() {
           >
             Ask a Question
             <ArrowRight size={19} strokeWidth={2} aria-hidden="true" />
-          </Link>
+          </Link> */}
         </div>
 
         {/* MOBILE & TABLET IMAGE */}

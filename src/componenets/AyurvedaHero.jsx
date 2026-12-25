@@ -243,7 +243,7 @@ export default function AyurvedaHero() {
           {/* =====================================
               CTA BUTTONS
           ===================================== */}
-          <div
+          {/* <div
             className="
               mt-7 flex flex-wrap
               items-center gap-3
@@ -254,7 +254,6 @@ export default function AyurvedaHero() {
               lg:gap-[26px]
             "
           >
-            {/* PRIMARY BUTTON */}
             <a
               href="#ayurveda-products"
               className="
@@ -293,7 +292,6 @@ export default function AyurvedaHero() {
               Explore Ayurveda Products
             </a>
 
-            {/* SECONDARY BUTTON */}
             <a
               href="#ayurveda-brands"
               className="
@@ -333,7 +331,7 @@ export default function AyurvedaHero() {
             >
               Discover Our Brands
             </a>
-          </div>
+          </div> */}
         </div>
 
         {/* =====================================

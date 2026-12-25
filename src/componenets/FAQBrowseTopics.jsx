@@ -1,5 +1,4 @@
 import {
-  ArrowRight,
   Award,
   CreditCard,
   FileText,
@@ -15,32 +14,26 @@ const faqTopics = [
   {
     title: "Product Enquiries",
     Icon: Pill,
-    href: "#product-enquiries",
   },
   {
     title: "Documentation",
     Icon: FileText,
-    href: "#documentation-questions",
   },
   {
     title: "Shipping & Delivery",
     Icon: Truck,
-    href: "#export-process-faqs",
   },
   {
     title: "Regulatory Compliance",
     Icon: ShieldCheck,
-    href: "#documentation-questions",
   },
   {
     title: "Payment & Orders",
     Icon: CreditCard,
-    href: "#orders-payments-support",
   },
   {
     title: "Quality Assurance",
     Icon: Award,
-    href: "#quality-assurance-faqs",
   },
 ];
 
@@ -161,15 +154,6 @@ export default function FAQBrowseTopics() {
                 focus-visible:outline-2
                 focus-visible:outline-offset-4
                 focus-visible:outline-[#F47A14]
-
-                sm:min-h-[187px]
-                sm:px-4 sm:pt-7
-
-                lg:min-h-[190px]
-                lg:px-2
-
-                xl:min-h-[201px]
-                xl:px-4
               "
             >
               {/* CATEGORY ICON */}
@@ -205,20 +189,6 @@ export default function FAQBrowseTopics() {
               >
                 {title}
               </h3>
-
-              {/* ORANGE ARROW */}
-              <ArrowRight
-                aria-hidden="true"
-                strokeWidth={2.1}
-                className="
-                  h-[20px] w-[20px]
-                  shrink-0
-                  text-[#ff6f61]
-
-                  transition-transform duration-200
-                  group-hover:translate-x-1
-                "
-              />
             </a>
           ))}
         </div>

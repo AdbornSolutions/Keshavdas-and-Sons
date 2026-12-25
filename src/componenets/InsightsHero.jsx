@@ -1,6 +1,3 @@
-import { ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom";
-
 import InsightsBanner from "../assets/insights-banner.webp";
 
 export default function InsightsHero() {
@@ -187,7 +184,7 @@ export default function InsightsHero() {
             </p>
 
             {/* CTA */}
-            <Link
+            {/* <Link
               to="/insights#featured-insights"
               className="
                 mt-[24px]
@@ -209,7 +206,7 @@ export default function InsightsHero() {
             >
               Explore Insights
               <ArrowRight size={19} strokeWidth={1.9} />
-            </Link>
+            </Link> */}
           </div>
         </div>
       </div>
@@ -273,7 +270,7 @@ export default function InsightsHero() {
             </p>
 
             {/* CTA */}
-            <Link
+            {/* <Link
               to="/insights#featured-insights"
               className="
                 mt-[25px]
@@ -290,7 +287,7 @@ export default function InsightsHero() {
             >
               Explore Insights
               <ArrowRight size={18} strokeWidth={1.9} />
-            </Link>
+            </Link> */}
           </div>
         </div>
 

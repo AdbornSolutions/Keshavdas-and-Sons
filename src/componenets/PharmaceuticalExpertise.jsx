@@ -1,6 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
 import { useState } from "react";
-import { Link } from "react-router-dom";
 
 // Product category images
 import EyeDropsImage from "../assets/eye-drops.webp";
@@ -322,7 +320,7 @@ export default function PharmaceuticalExpertise() {
               </p>
 
               {/* Explore Products */}
-              <Link
+              {/* <Link
                 to={selectedCategory.link}
                 className="
                   group inline-flex
@@ -349,7 +347,7 @@ export default function PharmaceuticalExpertise() {
                     group-hover:-translate-y-[3px]
                   "
                 />
-              </Link>
+              </Link> */}
             </div>
           </div>
         </div>

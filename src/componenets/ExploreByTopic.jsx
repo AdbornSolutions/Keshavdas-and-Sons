@@ -1,5 +1,4 @@
 import {
-  ArrowUpRight,
   ChartNoAxesColumnIncreasing,
   Gavel,
   Leaf,
@@ -7,7 +6,6 @@ import {
   Pill,
   ShieldCheck,
 } from "lucide-react";
-import { Link } from "react-router-dom";
 
 // =====================================
 // INSIGHTS TOPICS
@@ -17,42 +15,36 @@ const topics = [
     id: 1,
     title: "Pharmaceutical Exports",
     icon: Pill,
-    link: "/insights?topic=pharmaceutical-exports",
     color: "#0B326A",
   },
   {
     id: 2,
     title: "Quality & Compliance",
     icon: ShieldCheck,
-    link: "/insights?topic=quality-compliance",
     color: "#0B326A",
   },
   {
     id: 3,
     title: "Ayurveda & Wellness",
     icon: Leaf,
-    link: "/insights?topic=ayurveda-wellness",
     color: "#0B326A",
   },
   {
     id: 4,
     title: "Market Trends",
     icon: ChartNoAxesColumnIncreasing,
-    link: "/insights?topic=market-trends",
     color: "#0B326A",
   },
   {
     id: 5,
     title: "Regulatory Updates",
     icon: Gavel,
-    link: "/insights?topic=regulatory-updates",
     color: "#0B326A",
   },
   {
     id: 6,
     title: "Supply Chain",
     icon: Package,
-    link: "/insights?topic=supply-chain",
     color: "#0B326A",
   },
 ];
@@ -64,8 +56,7 @@ function TopicCard({ topic }) {
   const Icon = topic.icon;
 
   return (
-    <Link
-      to={topic.link}
+    <div
       aria-label={`Explore ${topic.title} insights`}
       className="
         group relative flex min-w-0
@@ -128,22 +119,7 @@ function TopicCard({ topic }) {
       >
         {topic.title}
       </h3>
-
-      {/* HOVER ARROW */}
-      <ArrowUpRight
-        size={16}
-        strokeWidth={1.8}
-        className="
-          absolute right-[10px] top-[10px]
-          text-[#0B326A]
-          opacity-0
-          transition-all duration-300
-          group-hover:opacity-100
-          group-hover:translate-x-[2px]
-          group-hover:-translate-y-[2px]
-        "
-      />
-    </Link>
+    </div>
   );
 }
 

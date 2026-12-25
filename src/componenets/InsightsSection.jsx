@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import GlobalTrade from "../assets/global-trade.webp";
 import Ophthalmic from "../assets/ophthalmic.webp";
@@ -12,7 +12,6 @@ const insights = [
     title:
       "Understanding Documentation for International Pharmaceutical Shipments",
     image: GlobalTrade,
-    link: "/insights/international-pharmaceutical-shipments",
   },
   {
     id: 2,
@@ -20,7 +19,6 @@ const insights = [
     date: "Sep 28, 2026",
     title: "How Wholesale Buyers Can Prepare a Clear Export Inquiry",
     image: Pharmaceutical,
-    link: "/insights/wholesale-export-inquiry",
   },
   {
     id: 3,
@@ -28,7 +26,6 @@ const insights = [
     date: "Sep 09, 2026",
     title: "A Closer Look at Our Ophthalmic Product Range",
     image: Ophthalmic,
-    link: "/insights/ophthalmic-products",
   },
 ];
 
@@ -36,8 +33,7 @@ function InsightCard({ insight, featured = false }) {
   return (
     <article className="group flex min-w-0 flex-col">
       {/* Article image */}
-      <Link
-        to={insight.link}
+      <div
         className="
           block w-full overflow-hidden
           rounded-[18px]
@@ -58,7 +54,7 @@ function InsightCard({ insight, featured = false }) {
             lg:h-[350px]
           "
         />
-      </Link>
+      </div>
 
       {/* Article details */}
       <div className="mt-[20px] flex flex-col">
@@ -106,41 +102,14 @@ function InsightCard({ insight, featured = false }) {
             }
           `}
         >
-          <Link
-            to={insight.link}
+          <div
             className="
               transition-colors duration-200
-              hover:text-[#FF9436]
             "
           >
             {insight.title}
-          </Link>
+          </div>
         </h3>
-
-        {/* Read more */}
-        <Link
-          to={insight.link}
-          className="
-            mt-[23px] inline-flex
-            w-fit items-center gap-[7px]
-            text-[13px] font-medium
-            text-[#111111]
-            transition-colors duration-200
-            hover:text-[#FF9436]
-            sm:text-[14px]
-          "
-        >
-          Read More
-          <ArrowUpRight
-            size={15}
-            strokeWidth={2}
-            className="
-              transition-transform duration-200
-              group-hover:translate-x-[2px]
-              group-hover:-translate-y-[2px]
-            "
-          />
-        </Link>
       </div>
     </article>
   );
