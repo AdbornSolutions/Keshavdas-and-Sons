@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
+import adhdWakefulness from "../data/products/adhdWakefulness";
 import antiParasite from "../data/products/antiParasite";
 import edMedicines from "../data/products/edMedicines";
 import steroids from "../data/products/steroids";
-import adhdWakefulness from "../data/products/adhdWakefulness";
 
 const catalogProducts = [
   ...antiParasite.products,
@@ -44,9 +44,7 @@ const products = requestedProducts.map(({ name, match }, index) => {
   };
 });
 
-export default function ProductPortfolio({
-  onProductClick = () => {},
-}) {
+export default function ProductPortfolio({ onProductClick = () => {} }) {
   return (
     <section className="w-full">
       <div
@@ -104,7 +102,6 @@ export default function ProductPortfolio({
               international product enquiries.
             </p>
           </div>
-
         </div>
 
         {/* PRODUCT GRID */}
@@ -158,7 +155,7 @@ export default function ProductPortfolio({
                         loading="lazy"
                         className="
                           h-full w-full
-                          object-cover
+                          object-contain
                           transition-transform duration-500
                           group-hover:scale-105
                           cursor-pointer
