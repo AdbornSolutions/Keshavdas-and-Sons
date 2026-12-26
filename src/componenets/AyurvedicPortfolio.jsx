@@ -1,6 +1,7 @@
 import { ArrowUpRight, Send } from "lucide-react";
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { ProductEnquiryPopup } from "../pages/ProductDetails";
 
 // Product images
 import ArogyavardhiniVati from "../assets/arogyavardhini-vati.webp";
@@ -117,7 +118,7 @@ const products = [
 ];
 
 // Reusable product card
-function ProductCard({ product }) {
+function ProductCard({ product, onEnquire }) {
   return (
     <article
       className="
@@ -330,8 +331,9 @@ function ProductCard({ product }) {
           </Link>
 
           {/* Send enquiry */}
-          <Link
-            to={`/contact?product=${encodeURIComponent(product.name)}`}
+          <button
+            type="button"
+            onClick={() => onEnquire(product)}
             aria-label={`Send enquiry for ${product.name}`}
             className="
               inline-flex h-[34px]
@@ -353,7 +355,7 @@ function ProductCard({ product }) {
           >
             <Send size={13} strokeWidth={1.8} />
             Send Enquiry
-          </Link>
+          </button>
         </div>
       </div>
     </article>
@@ -363,6 +365,7 @@ function ProductCard({ product }) {
 // Main portfolio section
 export default function AyurvedicPortfolio() {
   const [activeFilter, setActiveFilter] = useState("All Products");
+  const [enquiryProduct, setEnquiryProduct] = useState(null);
 
   const filteredProducts =
     activeFilter === "All Products"
@@ -507,7 +510,11 @@ export default function AyurvedicPortfolio() {
           "
         >
           {filteredProducts.map((product) => (
-            <ProductCard key={product.id} product={product} />
+            <ProductCard
+              key={product.id}
+              product={product}
+              onEnquire={setEnquiryProduct}
+            />
           ))}
         </div>
 
@@ -524,6 +531,13 @@ export default function AyurvedicPortfolio() {
           </div>
         )}
       </div>
+      {enquiryProduct && (
+        <ProductEnquiryPopup
+          product={enquiryProduct}
+          category={{ title: "Ayurvedic & Herbal Products" }}
+          onClose={() => setEnquiryProduct(null)}
+        />
+      )}
     </section>
   );
 }

@@ -6,6 +6,7 @@ import { useLocation, useNavigate } from "react-router-dom";
 // IMPORT PRODUCT CATEGORY DATA
 // =====================================
 import adhdWakefulness from "../data/products/adhdWakefulness";
+import antiBiotics from "../data/products/antiBiotics";
 import antiAnxiety from "../data/products/antiAnxiety";
 import antiParasite from "../data/products/antiParasite";
 import edMedicines from "../data/products/edMedicines";
@@ -322,6 +323,11 @@ export default function CategoryNavbar({ onCategorySelect = () => {} }) {
   // HANDLE OTHER CATEGORY SELECTION
   // =====================================
   const handleOtherCategorySelect = (category) => {
+    if (category.slug === "antibiotics") {
+      setActiveDropdown(antiBiotics.slug);
+      return;
+    }
+
     setActiveDropdown(null);
 
     onCategorySelect(category);
@@ -447,6 +453,11 @@ export default function CategoryNavbar({ onCategorySelect = () => {} }) {
         >
           {activeDropdown === "other-categories" ? (
             <OtherCategoriesMenu onSelect={handleOtherCategorySelect} />
+          ) : activeDropdown === "anti-biotics" ? (
+            <ProductMegaMenu
+              category={antiBiotics}
+              onSelect={handleProductSelect}
+            />
           ) : selectedCategory ? (
             <ProductMegaMenu
               category={selectedCategory}

@@ -1,14 +1,21 @@
-import { Link } from "react-router-dom";
+import { useState } from "react";
 import adhdWakefulness from "../data/products/adhdWakefulness";
 import antiParasite from "../data/products/antiParasite";
 import edMedicines from "../data/products/edMedicines";
 import steroids from "../data/products/steroids";
+import { ProductEnquiryPopup } from "../pages/ProductDetails";
 
 const catalogProducts = [
   ...antiParasite.products,
   ...edMedicines.products,
   ...steroids.products,
   ...adhdWakefulness.products,
+];
+const catalogCategories = [
+  antiParasite,
+  edMedicines,
+  steroids,
+  adhdWakefulness,
 ];
 
 const requestedProducts = [
@@ -45,6 +52,11 @@ const products = requestedProducts.map(({ name, match }, index) => {
 });
 
 export default function ProductPortfolio({ onProductClick = () => {} }) {
+  const [enquiryProduct, setEnquiryProduct] = useState(null);
+  const enquiryCategory = catalogCategories.find(
+    (category) => category.slug === enquiryProduct?.categorySlug,
+  );
+
   return (
     <section className="w-full">
       <div
@@ -196,24 +208,34 @@ export default function ProductPortfolio({ onProductClick = () => {} }) {
                   </p>
 
                   {/* Enquiry instead of unverified price */}
-                  <Link
-                    to={`/contact?product=${encodeURIComponent(product.name)}`}
+                  <button
+                    type="button"
+                    onClick={() => setEnquiryProduct(product)}
                     className="
                       mt-auto pt-[7px]
                       text-[16px] font-semibold
                       leading-[1.2]
+                      text-start
                       text-[#173B68]
                       hover:text-[#FF8C2C]
+                      cursor-pointer
                     "
                   >
                     Enquire for Price
-                  </Link>
+                  </button>
                 </div>
               </article>
             );
           })}
         </div>
       </div>
+      {enquiryProduct && enquiryCategory && (
+        <ProductEnquiryPopup
+          product={enquiryProduct}
+          category={enquiryCategory}
+          onClose={() => setEnquiryProduct(null)}
+        />
+      )}
     </section>
   );
 }

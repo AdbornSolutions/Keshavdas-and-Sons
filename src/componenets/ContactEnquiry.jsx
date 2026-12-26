@@ -124,8 +124,8 @@ const contactDetails = [
   {
     id: "phone",
     label: "Call Us",
-    value: "+91 80427 55758",
-    href: "tel:+918042755758",
+    value: "+91 88060 01214",
+    href: "tel:+918806001214",
     icon: Phone,
   },
   {

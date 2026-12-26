@@ -114,7 +114,7 @@ function getProductEnquiryOptions(product, category) {
   ];
 }
 
-function ProductEnquiryPopup({ product, category, onClose }) {
+export function ProductEnquiryPopup({ product, category, onClose }) {
   useEffect(() => {
     const handleEscape = (event) => {
       if (event.key === "Escape") onClose();

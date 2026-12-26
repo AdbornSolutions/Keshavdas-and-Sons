@@ -1,26 +1,27 @@
 ﻿import adhdWakefulness from "./products/adhdWakefulness";
 import antiAnxiety from "./products/antiAnxiety";
+import antiBiotics from "./products/antiBiotics";
 import antiParasite from "./products/antiParasite";
 import edMedicines from "./products/edMedicines";
 import painKiller from "./products/painKiller";
-import steroids from "./products/steroids"; 
+import steroids from "./products/steroids";
 
 import ArogyavardhiniVati from "../assets/arogyavardhini-vati.webp";
 import AshwagandhaCapsules from "../assets/ashwagandha-capsules.webp";
 import Ashwagandha from "../assets/ashwagandha.webp";
+import DhanwantharamThailam from "../assets/dhanwantharam-thailam.webp";
+import MahanarayanTail from "../assets/mahanarayan-tail.webp";
+import NeemFaceWash from "../assets/neem-face-wash.webp";
 import Aspadol100 from "../assets/painKiller/aspadol-100.webp";
 import Aspadol50 from "../assets/painKiller/aspadol-50.webp";
 import AspadolER150 from "../assets/painKiller/aspadol-er-150.webp";
 import AspadolER200Alt from "../assets/painKiller/aspadol-er-200-alt.webp";
 import AspadolER200 from "../assets/painKiller/aspadol-er-200.webp";
-import DhanwantharamThailam from "../assets/dhanwantharam-thailam.webp";
-import MahanarayanTail from "../assets/mahanarayan-tail.webp";
-import NeemFaceWash from "../assets/neem-face-wash.webp";
-import SeptilinSyrup from "../assets/septilin-syrup.webp";
 import Tapaday100 from "../assets/painKiller/tapaday-100.webp";
 import Tapaday200 from "../assets/painKiller/tapaday-200.webp";
-import TriphalaChurna from "../assets/triphala-churna.webp";
 import Typenta100 from "../assets/painKiller/typenta-100-mg.webp";
+import SeptilinSyrup from "../assets/septilin-syrup.webp";
+import TriphalaChurna from "../assets/triphala-churna.webp";
 
 const productCatalog = [
   painKiller,
@@ -29,6 +30,7 @@ const productCatalog = [
   adhdWakefulness,
   edMedicines,
   steroids,
+  antiBiotics,
   {
     slug: "tapentadol",
     title: "Tapentadol Formulations",
