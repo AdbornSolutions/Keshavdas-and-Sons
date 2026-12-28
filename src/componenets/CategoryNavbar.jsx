@@ -6,10 +6,12 @@ import { useLocation, useNavigate } from "react-router-dom";
 // IMPORT PRODUCT CATEGORY DATA
 // =====================================
 import adhdWakefulness from "../data/products/adhdWakefulness";
-import antiBiotics from "../data/products/antiBiotics";
 import antiAnxiety from "../data/products/antiAnxiety";
+import antiBiotics from "../data/products/antiBiotics";
 import antiParasite from "../data/products/antiParasite";
+import bloodPressure from "../data/products/bloodPressure";
 import edMedicines from "../data/products/edMedicines";
+import hypoLipidaemic from "../data/products/hypoLipidaemic";
 import painKiller from "../data/products/painKiller";
 import steroids from "../data/products/steroids";
 
@@ -65,6 +67,14 @@ const otherCategories = [
   {
     slug: "hair-loss-medicines",
     title: "Hair Loss Medicines",
+  },
+  {
+    slug: bloodPressure.slug,
+    title: "Blood Pressure",
+  },
+  {
+    slug: hypoLipidaemic.slug,
+    title: "Hypo Lipidaemic",
   },
 ];
 
@@ -323,8 +333,15 @@ export default function CategoryNavbar({ onCategorySelect = () => {} }) {
   // HANDLE OTHER CATEGORY SELECTION
   // =====================================
   const handleOtherCategorySelect = (category) => {
-    if (category.slug === "antibiotics") {
-      setActiveDropdown(antiBiotics.slug);
+    const productCategory =
+      category.slug === "antibiotics"
+        ? antiBiotics
+        : [bloodPressure, hypoLipidaemic].find(
+            (item) => item.slug === category.slug,
+          );
+
+    if (productCategory) {
+      setActiveDropdown(productCategory.slug);
       return;
     }
 
@@ -339,6 +356,9 @@ export default function CategoryNavbar({ onCategorySelect = () => {} }) {
   // ACTIVE CATEGORY DATA
   // =====================================
   const selectedCategory = activeCategories.find(
+    (category) => category.slug === activeDropdown,
+  );
+  const selectedOtherProductCategory = [bloodPressure, hypoLipidaemic].find(
     (category) => category.slug === activeDropdown,
   );
 
@@ -456,6 +476,11 @@ export default function CategoryNavbar({ onCategorySelect = () => {} }) {
           ) : activeDropdown === "anti-biotics" ? (
             <ProductMegaMenu
               category={antiBiotics}
+              onSelect={handleProductSelect}
+            />
+          ) : selectedOtherProductCategory ? (
+            <ProductMegaMenu
+              category={selectedOtherProductCategory}
               onSelect={handleProductSelect}
             />
           ) : selectedCategory ? (

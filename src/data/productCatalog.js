@@ -2,7 +2,9 @@
 import antiAnxiety from "./products/antiAnxiety";
 import antiBiotics from "./products/antiBiotics";
 import antiParasite from "./products/antiParasite";
+import bloodPressure from "./products/bloodPressure";
 import edMedicines from "./products/edMedicines";
+import hypoLipidaemic from "./products/hypoLipidaemic";
 import painKiller from "./products/painKiller";
 import steroids from "./products/steroids";
 
@@ -31,6 +33,8 @@ const productCatalog = [
   edMedicines,
   steroids,
   antiBiotics,
+  bloodPressure,
+  hypoLipidaemic,
   {
     slug: "tapentadol",
     title: "Tapentadol Formulations",

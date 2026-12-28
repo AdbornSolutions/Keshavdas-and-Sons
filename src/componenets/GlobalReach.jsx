@@ -330,7 +330,11 @@ function AnimatedGlobalMap() {
   useEffect(() => {
     const element = mapRef.current;
 
-    if (!element || startAnimation || typeof IntersectionObserver === "undefined")
+    if (
+      !element ||
+      startAnimation ||
+      typeof IntersectionObserver === "undefined"
+    )
       return;
 
     const observer = new IntersectionObserver(
@@ -697,11 +701,6 @@ export default function GlobalReach() {
           px-5 py-12
           sm:px-10 sm:py-16
           lg:max-w-[90%]
-          lg:px-[80px]
-          xl:min-h-[1284px]
-          xl:px-[100px]
-          xl:pt-[140px]
-          xl:pb-[90px]
         "
       >
         {/* SECTION HEADING */}
