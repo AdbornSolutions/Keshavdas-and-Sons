@@ -125,10 +125,8 @@ function ProductMegaMenu({ category, onSelect }) {
             lg:grid-cols-5
             lg:gap-x-[22px]
 
-            xl:grid-cols-6
+            xl:grid-cols-5
             xl:gap-x-[25px]
-
-            2xl:grid-cols-7
           "
         >
           {products.map((product, index) => (
@@ -150,9 +148,11 @@ function ProductMegaMenu({ category, onSelect }) {
                 text-[#29241F]
                 cursor-pointer
                 transition-all duration-200
+                transform-gpu
+                transition-[transform,background-color,color] duration-200 ease-out
+                hover:scale-[1.03]
 
-                hover:bg-[#FFF1E5]
-                hover:text-[#E87816]
+                hover:text-[#ff6f61]
 
                 focus-visible:outline-2
                 focus-visible:outline-[#E87816]
@@ -162,6 +162,11 @@ function ProductMegaMenu({ category, onSelect }) {
                 xl:text-[15px]
               "
             >
+              <img
+                src={product.image}
+                alt={product.name}
+                className="mr-[8px] h-[32px] w-[32px] shrink-0 rounded-[4px] object-contain"
+              />
               <span className="break-words">{product.name}</span>
             </button>
           ))}
@@ -225,10 +230,11 @@ function OtherCategoriesMenu({ onSelect }) {
                 leading-[1.4]
                 text-[#29241F]
                 cursor-pointer
-                transition-all duration-200
+                transform-gpu
+                transition-[transform,background-color,color] duration-200 ease-out
 
-                hover:bg-[#FFF1E5]
                 hover:text-[#E87816]
+                hover:scale-[1.03]
 
                 focus-visible:outline-2
                 focus-visible:outline-[#E87816]
@@ -366,6 +372,7 @@ export default function CategoryNavbar({ onCategorySelect = () => {} }) {
     <nav
       ref={navRef}
       aria-label="Product categories"
+      onMouseLeave={() => setActiveDropdown(null)}
       className="
         relative z-40
         h-[39px]
@@ -407,6 +414,7 @@ export default function CategoryNavbar({ onCategorySelect = () => {} }) {
             return (
               <div
                 key={category.slug}
+                onMouseEnter={() => setActiveDropdown(category.slug)}
                 className="
                   flex h-full
                   shrink-0
